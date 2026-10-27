@@ -15,6 +15,7 @@ Live: https://cbw29512.github.io/oneshot-forge/
 **Forge Farm lane:** batch generation is allowed. There is no daily quantity target. Candidates may be generated in volume, but only constitution-compliant, audited candidates may become release-ready.
 
 ## Standalone one-shots (outside The Quiet Seals)
+- The Wedding That Never Ends — standalone gothic nautical horror, NOT an Oakhaven module and NOT a Quiet Seals night. Level 5, 3–6 players tuned for 4, about 4 hours. Veyra is a distant island. Review/free-preview, $0.99 target, checkout closed. The Bell Avatar of Serevath is homebrew CR 20. Do not fold it into `data/campaigns/quiet-seals.campaign.json`.
 - The Owlbear Egg — standalone one-shot, NOT a Quiet Seals night. Owner confirmed 2026-09-26. Do not fold it into `data/campaigns/quiet-seals.campaign.json` or the recipe night list. Reuses the shared level-4 pregens.
 - Whispers of the Oakhaven Hollow — Oakhaven Module 02, Level 2, Old Man Kaelen's quest, 3–6 players (tuned for 4), about 3–4 hours. Review/free-preview, $0.99 target, no checkout.
 - Beneath the Eastern Watchtower — Oakhaven Module 03, Level 3, Captain Edda Marr's quest, 3–6 players (tuned for 4), about 3–4 hours. Review/free-preview, $0.99 target, no checkout.
@@ -79,6 +80,8 @@ Consumable potions do not carry onto the next sheet. Series pregens assume the b
 
 ## Last session
 2026-11-15 — Continued OwlBear Arms production QC on `release/owlbear-public-page-polish-20261114`: replaced the over-detailed player sketch with an exterior-only Old Cobb map (forest route, last seen Tomas, cave, bells) in both printable PDF and hand-drawn SVG; rebuilt the v1.2 ZIP and manifest so the correction is included in the downloaded bundle; original v1.1 and both DM maps unchanged. Added five original vector portrait assets to the existing level-6 2014 pregens (no mechanics changed) and a scoped high-contrast print stylesheet for the interactive sheets. Static validation now checks five portraits, player-map secrecy, and print CSS. Existing v1.2 pregen PDF remains an older layout: use `sheets.html?pack=owlbear-arms` and print/save as PDF for redesigned sheets. CI and preview review pending; no direct production merge.
+
+2026-10-27 — Added The Wedding That Never Ends as a standalone level-5 horror one-shot. The repeating wedding is a stolen law of Serevath, an original lost octopus god. The Gargantuan octopus under Old Bell Shoal is that god's last body: homebrew, challenge rating 20, 25,000 XP, with separate 2014 and 2024 blocks scaled from the SRD Giant Octopus. Striking it wipes the party and returns them to the Little Promise at 3 p.m. because a broken tide comes back to the morning it left. Checkout stays closed.
 
 2026-11-14 — OwlBear Arms public-product polish on `release/owlbear-public-page-polish-20261114`: shorter visitor-facing introduction; existing detailed v1.2 repair notes retained in collapsed DM-only sources; consistent setup-card button placement, download button geometry, spacing, hover/focus and mobile layout; validator now checks the published sheet link and layout contract. Draft PR review/CI pending. No direct production publication.
 
