@@ -391,6 +391,8 @@ const printRoutes = [
   "sheets.html?rules=2014",
   "sheets.html?rules=2024",
   "sheets.html?pack=owlbear-arms",
+  "sheets.html?pack=wedding&rules=2014",
+  "sheets.html?pack=wedding&rules=2024",
   ...[2, 3, 4, 5, 6].flatMap(level => [
     "sheets.html?pack=oakhaven-" + level + "&rules=2014",
     "sheets.html?pack=oakhaven-" + level + "&rules=2024"
