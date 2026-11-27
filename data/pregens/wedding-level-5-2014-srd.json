@@ -199,14 +199,27 @@
           "bonus": 8,
           "damage": "1d6+5",
           "type": "piercing",
-          "notes": "2014 trident: versatile 1d8+5; thrown 20/60; Extra Attack, two attacks"
+          "notes": "2014 trident: versatile 1d8+5; thrown 20/60; Extra Attack, two attacks",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "STR",
+          "extras": [
+            {
+              "name": "Weapon +1",
+              "bonus": 1
+            }
+          ]
         },
         {
           "name": "Javelin",
           "bonus": 7,
           "damage": "1d6+4",
           "type": "piercing",
-          "notes": "thrown 30/120; 3 carried; no magic bonus"
+          "notes": "thrown 30/120; 3 carried; no magic bonus",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "STR",
+          "extras": []
         }
       ],
       "bonusActions": [
@@ -434,8 +447,8 @@
         },
         "persuasion": {
           "ability": "CHA",
-          "bonus": 1,
-          "proficient": false,
+          "bonus": 4,
+          "proficient": true,
           "expertise": false
         },
         "religion": {
@@ -463,7 +476,7 @@
           "expertise": false
         }
       },
-      "skills": "Insight +7, Medicine +7, Religion +2",
+      "skills": "Insight +7, Medicine +7, Religion +2, Persuasion +4",
       "ac": 18,
       "acNotes": "chain mail 16 + shield 2",
       "initiative": 0,
@@ -486,7 +499,9 @@
         ],
         "languages": [
           "Common",
-          "Dwarvish"
+          "Dwarvish",
+          "Elvish",
+          "Giant"
         ]
       },
       "attackList": [
@@ -495,18 +510,28 @@
           "bonus": 6,
           "damage": "1d8+3",
           "type": "bludgeoning",
-          "notes": "versatile 1d10+3; one attack"
+          "notes": "versatile 1d10+3; one attack",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "STR",
+          "extras": [
+            {
+              "name": "Weapon +1",
+              "bonus": 1
+            }
+          ]
         },
         {
           "name": "Sacred Flame",
           "bonus": 0,
           "damage": "2d8",
           "type": "radiant",
-          "notes": "Dex save DC 15; no attack roll; ignores cover; 2d8 at level 5"
+          "notes": "Dex save DC 15; no attack roll; ignores cover; 2d8 at level 5",
+          "attackRoll": false
         }
       ],
       "bonusActions": [
-        "Healing Word (1st-level slot): 60 ft., 1d4+3 HP. Disciple of Life adds 3 more (2 + slot level)."
+        "Healing Word (1st-level slot): 60 ft., 1d4+4 HP. Disciple of Life adds 3 more (2 + slot level)."
       ],
       "reactions": [],
       "featureList": [
@@ -566,10 +591,12 @@
           "name": "Holy symbol"
         },
         {
-          "name": "Pearl of Power"
+          "name": "Healer's kit"
         },
         {
-          "name": "Healer's kit"
+          "name": "Diamond worth 300 gp",
+          "qty": 1,
+          "note": "Revivify material component"
         }
       ],
       "gp": 15,
@@ -603,7 +630,7 @@
         "Shelter of the Faithful: You and your companions can receive healing and care at a temple, and you can ask the local priests for support.",
         "Ability Score Improvement: +2 Wisdom, from 16 to 18. No feat was taken."
       ],
-      "gear": "Chain mail, shield, warhammer +1 (SRD Weapon +1), holy symbol, Pearl of Power (SRD, attuned: Magic action in 2024 / action in 2014, regain one expended slot of 3rd level or lower, once until the next dawn), healer's kit, 15 gp. Diamonds for Revivify are not in the pack.",
+      "gear": "Chain mail, shield, warhammer +1 (SRD Weapon +1), holy symbol, healer's kit, one diamond worth 300 gp (the Revivify component), 15 gp.",
       "spellcasting": {
         "ability": "Wisdom",
         "saveDC": 15,
@@ -694,7 +721,7 @@
           "name": "Healing Word",
           "time": "bonus",
           "range": "60 ft.",
-          "effect": "1d4+3 HP. Disciple of Life adds 3."
+          "effect": "1d4+4 HP. Disciple of Life adds 3."
         },
         {
           "level": 1,
@@ -764,7 +791,7 @@
           "name": "Mass Healing Word",
           "time": "bonus",
           "range": "60 ft.",
-          "effect": "Up to 6 creatures regain 1d4+3 HP. Disciple of Life adds 5 to each."
+          "effect": "Up to 6 creatures regain 1d4+4 HP. Disciple of Life adds 5 to each."
         }
       ]
     },
@@ -957,14 +984,27 @@
           "bonus": 8,
           "damage": "1d8+5",
           "type": "piercing",
-          "notes": "finesse; one attack; Sneak Attack +3d6 when you qualify"
+          "notes": "finesse; one attack; Sneak Attack +3d6 when you qualify",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "DEX",
+          "extras": [
+            {
+              "name": "Weapon +1",
+              "bonus": 1
+            }
+          ]
         },
         {
           "name": "Shortbow",
           "bonus": 7,
           "damage": "1d6+4",
           "type": "piercing",
-          "notes": "80/320; Sneak Attack applies; 2014 underwater: this shot has disadvantage inside normal range"
+          "notes": "80/320; Sneak Attack applies; 2014 underwater: this shot has disadvantage inside normal range",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "DEX",
+          "extras": []
         }
       ],
       "bonusActions": [
@@ -1276,23 +1316,36 @@
         "languages": [
           "Common",
           "Elvish",
-          "Primordial"
+          "Giant"
         ]
       },
       "attackList": [
         {
           "name": "Fire Bolt",
-          "bonus": 7,
+          "bonus": 8,
           "damage": "2d10",
           "type": "fire",
-          "notes": "ranged spell 120 ft.; +6 Int/prof, +1 from the wand"
+          "notes": "Intelligence +4 + proficiency +3 + Wand of the War Mage +1. 2d10 Fire at level 5.",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "INT",
+          "extras": [
+            {
+              "name": "Wand of the War Mage",
+              "bonus": 1
+            }
+          ]
         },
         {
           "name": "Dagger",
           "bonus": 5,
           "damage": "1d4+2",
           "type": "piercing",
-          "notes": "finesse, thrown 20/60"
+          "notes": "finesse, thrown 20/60",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "DEX",
+          "extras": []
         }
       ],
       "bonusActions": [
@@ -1305,7 +1358,7 @@
         {
           "name": "Spellcasting",
           "source": "Wizard 1",
-          "text": "Intelligence. Save DC 15. Spell attack +7, or +8 with the wand. Slots 4/3/2. Prepare Intelligence modifier + wizard level = 9. The spellbook holds the rest."
+          "text": "Intelligence. Save DC 15. Spell attack +8 (Intelligence +4 + proficiency +3 + Wand of the War Mage +1). Save DC 15. The wand does not raise the save DC. Slots 4/3/2. Prepare Intelligence modifier + wizard level = 9. The spellbook holds the rest."
         },
         {
           "name": "Arcane Recovery",
@@ -1384,7 +1437,7 @@
         "Dagger. +5 to hit; 1d4+2 piercing; finesse; thrown 20/60."
       ],
       "features": [
-        "Spellcasting: Intelligence. Save DC 15. Spell attack +7, or +8 with the wand. Slots 4/3/2. Prepare Intelligence modifier + wizard level = 9. The spellbook holds the rest.",
+        "Spellcasting: Intelligence. Save DC 15. Spell attack +8 (Intelligence +4 + proficiency +3 + Wand of the War Mage +1). Save DC 15. The wand does not raise the save DC. Slots 4/3/2. Prepare Intelligence modifier + wizard level = 9. The spellbook holds the rest.",
         "Arcane Recovery: Once per day, at the end of a short rest, recover spell slots totaling 3 levels. None can be 6th level or higher.",
         "Sculpt Spells: When you cast an evocation that affects other creatures you can see, choose 1 + the spell's level of them. They automatically succeed and take no damage if they would take half.",
         "Ritual Casting: You can cast a ritual in your spellbook as a ritual even if you did not prepare it. Add 10 minutes. Water Breathing is a ritual.",
@@ -1410,7 +1463,8 @@
           "Fire Bolt",
           "Ray of Frost",
           "Mage Hand",
-          "Minor Illusion"
+          "Minor Illusion",
+          "Light"
         ],
         "prepared": [
           "Mage Armor",
@@ -1422,7 +1476,13 @@
           "Fireball",
           "Lightning Bolt"
         ],
-        "freePrepared": []
+        "freePrepared": [],
+        "attackExtras": [
+          {
+            "name": "Wand of the War Mage",
+            "bonus": 1
+          }
+        ]
       },
       "spellList": [
         {
@@ -1430,14 +1490,14 @@
           "name": "Fire Bolt",
           "time": "action",
           "range": "120 ft.",
-          "effect": "Ranged spell +7. 2d10 fire. A flammable object ignites if it is not worn or carried."
+          "effect": "Ranged spell +8. 2d10 fire. A flammable object ignites if it is not worn or carried."
         },
         {
           "level": 0,
           "name": "Ray of Frost",
           "time": "action",
           "range": "60 ft.",
-          "effect": "Ranged spell +7. 2d8 cold at level 5, and the target's speed is reduced by 10 feet until the start of your next turn."
+          "effect": "Ranged spell +8. 2d8 cold at level 5, and the target's speed is reduced by 10 feet until the start of your next turn."
         },
         {
           "level": 0,
@@ -1500,7 +1560,7 @@
           "name": "Scorching Ray",
           "time": "action",
           "range": "120 ft.",
-          "effect": "Three rays, spell attack +7, 2d6 fire each. Sculpt Spells does not apply; this is not an area."
+          "effect": "Three rays, spell attack +8, 2d6 fire each. Sculpt Spells does not apply; this is not an area."
         },
         {
           "level": 3,
@@ -1521,7 +1581,14 @@
           "name": "Water Breathing",
           "time": "action or ritual",
           "range": "30 ft.",
-          "effect": "Ritual only. Not prepared. From the spellbook, 10 extra minutes. Up to ten creatures breathe water for 1 hour. This is the 2014 duration."
+          "effect": "Ritual. Not prepared. Up to ten willing creatures you can see breathe water for 24 hours. That is the 2014 spell. The potion, which is a different item, lasts 1 hour."
+        },
+        {
+          "level": 0,
+          "name": "Light",
+          "time": "action",
+          "range": "touch",
+          "effect": "Class cantrip. One object sheds bright light in a 20-foot radius and dim light for another 20 feet, for 1 hour. Covering the object blocks the light. No damage, so it does not scale at level 5."
         }
       ]
     },
@@ -1682,7 +1749,7 @@
       },
       "skills": "Animal Handling +6, Nature +3, Perception +6, Stealth +6, Survival +6",
       "ac": 16,
-      "acNotes": "scale mail 14 + Dexterity 2 (Dexterity is +3; medium armor caps it at +2)",
+      "acNotes": "scale mail 14 + Dexterity 2 (Dexterity is +3; medium armor caps it at +2). Stealth: Disadvantage (scale mail).",
       "initiative": 3,
       "speedFt": 30,
       "hp": 44,
@@ -1710,14 +1777,31 @@
           "bonus": 9,
           "damage": "1d8+4",
           "type": "piercing",
-          "notes": "150/600; Extra Attack, two attacks; Colossus Slayer +1d8 once per turn if the target is already hurt"
+          "notes": "150/600; Extra Attack, two attacks; Colossus Slayer +1d8 once per turn if the target is already hurt",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "DEX",
+          "extras": [
+            {
+              "name": "Archery",
+              "bonus": 2
+            },
+            {
+              "name": "Weapon +1",
+              "bonus": 1
+            }
+          ]
         },
         {
           "name": "Shortsword",
           "bonus": 6,
           "damage": "1d6+3",
           "type": "piercing",
-          "notes": "finesse; one of the Extra Attacks can be this"
+          "notes": "finesse; one of the Extra Attacks can be this",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "DEX",
+          "extras": []
         }
       ],
       "bonusActions": [
@@ -1821,7 +1905,7 @@
         "Tide Reader: Fishers and ferry crews treat you as one of their own for a meal, a heading, or a warning about a reef.",
         "Ability Score Improvement: +2 Dexterity, from 15 to 17. No feat was taken."
       ],
-      "gear": "Scale mail, longbow +1 (SRD Weapon +1), 20 arrows, shortsword, explorer's pack, 11 gp. Water Breathing is not on this 2014 known-spell list; Pip or a pearl covers the dive.",
+      "gear": "Scale mail (Stealth disadvantage), longbow +1 (SRD Weapon +1), 20 arrows, shortsword, explorer's pack, 11 gp. Water Breathing is not on this 2014 known-spell list; Pip or a pearl covers the dive.",
       "spellcasting": {
         "ability": "Wisdom",
         "saveDC": 14,
@@ -2056,14 +2140,27 @@
           "bonus": 8,
           "damage": "1d6+5",
           "type": "piercing",
-          "notes": "versatile 1d8+5; thrown 20/60; Extra Attack, two attacks. 2014 Divine Smite is not a spell: when you hit, spend a slot for +2d8 radiant, +1d8 per slot level above 1st, +1d8 more if the target is an undead or a fiend."
+          "notes": "versatile 1d8+5; thrown 20/60; Extra Attack, two attacks. 2014 Divine Smite is not a spell: when you hit, spend a slot for +2d8 radiant, +1d8 per slot level above 1st, +1d8 more if the target is an undead or a fiend.",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "STR",
+          "extras": [
+            {
+              "name": "Weapon +1",
+              "bonus": 1
+            }
+          ]
         },
         {
           "name": "Javelin",
           "bonus": 7,
           "damage": "1d6+4",
           "type": "piercing",
-          "notes": "thrown 30/120"
+          "notes": "thrown 30/120",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "STR",
+          "extras": []
         }
       ],
       "bonusActions": [

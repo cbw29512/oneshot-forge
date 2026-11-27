@@ -227,10 +227,10 @@ function sheetHtml() {
       '<div class="beyond-stat"><small>Initiative</small><b>' + sign(mod("dex")) + '</b></div>' +
       '<div class="beyond-stat"><small>Speed</small><b>30</b></div>' +
       '<div class="beyond-stat beyond-hp"><small>Hit Points</small><b>' + hp + '</b></div>' +
-      '<div class="beyond-stat pr-temp-hp"><small>Temp HP</small><b></b></div>' +
+      '<div class="beyond-stat pr-temp-hp"><small>Temporary Hit Points</small><b></b></div>' +
     '</div>' +
     '<div class="beyond-meta pr-hp-grid">' +
-      '<div class="beyond-write pr-current-hp"><small>Current HP</small><b></b></div>' +
+      '<div class="beyond-write pr-current-hp"><small>Current Hit Points</small><b></b></div>' +
       '<div class="beyond-write"><small>Hit Dice</small><b>' + Math.max(n, 1) + 'd' + c.hd + '</b></div>' +
       '<div class="beyond-write beyond-death"><small>Death Saves</small><span>Success ○ ○ ○</span><span>Failure ○ ○ ○</span></div>' +
       '<div class="beyond-write"><small>Heroic Inspiration</small><b>○</b></div>' +

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Node 22 or newer. This script uses the built-in fetch/WebSocket client that ships with Node 22.
 import { spawn, execFileSync } from "node:child_process";
 import fs from "node:fs";
 import http from "node:http";
@@ -35,8 +36,8 @@ for (const required of [
   "Print this character",
   "Print all",
   "Saving Throws — All Six",
-  "Current HP",
-  "Temp HP",
+  "Current Hit Points",
+  "Temporary Hit Points",
   "Death Saves",
   "Resources & Defenses",
   "Passive Perception",
@@ -212,14 +213,71 @@ function abilityMod(score) {
   return Math.floor((Number(score) - 10) / 2);
 }
 
+const ABILITY_KEY = {
+  STR: "STR", DEX: "DEX", CON: "CON", INT: "INT", WIS: "WIS", CHA: "CHA",
+  Strength: "STR", Dexterity: "DEX", Constitution: "CON", Intelligence: "INT", Wisdom: "WIS", Charisma: "CHA"
+};
+const ATTACK_EXTRAS = new Set(["Archery", "Weapon +1", "Wand of the War Mage"]);
+const MASTERY_CLASS = /fighter|barbarian|paladin|ranger|rogue/i;
+const CANTRIP_DICE = {
+  "Fire Bolt": { 1: "1d10", 5: "2d10", 11: "3d10", 17: "4d10" },
+  "Ray of Frost": { 1: "1d8", 5: "2d8", 11: "3d8", 17: "4d8" },
+  "Sacred Flame": { 1: "1d8", 5: "2d8", 11: "3d8", 17: "4d8" },
+  "Shocking Grasp": { 1: "1d8", 5: "2d8", 11: "3d8", 17: "4d8" }
+};
+// SRD 5.2.1 feat names confirmed in the feat chapter. Lucky is absent on purpose.
+const SRD_2024_FEATS = new Set([
+  "Alert", "Magic Initiate", "Savage Attacker", "Skilled",
+  "Ability Score Improvement", "Grappler",
+  "Archery", "Defense", "Great Weapon Fighting", "Two-Weapon Fighting",
+  "Boon of Combat Prowess", "Boon of Dimensional Travel", "Boon of Fate",
+  "Boon of Irresistible Offense", "Boon of Spell Recall", "Boon of the Night Spirit", "Boon of Truesight"
+]);
+const REPEATABLE_FEATS = new Set(["Skilled", "Ability Score Improvement"]);
+const PREPARED_2024 = {
+  cleric: { 5: 9 },
+  wizard: { 5: 9 },
+  paladin: { 5: 6 },
+  ranger: { 5: 6 }
+};
+
+function scoreKey(ability) {
+  return ABILITY_KEY[ability] || ability;
+}
+
 function weddingPreparedCap(rules, pc) {
   const className = String(pc.className || pc.class || "");
   const level = Number(pc.level) || 5;
+  if (rules === "2024") {
+    if (/cleric/i.test(className)) return PREPARED_2024.cleric[level] ?? null;
+    if (/wizard/i.test(className)) return PREPARED_2024.wizard[level] ?? null;
+    if (/paladin/i.test(className)) return PREPARED_2024.paladin[level] ?? null;
+    if (/ranger/i.test(className)) return PREPARED_2024.ranger[level] ?? null;
+    return null;
+  }
   if (/cleric/i.test(className)) return abilityMod(pc.scores.WIS) + level;
   if (/wizard/i.test(className)) return abilityMod(pc.scores.INT) + level;
   if (/paladin/i.test(className)) return abilityMod(pc.scores.CHA) + Math.floor(level / 2);
-  if (/ranger/i.test(className)) return rules === "2014" ? 4 : 6;
+  if (/ranger/i.test(className)) return 4;
   return null;
+}
+
+function cantripDice(name, level) {
+  const row = CANTRIP_DICE[name];
+  if (!row) return null;
+  if (level >= 17) return row[17];
+  if (level >= 11) return row[11];
+  if (level >= 5) return row[5];
+  return row[1];
+}
+
+function featRecord(feature) {
+  const name = String(feature.name || "");
+  const source = String(feature.source || "");
+  const base = name.replace(/^Fighting Style:\s*/i, "").replace(/\s*\([^)]*\)\s*$/, "").trim();
+  const listed = /\bfeat\b/i.test(source) || /^Fighting Style:/i.test(name) || SRD_2024_FEATS.has(base) || base === "Lucky";
+  if (!listed) return null;
+  return { base, key: name.replace(/^Fighting Style:\s*/i, "").trim() };
 }
 
 function checkWeddingPregens(packPath, pack) {
@@ -227,6 +285,7 @@ function checkWeddingPregens(packPath, pack) {
   for (const pc of pack.characters || []) {
     const printed = [
       ...(pc.features || []),
+      ...(pc.attacks || []),
       ...((pc.featureList || []).map(feature => (feature.name || "") + ": " + (feature.text || "")))
     ].join("\n");
     const match = printed.match(WEDDING_ASI);
@@ -239,7 +298,101 @@ function checkWeddingPregens(packPath, pack) {
       if (toScore !== fromScore + 2) errors.push(pc.name + " (" + rules + ") ability score increase does not add 2");
       if (pc.scores?.[ability] !== toScore) errors.push(pc.name + " (" + rules + ") " + ability + " is " + pc.scores?.[ability] + " but the increase says " + toScore);
     }
+    const className = String(pc.className || pc.class || "");
+    const level = Number(pc.level) || 5;
+    const masteryText = [
+      printed,
+      ...((pc.attackList || []).map(attack => (attack.name || "") + " " + (attack.notes || "")))
+    ].join("\n");
+    if (/\bmastery\b/i.test(masteryText) && !MASTERY_CLASS.test(className)) {
+      errors.push(pc.name + " (" + rules + ") lists weapon mastery and " + className + " does not grant it");
+    }
+    for (const attack of pc.attackList || []) {
+      if (attack.attackRoll === false) continue;
+      const key = scoreKey(attack.ability);
+      if (!key || pc.scores?.[key] == null) {
+        errors.push(pc.name + " (" + rules + ") attack " + attack.name + " has no ability for the to-hit check");
+        continue;
+      }
+      let extra = 0;
+      for (const item of attack.extras || []) {
+        if (!ATTACK_EXTRAS.has(item.name)) errors.push(pc.name + " (" + rules + ") attack " + attack.name + " lists an unknown bonus: " + item.name);
+        extra += Number(item.bonus) || 0;
+      }
+      const expected = abilityMod(pc.scores[key]) + (attack.proficient === false ? 0 : Number(pc.proficiency) || 0) + extra;
+      if (Number(attack.bonus) !== expected) {
+        errors.push(pc.name + " (" + rules + ") " + attack.name + " to-hit is +" + attack.bonus + " and the listed parts add to +" + expected);
+      }
+      const dice = cantripDice(attack.name, level);
+      if (dice) {
+        const shown = (attack.damage || "") + " " + (attack.notes || "");
+        if (!shown.includes(dice)) errors.push(pc.name + " (" + rules + ") " + attack.name + " should show " + dice + " at level " + level);
+      }
+    }
+    for (const spell of pc.spellList || []) {
+      if (Number(spell.level) !== 0) continue;
+      const dice = cantripDice(spell.name, level);
+      if (!dice) continue;
+      if (!String(spell.effect || "").includes(dice)) {
+        errors.push(pc.name + " (" + rules + ") cantrip " + spell.name + " should show " + dice + " at level " + level);
+      }
+    }
     const casting = pc.spellcasting;
+    if (casting && casting.ability) {
+      const key = scoreKey(casting.ability);
+      const spellMod = abilityMod(pc.scores[key]);
+      const proficiency = Number(pc.proficiency) || 0;
+      let spellExtra = 0;
+      for (const item of casting.attackExtras || []) {
+        if (!ATTACK_EXTRAS.has(item.name)) errors.push(pc.name + " (" + rules + ") spell attack lists an unknown bonus: " + item.name);
+        spellExtra += Number(item.bonus) || 0;
+      }
+      const expectedAttack = spellMod + proficiency + spellExtra;
+      const expectedDC = 8 + spellMod + proficiency;
+      if (Number(casting.attack) !== expectedAttack) {
+        errors.push(pc.name + " (" + rules + ") spell attack is +" + casting.attack + " and ability + proficiency + listed bonuses are +" + expectedAttack);
+      }
+      if (Number(casting.saveDC) !== expectedDC) {
+        errors.push(pc.name + " (" + rules + ") spell save DC is " + casting.saveDC + " and 8 + modifier + proficiency is " + expectedDC);
+      }
+      const spellLines = (pc.spellList || []).map(spell => spell.effect || "").join("\n") + "\n" + printed;
+      for (const hit of spellLines.matchAll(/(?:spell attack|ranged spell|melee spell attack) \+(\d+)/gi)) {
+        if (Number(hit[1]) !== expectedAttack) {
+          errors.push(pc.name + " (" + rules + ") prints spell attack +" + hit[1] + " and the sheet's attack bonus is +" + expectedAttack);
+        }
+      }
+      for (const spell of pc.spellList || []) {
+        if (!/cure wounds|healing word|prayer of healing|mass cure wounds|^heal$/i.test(spell.name || "")) continue;
+        const effect = String(spell.effect || "");
+        const printedMods = [];
+        const diceMod = effect.match(/(\d+d\d+)\s*\+\s*(\d+)/);
+        if (diceMod) printedMods.push(Number(diceMod[2]));
+        const namedMod = effect.match(/modifier \((\d+)\)/i);
+        if (namedMod) printedMods.push(Number(namedMod[1]));
+        for (const printedMod of printedMods) {
+          if (printedMod !== spellMod) {
+            errors.push(pc.name + " (" + rules + ") " + spell.name + " adds +" + printedMod + " and the spellcasting modifier is +" + spellMod);
+          }
+        }
+      }
+    }
+    if (rules === "2024") {
+      const seen = new Map();
+      for (const feature of pc.featureList || []) {
+        const feat = featRecord(feature);
+        if (!feat) continue;
+        if (!SRD_2024_FEATS.has(feat.base)) {
+          errors.push(pc.name + " (2024) lists " + feature.name + ", which is not an SRD 5.2.1 feat");
+        }
+        seen.set(feat.key, (seen.get(feat.key) || 0) + 1);
+      }
+      for (const [key, count] of seen) {
+        const base = key.replace(/\s*\([^)]*\)\s*$/, "");
+        if (count > 1 && !REPEATABLE_FEATS.has(base)) {
+          errors.push(pc.name + " (2024) lists " + key + " more than once");
+        }
+      }
+    }
     if (!casting || !Array.isArray(casting.prepared)) continue;
     const cap = weddingPreparedCap(rules, pc);
     if (cap == null) continue;
@@ -249,7 +402,11 @@ function checkWeddingPregens(packPath, pack) {
     }
     const free = new Set(casting.freePrepared || []);
     const counted = casting.prepared.filter(name => !free.has(name));
-    if (counted.length > cap) errors.push(pc.name + " (" + rules + ") prepares " + counted.length + " spells and the cap is " + cap);
+    if (rules === "2024") {
+      if (counted.length !== cap) errors.push(pc.name + " (2024) prepares " + counted.length + " spells and the level-" + (Number(pc.level) || 5) + " class table says " + cap);
+    } else if (counted.length > cap) {
+      errors.push(pc.name + " (2014) prepares " + counted.length + " spells and the cap is " + cap);
+    }
   }
 }
 
