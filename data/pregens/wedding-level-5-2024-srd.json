@@ -198,8 +198,8 @@
       "attackList": [
         {
           "name": "Trident +1",
-          "bonus": 8,
-          "damage": "1d8+5",
+          "bonus": 7,
+          "damage": "1d8+4",
           "type": "piercing",
           "notes": "2024 trident: 1d8 piercing, versatile 1d10, thrown 20/60, mastery Topple. Extra Attack: two attacks. Topple save DC 14 (8 + Strength 3 + proficiency 3). The weapon's +1 is already in the attack bonus and damage; it is not added to the save DC."
         },
@@ -324,7 +324,7 @@
       "saves": "Str +6, Con +5",
       "speed": "30 ft.",
       "attacks": [
-        "Trident +1. +8 to hit; 1d8+5 piercing; versatile 1d10+5; thrown 20/60. Extra Attack: two attacks. Topple: on a hit, a Large or smaller creature makes a Constitution saving throw DC 14 or has the Prone condition.",
+        "Trident +1. +7 to hit; 1d8+4 piercing; versatile 1d10+4; thrown 20/60. Extra Attack: two attacks. Topple: on a hit, a Large or smaller creature makes a Constitution saving throw DC 14 or has the Prone condition.",
         "Javelin. +6 to hit; 1d6+3 piercing; thrown 30/120. Slow: on a hit, reduce the target's Speed by 10 feet until the start of your next turn."
       ],
       "features": [
@@ -1771,7 +1771,7 @@
       "attackList": [
         {
           "name": "Longbow +1",
-          "bonus": 8,
+          "bonus": 9,
           "damage": "1d8+4",
           "type": "piercing",
           "notes": "150/600; mastery Slow; Archery +2 is included; Extra Attack"
@@ -1810,7 +1810,7 @@
         {
           "name": "Fighting Style: Archery",
           "source": "Ranger 2",
-          "text": "+2 to attack rolls with ranged weapons. Already in the longbow +8."
+          "text": "+2 to attack rolls with ranged weapons. Already in the longbow +9."
         },
         {
           "name": "Hunter's Prey: Colossus Slayer",
@@ -1872,7 +1872,7 @@
       "saves": "Str +4, Dex +6",
       "speed": "30 ft.",
       "attacks": [
-        "Longbow +1. +8 to hit (Dex 3 + prof 3 + Archery 2 + weapon 1); 1d8+4 piercing; range 150/600. Extra Attack: two attacks. Slow: on a hit, the target's Speed drops by 10 feet until the start of your next turn. Colossus Slayer: +1d8 once per turn if the target is missing any Hit Points.",
+        "Longbow +1. +9 to hit (Dex 3 + prof 3 + Archery 2 + weapon 1); 1d8+4 piercing; range 150/600. Extra Attack: two attacks. Slow: on a hit, the target's Speed drops by 10 feet until the start of your next turn. Colossus Slayer: +1d8 once per turn if the target is missing any Hit Points.",
         "Shortsword. +6 to hit; 1d6+3 piercing. Vex: a damaging hit gives Advantage on your next attack against that creature before the end of your next turn."
       ],
       "features": [
@@ -1880,7 +1880,7 @@
         "Favored Enemy: Wisdom. Save DC 13. Spell attack +5. Slots 4/2. Six prepared spells, all of 1st or 2nd level. Pass without Trace is the group's quiet approach.",
         "Weapon Mastery: Two weapons: Longbow (Slow) and Shortsword (Vex).",
         "Deft Explorer: Expertise in Survival. Already in the bonus. Two extra languages: Elvish and Primordial.",
-        "Fighting Style: Archery: +2 to attack rolls with ranged weapons. Already in the longbow +8.",
+        "Fighting Style: Archery: +2 to attack rolls with ranged weapons. Already in the longbow +9.",
         "Hunter's Prey: Colossus Slayer: Once per turn, a weapon hit deals an extra 1d8 damage if the target is missing any Hit Points. After a Short or Long Rest you may switch this to Horde Breaker.",
         "Extra Attack: Attack twice when you take the Attack action.",
         "Alert: Add proficiency (+3) to Initiative. Already in +6. You may swap Initiative with one willing ally who is not Incapacitated.",

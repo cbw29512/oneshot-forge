@@ -112,8 +112,34 @@ function renderFlow(adventure) {
 function statButton(name) {
   return '<button type="button" class="npc-link" data-stat="' + esc(name) + '">' + esc(name) + '</button>';
 }
-function statPopupHtml(encounter) {
+function editionSections(text) {
+  const body = String(text || "").replace(/\r\n/g, "\n").trim();
+  if (!body) return [];
+  const markers = ["\n\n2024 (SRD 5.2.1).", "\n\nHOMEBREW — Bell Avatar of Serevath. Gargantuan Beast"];
+  const cuts = markers.map(marker => body.indexOf(marker)).filter(index => index > 0);
+  if (!cuts.length) {
+    return [
+      { heading: "2014", text: body },
+      { heading: "2024", text: body }
+    ];
+  }
+  const cut = Math.min(...cuts);
+  return [
+    { heading: "2014", text: body.slice(0, cut).trim() },
+    { heading: "2024", text: body.slice(cut).trim() }
+  ];
+}
+function creatureAppendixHtml(creature) {
+  return '<h4>' + esc(creature.name) + '</h4>' + editionSections(creature.statBlock).map(section =>
+    '<h5 class="edition-heading">' + esc(section.heading) + '</h5>' +
+    '<pre class="stat-block">' + esc(section.text) + '</pre>'
+  ).join("");
+}
+function statPopupHtml(encounter, adventure) {
   const m = encounter.mechanics || {};
+  const quick = ((adventure && adventure.quickrun && adventure.quickrun.encounters) || [])
+    .find(item => item.id === encounter.id);
+  const creatures = (quick && quick.creatures) || [];
   return '<h3>' + esc(encounter.name) + '</h3>' +
     '<p class="muted">' + esc(encounter.type || "Creature") + '</p>' +
     '<div class="statline">' +
@@ -124,7 +150,8 @@ function statPopupHtml(encounter) {
     '</div>' +
     '<p><span class="label">Attack.</span> ' + esc(m.basicAttack || "No attack listed.") + '</p>' +
     (m.attacksPerTurn > 1 ? '<p><span class="label">Multiattack.</span> ' + esc(m.attacksPerTurn) + '</p>' : '') +
-    '<p><span class="label">Trait.</span> ' + esc(m.signature || encounter.special || "—") + '</p>';
+    '<p><span class="label">Trait.</span> ' + esc(m.signature || encounter.special || "—") + '</p>' +
+    creatures.map(creatureAppendixHtml).join("");
 }
 function encounterBlock(encounter) {
   return '<div class="encounter-block">' +
@@ -145,11 +172,12 @@ function renderStatAppendix(adventure) {
     host.innerHTML = "<h2>Appendix: stat blocks</h2><div class='appendix-grid'></div>";
     document.querySelector("main").appendChild(host);
   }
-  const blocks = (adventure.encounters || []).filter(e => e.mechanics);
+  const blocks = (adventure.encounters || []).filter(e => e.mechanics && e.name);
+  host.querySelector(".appendix-grid").classList.add("stat-appendix-grid");
   host.querySelector(".appendix-grid").innerHTML = blocks.map(e =>
-    '<article class="npc-card" id="stat-' + esc(e.id) + '">' + statPopupHtml(e) + '</article>'
+    '<article class="npc-card" id="stat-' + esc(e.id) + '">' + statPopupHtml(e, adventure) + '</article>'
   ).join("") || "<p>No combat blocks in this adventure.</p>";
-  window.__statBlocks = Object.fromEntries(blocks.map(e => [e.name, statPopupHtml(e)]));
+  window.__statBlocks = Object.fromEntries(blocks.map(e => [e.name, statPopupHtml(e, adventure)]));
 }
 function openStat(name) {
   let pop = document.getElementById("stat-pop");
