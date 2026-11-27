@@ -193,6 +193,66 @@ for (const packPath of [
   }
 }
 
+const WEDDING_ASI = /\+2 (Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma), from (\d+) to (\d+)/;
+const ASI_ABILITY = { Strength: "STR", Dexterity: "DEX", Constitution: "CON", Intelligence: "INT", Wisdom: "WIS", Charisma: "CHA" };
+const WEDDING_FREE = {
+  "2014": {
+    "Maren Coil": ["Bless", "Cure Wounds", "Lesser Restoration", "Spiritual Weapon", "Beacon of Hope", "Revivify"],
+    "Cade Brine": ["Protection from Evil and Good", "Sanctuary", "Lesser Restoration", "Zone of Truth"]
+  },
+  "2024": {
+    "Maren Coil": ["Bless", "Cure Wounds", "Aid", "Lesser Restoration", "Mass Healing Word", "Revivify"],
+    "Quill Ashen": ["Detect Magic", "Misty Step", "Shield"],
+    "Bram Tide": ["Hunter's Mark"],
+    "Cade Brine": ["Divine Smite", "Find Steed", "Protection from Evil and Good", "Shield of Faith", "Aid", "Zone of Truth", "Bless"]
+  }
+};
+
+function abilityMod(score) {
+  return Math.floor((Number(score) - 10) / 2);
+}
+
+function weddingPreparedCap(rules, pc) {
+  const className = String(pc.className || pc.class || "");
+  const level = Number(pc.level) || 5;
+  if (/cleric/i.test(className)) return abilityMod(pc.scores.WIS) + level;
+  if (/wizard/i.test(className)) return abilityMod(pc.scores.INT) + level;
+  if (/paladin/i.test(className)) return abilityMod(pc.scores.CHA) + Math.floor(level / 2);
+  if (/ranger/i.test(className)) return rules === "2014" ? 4 : 6;
+  return null;
+}
+
+function checkWeddingPregens(packPath, pack) {
+  const rules = packPath.includes("2024") ? "2024" : "2014";
+  for (const pc of pack.characters || []) {
+    const printed = [
+      ...(pc.features || []),
+      ...((pc.featureList || []).map(feature => (feature.name || "") + ": " + (feature.text || "")))
+    ].join("\n");
+    const match = printed.match(WEDDING_ASI);
+    if (!match) {
+      errors.push(pc.name + " (" + rules + ") is missing the level-4 ability score increase");
+    } else {
+      const ability = ASI_ABILITY[match[1]];
+      const fromScore = Number(match[2]);
+      const toScore = Number(match[3]);
+      if (toScore !== fromScore + 2) errors.push(pc.name + " (" + rules + ") ability score increase does not add 2");
+      if (pc.scores?.[ability] !== toScore) errors.push(pc.name + " (" + rules + ") " + ability + " is " + pc.scores?.[ability] + " but the increase says " + toScore);
+    }
+    const casting = pc.spellcasting;
+    if (!casting || !Array.isArray(casting.prepared)) continue;
+    const cap = weddingPreparedCap(rules, pc);
+    if (cap == null) continue;
+    const allowed = new Set((WEDDING_FREE[rules] && WEDDING_FREE[rules][pc.name]) || []);
+    for (const name of casting.freePrepared || []) {
+      if (!allowed.has(name)) errors.push(pc.name + " (" + rules + ") marks " + name + " free, and that spell is not always prepared");
+    }
+    const free = new Set(casting.freePrepared || []);
+    const counted = casting.prepared.filter(name => !free.has(name));
+    if (counted.length > cap) errors.push(pc.name + " (" + rules + ") prepares " + counted.length + " spells and the cap is " + cap);
+  }
+}
+
 for (const packPath of [
   "data/pregens/quiet-seals-level-4-2014-srd.json",
   "data/pregens/quiet-seals-level-4-2024-srd.json",
@@ -229,6 +289,7 @@ for (const packPath of [
       if (!pc.spellcasting?.slots) errors.push(pc.name + " missing spell slots");
     }
   }
+  if (packPath.includes("wedding-level-5")) checkWeddingPregens(packPath, pack);
 }
 
 function chromePath() {

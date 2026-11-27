@@ -7,7 +7,7 @@
     "partyLevel": 5,
     "partySize": 4,
     "partySizeRange": "3–6 players (tuned for 4)",
-    "durationMinutes": 240,
+    "durationMinutes": 210,
     "tone": [
       "gothic nautical horror",
       "wedding time loop",
@@ -24,7 +24,7 @@
   "setup": {
     "pitch": "A coerced wedding on Veyra repeats every midnight. The captain the bride loved has been bound into a stolen shape, and the last body of a lost octopus god is chained under the drowned bell.",
     "openingLocation": "The ferry Little Promise, three in the afternoon, with Veyra in sight",
-    "gmSummary": "Lady Seraphine Vale loved the privateer Malachar Vane. King Aldric Renn took the crown, coerced the marriage, and stole the unfinished law of Serevath, a lost octopus god, to bind Malachar into an octopus-like coat until the wedding held. Serevath's only remaining law is that a broken tide returns to the morning it left. That law is the loop. The Bellward, a salt-fog bound to the drowned bell, is the oath's weather. The Bell Avatar under Old Bell Shoal is Serevath's last body, Gargantuan, homebrew, challenge rating 20. Level-5 characters cannot win against it. If they attack it, they die, and the same law puts them back on the ferry. The curse ends when original first-keel wood of the Widow's Grin strikes Malachar twice, once above the water and once below, and the true form then falls; or when Seraphine breaks the oath ring with that wood and refuses the marriage. New timber does nothing. The avatar is not the villain to kill.",
+    "gmSummary": "Lady Seraphine Vale loved the privateer Malachar Vane. King Aldric Renn took the crown, coerced the marriage, and stole the unfinished law of Serevath, a lost octopus god, to bind Malachar into an octopus-like coat until the wedding held. Serevath's only remaining law is that a broken tide returns to the morning it left. That law is the loop. The Bellward, a salt-fog bound to the drowned bell, is the oath's weather. The Bell Avatar under Old Bell Shoal is Serevath's last body, Gargantuan, homebrew, challenge rating 20. Level-5 characters cannot win against it. If they attack it, they die, and the same law puts them back on the ferry. The curse ends when original first-keel wood of the Widow's Grin strikes Malachar twice, once above the water and once below, and the true form then falls; or when Seraphine breaks the vow ring with that wood and refuses the marriage. New timber does nothing. The avatar is not the villain to kill.",
     "background": "Serevath was an octopus god of tides that do not end. The god is lost. No living church on Veyra keeps the name. The last flesh is chained in the wreck by Aldric's tide-oath. Villagers are living people. They do not rot. They do not see their circular scars until the surface curse breaks, and they call the scars birthmarks. Damar Voss remembers every return. Pip Thistlewick forgets. The red lantern is both a wrecker mark and Jun Keel's warning. Aldric started the curse. He does not run the loop now.",
     "standaloneStart": "The party wakes on the Little Promise already paid for a wedding. This adventure is not part of the Oakhaven series and does not use the Quiet Seals cast.",
     "characterPressure": "Seraphine wants the theft undone without butchery. Aldric wants the wedding to make his crown feel safe. Malachar wants the oath ended and believes he must be struck. Damar wants the god left alone. Serevath wants the stolen law returned and will rewind anyone who tries to kill its last body."
@@ -79,7 +79,7 @@
       ],
       "knows": [
         "The fare was paid",
-        "A page in the coat pocket is the ritual for Water Breathing",
+        "A page in the coat pocket is a story effect, not a spell slot: ten quiet minutes of the Water Breathing ritual when asked",
         "The bell under the water answers the ferry bell"
       ],
       "believes": [
@@ -91,7 +91,7 @@
       "cannotKnow": [
         "Pip cannot know that the day has already repeated."
       ],
-      "questFunction": "Opens the adventure, forgets each return, and can still ritual-cast Water Breathing from the page when asked.",
+      "questFunction": "Opens the adventure and forgets each return. The page in his coat is a story effect, not a spell slot and not a class feature: ten minutes of the Water Breathing ritual when they ask.",
       "tableDialogue": [
         "Veyra in sight! You paid for a wedding, so you had best not miss it.",
         "The list already has your names. I have a very tidy hand, even when I do not remember writing.",
@@ -181,7 +181,7 @@
       "cannotKnow": [
         "She cannot know a way to kill the body under the bell. There is not one."
       ],
-      "questFunction": "Holds the noncombat ending: with first-keel wood in her hand she can break the oath ring and refuse.",
+      "questFunction": "Holds the noncombat ending: with first-keel wood in her hand she can break the vow ring and refuse.",
       "tableDialogue": [
         "I will say the vow if it saves him. I will not say it if it only saves the crown.",
         "Aldric did this. Malachar was a man when I loved him, and he is still that man under the coat.",
@@ -527,7 +527,7 @@
     {
       "id": "loc-harbor",
       "name": "Veyra harbor",
-      "description": "A stone quay dressed for a wedding, garlands over old gouges, Damar's wall at the outer end, and the lane uphill marked with white ribbon."
+      "description": "A stone quay dressed for a wedding, garlands over old gouges, the harbor office with Damar's room behind it, and the lane uphill marked with white ribbon."
     },
     {
       "id": "loc-lane",
@@ -537,7 +537,7 @@
     {
       "id": "loc-court",
       "name": "The wedding court",
-      "description": "An open court of pale stone, an altar with an oath ring on a cushion, benches of powdered guests, and a chapel arch at the inland end."
+      "description": "An open court of pale stone, an altar with a vow ring on a cushion, benches of powdered guests, and a chapel arch at the inland end."
     },
     {
       "id": "loc-palace",
@@ -592,7 +592,7 @@
       "revelation": "Aldric stole Serevath's law and bound Malachar. Malachar did not curse the island.",
       "sources": [
         "Seraphine says Aldric coerced the marriage and used a stolen oath on Malachar.",
-        "The binding fragment is a note in Aldric's hand naming the theft of Serevath's law.",
+        "The binding fragment is a note sewn into the lining of the cushion under the vow ring, in the wedding court. DC 13 Intelligence (Investigation). If the roll fails, Seraphine saw Aldric tuck it there and points if they ask.",
         "Damar saw Aldric speak the oath over the first keel."
       ]
     },
@@ -601,7 +601,7 @@
       "required": true,
       "revelation": "Only original first-keel wood of the Widow's Grin breaks the surface coat. New timber does nothing.",
       "sources": [
-        "The Widow's Grin manifest is a note that says only the first keel remembers.",
+        "The Widow's Grin manifest is under the chapel floorboard with the chest key. DC 12 Intelligence (Investigation). If the roll fails, Father Oren lifts the board, because he hides the collection plate there. The note says only the first keel remembers.",
         "The chapel inscription says the first keel tears the theft.",
         "Damar says his cane is a cut of that keel and that one touch ends the coat."
       ]
@@ -688,19 +688,19 @@
     {
       "id": "enc-raid",
       "type": "combat",
-      "objective": "Break Malachar's surface coat with first-keel wood, or hold him until Seraphine can reach the ring.",
-      "resolution": "The first original-wood hit ends the coat, the regeneration, and the legendary actions. He dissolves toward the shoal. New wood does nothing. Dropping him to 0 without wood only delays him a round.",
-      "talkOut": "He will not surrender the loop. He will stop swinging if they show first-keel wood and a real intention to use it, or if Seraphine stands between them and breaks the oath ring.",
+      "objective": "Break Malachar's surface coat with first-keel wood, or hold him until Seraphine can reach the vow ring.",
+      "resolution": "The first original-wood hit ends the coat, the regeneration, the legendary actions, and Brine Rebirth. He dissolves toward the shoal. New wood does nothing. If he reaches 0 hit points before that wood hit, the coat collapses to brine and he reforms at full hit points at the start of his next turn.",
+      "talkOut": "He will not surrender the loop. He will stop swinging if they show first-keel wood and a real intention to use it, or if Seraphine stands between them and breaks the vow ring.",
       "bypass": "Skip the deck and go to the wreck with wood from the cane, the shard, or the trophy. He still reforms below. The echo ship is not the only road.",
-      "name": "Chapel raid",
+      "name": "Quay raid",
       "mechanics": {
         "ac": 16,
         "hpEach": 120,
         "count": "1 coat, plus raiders",
-        "speed": "30 ft.",
+        "speed": "30 ft., swim 30 ft.",
         "basicAttack": "Cutlass +7 to hit, 7 (1d6 + 4) slashing. Two attacks.",
         "attacksPerTurn": 2,
-        "signature": "Regenerates 5 until the first original-wood hit. The appendix also has the Salt Raider and the Drowned Deckhand."
+        "signature": "Regenerates 5 until the first original-wood hit. Brine Rebirth: at 0 hit points before that hit, the coat collapses to brine and he reforms at full hit points at the start of his next turn. The appendix also has the Salt Raider and the Drowned Deckhand."
       }
     },
     {
@@ -708,8 +708,8 @@
       "type": "combat",
       "objective": "Pass Serevath's avatar without striking it.",
       "resolution": "They pass, or they die and the Return procedure puts them on the ferry. Reducing the avatar to 0 hit points is still the Return, not a win.",
-      "talkOut": "Show the writ, the manifest, Seraphine, a fresh wound from Malachar, or the first wood, and it moves one beam with no check. A new promise works on a DC 15 Charisma (Persuasion) check. A new lie works on a DC 16 Charisma (Deception) check, standing in for its Insight +6. The same lie after a return fails automatically.",
-      "bypass": "The lower crack is outside the ring: 10 minutes, or DC 15 Athletics to hurry. Turning back before an attack is flight, and it does not chase. Ink, a thrown feast, or the ferry bell can draw it to the side of the ring for 10 minutes on a DC 15 group check.",
+      "talkOut": "Show the binding fragment, the manifest, Seraphine, a fresh wound from Malachar, or the first wood, and it moves one beam with no check. A new promise works on a DC 15 Charisma (Persuasion) check. A new lie works on a DC 16 Charisma (Deception) check, standing in for its Insight +6. The same lie after a return fails automatically.",
+      "bypass": "The lower crack is outside the ring: 10 minutes, or DC 15 Athletics to hurry. Turning back before an attack is flight, and it does not chase. Ink, a thrown feast, or the ferry bell can draw it to the side of the ring for 10 minutes on a DC 15 Charisma (Performance) group check.",
       "name": "Bell Avatar of Serevath",
       "mechanics": {
         "ac": 19,
@@ -727,7 +727,7 @@
       "type": "combat",
       "objective": "End the curse with a second wood touch and a fall, or with Seraphine's refusal.",
       "resolution": "After the second wood touch, 0 hit points ends the oath. Before that touch, 0 hit points only reforms him at 40 hit points after two rounds.",
-      "talkOut": "Seraphine breaks the oath ring with first-keel wood and refuses the coerced marriage. He is unmade and not murdered. He will not free himself by promising to stop.",
+      "talkOut": "Seraphine breaks the vow ring with first-keel wood and refuses the coerced marriage. He is unmade and not murdered. He will not free himself by promising to stop.",
       "bypass": "If they never dive, Seraphine can still refuse at the altar with any piece of first-keel wood, and this scene is skipped.",
       "name": "Malachar Vane, true form",
       "mechanics": {
@@ -747,13 +747,13 @@
       "title": "Veyra in sight",
       "purpose": "Hook the wedding and show that the morning is already strange.",
       "pacingClass": "core",
-      "estimatedMinutes": 15,
+      "estimatedMinutes": 10,
       "locationId": "loc-ferry",
       "readAloud": "You wake among folded bedrolls you do not remember packing. Salt air comes through the hatch, and every pack sits where a careful clerk would have put it. A bright voice calls down from the deck. Veyra is in sight, Pip Thistlewick says, and you paid for a wedding, so you had best not miss it. Through the hatch the island is green and gold on a gray sea. Somewhere under the water, a drowned bell answers the ferry's own bell, one stroke late.",
       "gmNotes": [
-        "Start here after every avatar wipe. Read this box again.",
+        "First play starts here. After a Return, do not replay this scene, the channel, or the harbor. Run the 5-minute montage on the wreck notes, then start at the quay with what they remember.",
         "The logbook note has today's date twice. That is the loop clue if they look. DC 10 Intelligence (Investigation).",
-        "Pip forgets. Do not have Pip confess the loop. The page in the coat is the Water Breathing ritual, cast in ten minutes if they ask now or later.",
+        "Pip forgets. Do not have Pip confess the loop. The page in the coat is a story effect, not a spell slot and not a class feature. Ten quiet minutes of the Water Breathing ritual when they ask.",
         "Failed-return count starts at 0. If you arrived here from the Return procedure, increase it before Pip speaks, then tell the players what they kept."
       ],
       "runSteps": [
@@ -788,7 +788,7 @@
       "title": "One roll on the channel",
       "purpose": "Deliver a direction and one rolled channel event.",
       "pacingClass": "core",
-      "estimatedMinutes": 20,
+      "estimatedMinutes": 15,
       "locationId": "loc-channel",
       "readAloud": "The Little Promise leaves the lane and the island grows sharper. Fog sits in banks, not in a wall, and the water smells of iron and flowers. Pip keeps the lead line and hums the wrong verse of a wedding song. Ahead, a red lantern burns on a buoy where no harbor needs a light. Under it, something huge turns once and settles, too deep to be a fish and too still to be a ship.",
       "gmNotes": [
@@ -835,13 +835,13 @@
       "title": "The quay is dressed for a day it has already had",
       "purpose": "Give Damar's plain warning and the road to the wedding.",
       "pacingClass": "core",
-      "estimatedMinutes": 25,
+      "estimatedMinutes": 20,
       "locationId": "loc-harbor",
       "readAloud": "Garlands cover gouges in the quay stones. Guests laugh in the key people use when they are late. Nessa Baird checks your names off a list that was already complete. At the outer wall a gray man watches you as if he has paid for this meeting. The circular scars on his wrists are bare. He taps a black cane twice and says, before you can bow, that you should hear him before you hear the king.",
       "gmNotes": [
         "Damar tells them, in ordinary words: the day repeats, the circles are bites, Aldric bound Malachar with a stolen law, the cane is first-keel wood, and the thing under the bell is Serevath.",
         "He says the next sentence without poetry: if they strike that body, they all die, and they wake here again. Offer the warning handout.",
-        "If they refuse Damar, Nessa still points up the ribbon lane. The cane can be taken from his room later. The bell and the armor tally do not need him.",
+        "If they refuse Damar, Nessa still points up the ribbon lane. The cane can be taken from his room behind the harbor office later. That room is key 1 on the island DM map. The bell and the armor tally do not need him.",
         "Do not start a fight on the quay."
       ],
       "runSteps": [
@@ -928,11 +928,12 @@
       "title": "The vow is a lock",
       "purpose": "Show the coerced wedding, the ring, and Aldric's guilt.",
       "pacingClass": "core",
-      "estimatedMinutes": 20,
+      "estimatedMinutes": 15,
       "locationId": "loc-court",
-      "readAloud": "The court is pale stone and too many flowers. King Aldric Renn stands as if the crown is a task. Lady Seraphine Vale stands as if the aisle is a plank. On the cushion between them the oath ring is black metal, cold when it should be warm in the sun. Guests wear powder over circular marks and call them birthmarks to their neighbors. The chapel arch inland has a crack someone has stuffed with ribbon.",
+      "readAloud": "The court is pale stone and too many flowers. King Aldric Renn stands as if the crown is a task. Lady Seraphine Vale stands as if the aisle is a plank. On the cushion between them the vow ring is black metal, cold when it should be warm in the sun. Guests wear powder over circular marks and call them birthmarks to their neighbors. The chapel arch inland has a crack someone has stuffed with ribbon.",
       "gmNotes": [
         "Seraphine will talk if they approach before the vow. She wants him saved, not butchered.",
+        "The binding fragment is a note sewn into the lining of the cushion under the vow ring. DC 13 Intelligence (Investigation). If the roll fails, Seraphine saw Aldric tuck it there and points if they ask her.",
         "Aldric will lie until the binding fragment is read aloud. Then he can confess. Confession gives the trophy splinter and does not, by itself, end the oath.",
         "The portrait gallery is the side door. Cut it if you are behind. The journal and the splinter can be found during the raid instead.",
         "Do not fire the masonry yet unless they climb the wall. The raid fires it."
@@ -1013,7 +1014,7 @@
       "title": "The verse in the wrong order",
       "purpose": "Solve the first-keel puzzle and collect a way to dive.",
       "pacingClass": "core",
-      "estimatedMinutes": 20,
+      "estimatedMinutes": 15,
       "locationId": "loc-chapel",
       "readAloud": "The chapel is small and smells of wax and brine. Three carved strips have been set where a verse should be, and they disagree with each other. Father Oren Pell straightens them, watches them fail to help, and looks embarrassed. Beneath the strips a plaque has been half painted, as if someone hoped it was only decoration. A chest sits under the side bench. From the court door you can still hear the guests practicing a cheer.",
       "gmNotes": [
@@ -1021,7 +1022,8 @@
         "Fail forward is the plaque, then Oren reading it. Nobody is stuck.",
         "Tide Pearl, original consumable: an action to crush it. The user breathes water and has a swim speed of 30 feet for 1 hour. Six pearls. One creature each.",
         "The bottled draught is an SRD Potion of Water Breathing, uncommon, for one creature. 2014 (SRD 5.1): it lasts 1 hour. 2024 (SRD 5.2.1): it lasts 24 hours. Say the edition at the table.",
-        "Pip's ritual is the third dive path. A pregen wizard can also ritual-cast it. No single person owns the dive."
+        "Pip's ritual is the third dive path. A pregen wizard can also ritual-cast it. No single person owns the dive.",
+        "The Widow's Grin manifest is under the floorboard with the chest key. DC 12 Intelligence (Investigation). If the roll fails, Father Oren lifts the board, because he hides the collection plate there."
       ],
       "runSteps": [
         {
@@ -1034,7 +1036,7 @@
         },
         {
           "title": "Open the chest",
-          "text": "Open the chest. Name the pearls and the draught. Send them back out as the black ship arrives."
+          "text": "Open the chest. Name the pearls and the draught. They leave the chapel, cross the court, and reach the quay as the black ship arrives."
         }
       ],
       "advanceWhen": "They know the god is not the lock, and they have at least one way to breathe, or they know Pip can make one.",
@@ -1063,9 +1065,9 @@
       "locationId": "loc-echo",
       "readAloud": "The cheer dies. A black ship slides out of the salt-fog and is already at the quay, as if the harbor has been practicing this arrival. The hull is new timber over something older. Malachar Vane steps down with eyes still his own and arms too long for the coat. Guests scream in a way that sounds rehearsed. He looks at Seraphine first. The cutlass in his hand is a sailor's sword. The voice is tired. He says to put the old wood on him or get off his deck.",
       "gmNotes": [
-        "This is the fight they can win. Read the balance aloud to yourself: for four characters it is Deadly on the 2014 adjusted table and Low-to-Moderate by 2024 raw XP, and it plays harder until the wood hits.",
+        "This is the fight they can win, and it is on the quay and the echo ship's deck. For four characters the 2014 adjusted total is Hard, and the 2024 raw total is exactly Low. It plays harder until the wood hits.",
         "Beginner cut: he does not use legendary actions until round 3 or until the wood hits, whichever comes first. Do not soften the avatar later to pay for this kindness.",
-        "Masonry: the warning gun drops the chapel arch. DC 15 Dexterity, 2d6, prone on a failure, half and not prone on a success. The path stays open.",
+        "The party leaves the chapel, crosses the court, and meets the ship on the quay. The chapel arch is inland at the wedding court, venue map key 4, not on this quay. The warning gun drops that arch. Each creature still under it makes a DC 15 Dexterity saving throw: 7 (2d6) and prone on a failure, half and not prone on a success. The way stays open.",
         "A hit with the cane, the shard, the splinter, or a weapon hafted with keel wood ends the coat. Describe the salt falling off him like a shed shell. He dissolves toward the shoal.",
         "New oak does nothing. Tell them on the hit.",
         "Learned tricks if the failed-return count is already up: one return, he can force a DC 15 Wisdom save or a creature is frightened until the end of its next turn, once on his turn. Two returns, he can parry one melee attack as a reaction for +3 AC. Three returns, a spell of 2nd level or lower fails against him once. These are original. Do not call them a published trait.",
@@ -1074,7 +1076,7 @@
       "runSteps": [
         {
           "title": "Read his arrival",
-          "text": "Read his arrival and his line."
+          "text": "They have left the chapel for the quay. Read his arrival and his line."
         },
         {
           "title": "Run the quay",
@@ -1082,7 +1084,7 @@
         },
         {
           "title": "End the coat",
-          "text": "The first real wood hit ends the scene. If Seraphine breaks the ring here, skip to the ending instead."
+          "text": "The first real wood hit ends the scene. If Seraphine breaks the vow ring here, skip to the ending instead."
         }
       ],
       "advanceWhen": "The coat is gone, or Seraphine has refused, or the party breaks off and goes to the wreck with wood anyway.",
@@ -1160,13 +1162,13 @@
         "Passing without a check: the binding fragment, Seraphine present, the manifest, a fresh wound dealt by Malachar, or first-keel wood held up where the eye can see it. It moves one beam. It will not kill him for them.",
         "DC 15 Persuasion for a new concrete promise. DC 16 Deception for a new lie. After a return, that same lie fails. Insight +6 is the contest if you prefer a roll on both sides.",
         "Lower crack: outside the 90-foot ring. Ten minutes, or DC 15 Athletics. Fleeing back across the ring before anyone deals damage or casts at the avatar is not a wipe. It does not chase past 30 feet beyond the ring.",
-        "Distraction: feast silver, ink, or the ferry bell, DC 15. It investigates for 10 minutes.",
+        "Distraction: feast silver, ink, or the ferry bell. DC 15 Charisma (Performance) group check. It investigates for 10 minutes.",
         "THE WIPE. It starts when they deal damage, cast a harmful spell at the avatar, or say they stand and fight. Do not run it as a winnable combat. Optional: roll one tentacle, +10 to hit, 31 bludgeoning, grapple escape DC 19. A level-5 character has about 32 to 49 hit points, so one hit drops most of them. Then stop. Anyone still standing is dragged under and dies. Do not roll death saves. A lucky round is not a win. If they somehow reach 0 hit points on the avatar, the Avatar trait rewinds the day anyway.",
-        "RETURN, BOTH EDITIONS. Move to scene-ferry. It is 3 in the afternoon on the Little Promise. Read Pip's line Veyra in sight. Increase the failed-return count by 1. The whole island rewinds, including anyone who had already stepped outside the ring.",
+        "RETURN, BOTH EDITIONS. Do not replay the ferry, the channel, or the harbor. Run a 5-minute montage: they wake on the Little Promise at 3 in the afternoon, Pip says Veyra in sight, and the ferry is already at the quay. Then start at the harbor scene, or at the scene they choose, with what they remember. Increase the failed-return count by 1 before Pip's line. The whole island rewinds, including anyone who had already stepped outside the ring.",
         "KEEP, both editions: memories, clues understood, plans, narrative scars of how the avatar killed them, with no mechanical penalty, the failed-return count, Malachar's learned tricks if the count grants them, Damar's memory, and the avatar's memory. Next visit it speaks first: You died. Do not do it again. It does not attack on sight.",
         "LOSE, both editions: place, back to the ferry; hit points, back to the morning maximum; death; every condition; concentration; items taken this loop, which are back in their places; gold found this loop; pearls, potions, and wood, unconsumed where they came from; attunement to found items. Villagers forget. Seraphine forgets. Pip forgets. This is not a long rest. It is the morning put back.",
         "2014 ONLY. Clear all six exhaustion levels. A long rest would remove only one. The morning body had none. Death saves and massive-damage death do not persist. Inspiration returns only if they had it at the morning start. There is no Heroic Inspiration. Spell slots, Hit Dice, Second Wind, Action Surge, Channel Divinity, Lay on Hands, and rages return to the unused morning.",
-        "2024 ONLY. Clear the Dead, Unconscious, Bloodied, Grappled, and Restrained conditions. Exhaustion in this edition dies at level 6, subtracts twice the level from D20 Tests, and reduces Speed by 5 feet times the level. A long rest removes 1 level. The rewind sets Exhaustion to 0. Heroic Inspiration returns to the morning: humans with Resourceful have it again. Hit Point Dice return unused. Short-rest and long-rest features return to the morning, including Weapon Mastery choices already made. Do not use the 2014 destroy-undead-by-CR rule. Do not use the 2014 rule that Divine Smite is not a spell.",
+        "2024 ONLY. Clear the Unconscious, Grappled, and Restrained conditions. Hit points returning to the morning maximum ends Bloodied. The morning body ends death. Exhaustion in this edition dies at level 6, subtracts twice the level from D20 Tests, and reduces Speed by 5 feet times the level. A long rest removes 1 level. The rewind sets Exhaustion to 0. Heroic Inspiration returns to the morning: humans with Resourceful have it again. Hit Point Dice return unused. Short-rest and long-rest features return to the morning, including Weapon Mastery choices already made. Do not use the 2014 destroy-undead-by-CR rule. Do not use the 2014 rule that Divine Smite is not a spell.",
         "Underwater, 2014 SRD. A melee attack without a swim speed has disadvantage unless the weapon is a dagger, javelin, shortsword, spear, or trident. A ranged attack misses beyond normal range. Inside normal range it has disadvantage unless it is a crossbow, a net, or a thrown javelin, spear, trident, or dart. A fully immersed creature has resistance to fire.",
         "Underwater, 2024 SRD. A melee attack without a Swim Speed has Disadvantage unless the weapon deals Piercing damage. A ranged attack misses beyond normal range and has Disadvantage inside it. Anything underwater has Resistance to Fire damage. There is no crossbow exception in this edition."
       ],
@@ -1207,7 +1209,7 @@
       "title": "The second touch",
       "purpose": "Finish the curse under the bell, or let Seraphine's refusal stand.",
       "pacingClass": "core",
-      "estimatedMinutes": 25,
+      "estimatedMinutes": 20,
       "locationId": "loc-bell",
       "readAloud": "Past the chain, the drowned bell lies on its side in the hold. The inscription on it is clear in the water-light: a broken tide comes back, and the first keel finishes the theft. In the trench beyond, Malachar is no longer wearing the coat. The true form is huge, arms of a man gone into the arms of an octopus, and the voice is still his. He looks at the wood in your hands. He says once above was the coat. Once below is the man. Then he has to fall, or she has to mean the no.",
       "gmNotes": [
@@ -1381,7 +1383,8 @@
       "kind": "DM",
       "scale": "1 square = 200 feet",
       "notes": [
-        "Do not hand out the shoal tactics map early."
+        "Do not hand out the shoal tactics map early.",
+        "Key 1 is the harbor office. Damar's room is behind it. The cane is inside if they missed him."
       ],
       "regions": [
         {
@@ -1477,17 +1480,17 @@
       "id": "map-quay-dm",
       "title": "Quay, DM map",
       "asset": "assets/maps/wedding/quay-dm.svg",
-      "description": "DM combat map. Arch trap and where Malachar starts.",
+      "description": "DM combat map of the quay. The chapel arch is venue key 4, not on this map.",
       "kind": "DM",
       "scale": "1 square = 5 feet",
       "notes": [
         "Quay 40 by 80 feet.",
-        "Arch trap matches the venue map."
+        "The arch trap is on the venue map, key 4."
       ],
       "regions": [
         {
           "id": "reg-quay-dm-arch",
-          "name": "Chapel arch",
+          "name": "Inland end, the lane back to the court",
           "sceneId": "scene-raid"
         }
       ]
@@ -1745,7 +1748,8 @@
       "kind": "DM",
       "scale": "1 square = 200 feet",
       "notes": [
-        "Do not hand out the shoal tactics map early."
+        "Do not hand out the shoal tactics map early.",
+        "Key 1 is the harbor office. Damar's room is behind it. The cane is inside if they missed him."
       ],
       "regions": [
         {
@@ -1841,17 +1845,17 @@
       "id": "map-quay-dm",
       "title": "Quay, DM map",
       "asset": "assets/maps/wedding/quay-dm.svg",
-      "description": "DM combat map. Arch trap and where Malachar starts.",
+      "description": "DM combat map of the quay. The chapel arch is venue key 4, not on this map.",
       "kind": "DM",
       "scale": "1 square = 5 feet",
       "notes": [
         "Quay 40 by 80 feet.",
-        "Arch trap matches the venue map."
+        "The arch trap is on the venue map, key 4."
       ],
       "regions": [
         {
           "id": "reg-quay-dm-arch",
-          "name": "Chapel arch",
+          "name": "Inland end, the lane back to the court",
           "sceneId": "scene-raid"
         }
       ]
@@ -2051,7 +2055,7 @@
     ]
   },
   "pacing": {
-    "minutes": 240,
+    "minutes": 210,
     "cutOrder": [
       "If you are 20 minutes behind, skip the lane roll and hand them the flower line.",
       "If you are still behind, skip the gallery. Elion brings the splinter to the quay during the raid.",
@@ -2071,7 +2075,7 @@
     {
       "id": "ending-refusal",
       "title": "The Bride Refuses",
-      "result": "Seraphine breaks the oath ring with first-keel wood and refuses the coerced marriage. Malachar is unmade, not murdered. The court hears the no."
+      "result": "Seraphine breaks the vow ring with first-keel wood and refuses the coerced marriage. Malachar is unmade, not murdered. The court hears the no."
     },
     {
       "id": "ending-confess",
@@ -2213,7 +2217,7 @@
         "id": "check-distract",
         "sceneId": "scene-wreck",
         "label": "Distract the avatar",
-        "ability": "group ability check",
+        "ability": "Charisma (Performance) group check",
         "dc": 15,
         "success": "It investigates the feast silver, the ink, or the ferry bell for 10 minutes.",
         "failure": "It stays in the ring. The crack, a promise, proof, or leaving still work."
@@ -2226,6 +2230,24 @@
         "dc": 15,
         "success": "The creature is not frightened.",
         "failure": "Frightened until the end of its next turn. Malachar uses this once on his turn."
+      },
+      {
+        "id": "check-binding",
+        "sceneId": "scene-court",
+        "label": "Find the binding fragment",
+        "ability": "Intelligence (Investigation)",
+        "dc": 13,
+        "success": "It is sewn into the lining of the cushion under the vow ring. Aldric's hand names the theft.",
+        "failure": "Seraphine saw him tuck it there and points if they ask. The fragment is still in the cushion."
+      },
+      {
+        "id": "check-manifest",
+        "sceneId": "scene-chapel",
+        "label": "Find the Widow's Grin manifest",
+        "ability": "Intelligence (Investigation)",
+        "dc": 12,
+        "success": "The manifest is under the floorboard with the chest key. Only the first keel remembers.",
+        "failure": "Oren lifts the board, because he hides the collection plate there. The manifest is still there."
       }
     ],
     "hazards": [
@@ -2267,9 +2289,9 @@
         "id": "enc-raid",
         "objective": "Land the first wood hit.",
         "start": "Malachar steps onto the quay.",
-        "end": "The coat dissolves, or Seraphine breaks the ring.",
-        "balance": "Four level-5 characters. 2024 XP budgets per character are Low 500, Moderate 750, High 1,100, so the party is Low 2,000, Moderate 3,000, High 4,400. 2014 thresholds per character are Easy 250, Medium 500, Hard 750, Deadly 1,100, so the party is 1,000 / 2,000 / 3,000 / 4,400. Default wave: Malachar CR 5 (1,800 XP) and four Salt Raiders CR 1/2 (100 XP each). Raw total 2,200 XP. 2024 uses the raw total: Low-to-Moderate. 2014 multiplies five creatures by 2, which is 4,400 adjusted, exactly Deadly. Regeneration and two legendary actions make the opening rounds play High until the first original-wood hit removes both. Do not add extra XP for those traits. Beginner cut: no legendary actions until round 3 or the wood hit.",
-        "scaling": "Three players: Malachar at 96 hit points and one Salt Raider. Raw 1,900. 2014 two-creature multiplier 1.5 is 2,850 adjusted, under the three-person Deadly threshold of 3,300. Five players: add one Drowned Deckhand. Six creatures, raw 2,250, 2014 multiplier 2 is 4,500, under the five-person Deadly threshold of 5,500. Six players: add two Drowned Deckhands. Seven creatures, raw 2,300, 2014 multiplier 2 is 4,600 adjusted, under the six-person Deadly threshold of 6,600. 2024 uses the raw totals and stays under Moderate for these adds.",
+        "end": "The coat dissolves, or Seraphine breaks the vow ring.",
+        "balance": "Four level-5 characters. 2024 XP budgets per character are Low 500, Moderate 750, High 1,100, so the party is Low 2,000, Moderate 3,000, High 4,400. 2014 thresholds per character are Easy 250, Medium 500, Hard 750, Deadly 1,100, so the party is 1,000 / 2,000 / 3,000 / 4,400. Default wave: Malachar CR 5 (1,800 XP) and four Salt Raiders CR 1/4 (50 XP each). Raw total 2,000 XP. 2024 uses the raw total: exactly Low. 2014 multiplies five creatures by 2, which is 4,000 adjusted, Hard (above Hard 3,000 and below Deadly 4,400). Regeneration, Brine Rebirth, and two legendary actions make the opening rounds play High until the first original-wood hit removes them. Do not add extra XP for those traits. Beginner cut: no legendary actions until round 3 or the wood hit.",
+        "scaling": "Three players: Malachar at 96 hit points and one Salt Raider. Raw 1,850. 2014 two-creature multiplier 1.5 is 2,775 adjusted, between the three-person Hard threshold of 2,250 and Deadly 3,300. Five players: add one Drowned Deckhand. Six creatures, raw 2,050, 2014 multiplier 2 is 4,100, Hard for five (Hard 3,750, Deadly 5,500). Six players: add two Drowned Deckhands. Seven creatures, raw 2,100, 2014 multiplier 2 is 4,200 adjusted, between the six-person Medium threshold of 3,000 and Hard 4,500. 2024 uses the raw totals: four is exactly Low at 2,000; three is 1,850, between Low 1,500 and Moderate 2,250; five is 2,050 and six is 2,100, both under Moderate.",
         "creatures": [
           {
             "name": "Malachar Vane, surface coat",
@@ -2277,17 +2299,17 @@
             "hp": 120,
             "cr": 5,
             "xp": 1800,
-            "tactics": "Two cutlass attacks. Two legendary cutlass actions until the wood hit. Regenerates 5 until that hit. Goes for whoever holds the old wood. Stops if Seraphine breaks the ring.",
-            "statBlock": "Original creature, Malachar Vane in the stolen coat. Not a published stat block. The same numbers are used in both editions because he is not a player class. The cutlass uses scimitar statistics (1d6 slashing, finesse). He does not gain 2024 Weapon Mastery.\n\nAC 16 (salt-crusted coat). HP 120 (16d8 + 48) for four characters. Speed 30 ft., swim 30 ft.\nSTR 18 (+4) DEX 14 (+2) CON 16 (+3) INT 12 (+1) WIS 14 (+2) CHA 16 (+3)\nSaves Str +7, Con +6, Wis +5. Skills Intimidation +6, Perception +5.\nSenses darkvision 60 ft., passive Perception 15. Languages Common.\nCR 5 (1,800 XP) before the wood. Proficiency +3.\n\nRegeneration. He regains 5 hit points at the start of his turn. The first hit with original first-keel wood ends regeneration, ends his legendary actions, and ends this coat. He does not need to reach 0 hit points. He dissolves into seawater and reforms under the shoal.\nCutlass. Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) slashing damage.\nMultiattack. Two cutlass attacks.\nLegendary actions, 2 per round, only until the wood hit. One action: one cutlass attack.\n\nCR note. Hit points 120 sit on the CR 4 hit-point step (116–130). Each cutlass is 7 (1d6 + 4). AC 16 is two points above that step's AC 14, so defensive CR is 5. Regeneration is 5, which keeps the printed challenge rating at 5. The two legendary attacks make the first rounds play harder than that printed CR. Say so. Do not add a second CR. After the wood hit, this block is gone."
+            "tactics": "Two cutlass attacks. Two legendary cutlass actions until the wood hit. Regenerates 5 until that hit. If he reaches 0 hit points before a first-keel wood hit, the coat collapses to brine and he reforms at full hit points at the start of his next turn. Goes for whoever holds the old wood. Stops if Seraphine breaks the vow ring.",
+            "statBlock": "Original creature, Malachar Vane in the stolen coat. Not a published stat block. The same numbers are used in both editions because he is not a player class. The cutlass uses scimitar statistics (1d6 slashing, finesse). He does not gain 2024 Weapon Mastery.\n\nAC 16 (salt-crusted coat). HP 120 (16d8 + 48) for four characters. Speed 30 ft., swim 30 ft.\nSTR 18 (+4) DEX 14 (+2) CON 16 (+3) INT 12 (+1) WIS 14 (+2) CHA 16 (+3)\nSaves Str +7, Con +6, Wis +5. Skills Intimidation +6, Perception +5.\nSenses darkvision 60 ft., passive Perception 15. Languages Common.\nCR 5 (1,800 XP) before the wood. Proficiency +3.\n\nRegeneration. He regains 5 hit points at the start of his turn. The first hit with original first-keel wood ends regeneration, ends his legendary actions, ends Brine Rebirth, and ends this coat. He does not need to reach 0 hit points. He dissolves into seawater and reforms under the shoal.\nBrine Rebirth. If he drops to 0 hit points before a first-keel wood hit, the coat collapses to brine and he reforms at full hit points at the start of his next turn. A first-keel wood hit ends this trait.\nCutlass. Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) slashing damage.\nMultiattack. Two cutlass attacks.\nLegendary actions, 2 per round, only until the wood hit. One action: one cutlass attack.\n\nCR note. Hit points 120 sit on the CR 4 hit-point step (116–130). Each cutlass is 7 (1d6 + 4). AC 16 is two points above that step's AC 14, so defensive CR is 5. Regeneration is 5, which keeps the printed challenge rating at 5. The two legendary attacks make the first rounds play harder than that printed CR. Say so. Do not add a second CR. After the wood hit, this block is gone."
           },
           {
             "name": "Salt Raider",
             "ac": 13,
             "hp": 16,
-            "cr": "1/2",
-            "xp": 100,
-            "tactics": "Default table uses four of this block. Screen Malachar. Crossbow if a target is on the chapel steps, cutlass if a target is on the quay.",
-            "statBlock": "Original humanoid, Salt Raider, CR 1/2 (100 XP). Not a published bandit. AC 13 (salt-stiffened coat), HP 16 (3d8 + 3), speed 30 ft. STR 14 (+2), DEX 12 (+1), CON 12 (+1), INT 10, WIS 10, CHA 8. Cutlass using scimitar statistics: +4 to hit, 1d6 + 2 slashing. Light crossbow: +3 to hit, 1d8 + 1 piercing, range 80/320. Proficiency +2. Same block in both editions. No Weapon Mastery."
+            "cr": "1/4",
+            "xp": 50,
+            "tactics": "Default table uses four of this block. Screen Malachar. Crossbow if a target is on the inland lane back to the court, cutlass if a target is on the quay.",
+            "statBlock": "Original humanoid, Salt Raider, CR 1/4 (50 XP). Not a published bandit. AC 13 (salt-stiffened coat), HP 16 (3d8 + 3), speed 30 ft. STR 14 (+2), DEX 12 (+1), CON 12 (+1), INT 10, WIS 10, CHA 8. Cutlass using scimitar statistics: +4 to hit, 1d6 + 2 slashing. Light crossbow: +3 to hit, 1d8 + 1 piercing, range 80/320. Proficiency +2. Same block in both editions. No Weapon Mastery."
           },
           {
             "name": "Drowned Deckhand",
@@ -2333,7 +2355,7 @@
             "hp": 152,
             "cr": 5,
             "xp": 1800,
-            "tactics": "Two tentacles. Reforms at 40 hit points after two rounds if dropped before the second wood touch. After that touch, 0 hit points ends it. He holds still if Seraphine breaks the ring.",
+            "tactics": "Two tentacles. Reforms at 40 hit points after two rounds if dropped before the second wood touch. After that touch, 0 hit points ends it. He holds still if Seraphine breaks the vow ring.",
             "statBlock": "Original creature, Malachar's true form under the shoal. Not a published stat block. Same numbers in both editions. He is not the god, and he is not the Bell Avatar.\n\nHuge original monstrosity. AC 15. HP 152 (16d10 + 64) for four characters. Speed 10 ft., swim 40 ft.\nSTR 18 (+4) DEX 12 (+1) CON 18 (+4) INT 12 (+1) WIS 14 (+2) CHA 14 (+2)\nSaves Str +7, Con +7, Wis +5. Darkvision 60 ft. Passive Perception 12. Languages Common.\nCR 5 (1,800 XP). Proficiency +3.\n\nBound Flesh. The second touch of original first-keel wood makes this form mortal. Before that touch, if he drops to 0 hit points he reforms at 40 hit points after two rounds. After the second touch, 0 hit points ends the curse.\nTentacle. Melee Weapon Attack: +7 to hit, reach 15 ft. Hit: 13 (2d8 + 4) bludgeoning.\nMultiattack. Two tentacle attacks.\n\nCR note. 152 hit points sit on the CR 6 hit-point step (146–160) and AC 15 matches that step, so defensive CR is 6. Two tentacles are about 26 damage, a CR 3 damage step, and attack +7 raises the offensive rating to about 4. The average rounds to CR 5, 1,800 XP. Label it CR 5 and say the hit points play like CR 6 until the second wood touch."
           }
         ]
@@ -2355,6 +2377,7 @@
         "sceneId": "scene-harbor",
         "dimensions": "Veyra walking map. 1 square = 200 feet. Not a combat grid.",
         "features": [
+          "Harbor office, and Damar's room behind it",
           "Harbor",
           "Ribbon lane and the shell cairn",
           "Court, chapel, palace",
@@ -2375,11 +2398,11 @@
       },
       {
         "sceneId": "scene-raid",
-        "dimensions": "Quay 40 by 80 feet, ship alongside the long edge, chapel arch at the inland end.",
+        "dimensions": "Quay 40 by 80 feet, ship alongside the long edge. The inland end is the lane back to the court. The chapel arch is not on this map.",
         "features": [
           "Gangplank",
-          "Chapel arch that can drop",
-          "Seraphine at the altar end",
+          "Inland lane back to the court",
+          "Seraphine on the open quay if she came down",
           "Water on the seaward side, not deep enough to hide"
         ]
       },

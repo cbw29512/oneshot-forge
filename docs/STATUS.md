@@ -15,7 +15,7 @@ Live: https://cbw29512.github.io/oneshot-forge/
 **Forge Farm lane:** batch generation is allowed. There is no daily quantity target. Candidates may be generated in volume, but only constitution-compliant, audited candidates may become release-ready.
 
 ## Standalone one-shots (outside The Quiet Seals)
-- The Wedding That Never Ends — standalone gothic nautical horror, NOT an Oakhaven module and NOT a Quiet Seals night. Level 5, 3–6 players tuned for 4, about 4 hours. Veyra is a distant island. Review/free-preview, $0.99 target, checkout closed. The Bell Avatar of Serevath is homebrew CR 20. Do not fold it into `data/campaigns/quiet-seals.campaign.json`.
+- The Wedding That Never Ends — standalone gothic nautical horror, NOT an Oakhaven module and NOT a Quiet Seals night. Level 5, 3–6 players tuned for 4, 3.5-hour spine (3–4 hours on the card). Veyra is a distant island. Review/free-preview, $0.99 target, checkout closed. The Bell Avatar of Serevath is homebrew CR 20. Do not fold it into `data/campaigns/quiet-seals.campaign.json`.
 - The Owlbear Egg — standalone one-shot, NOT a Quiet Seals night. Owner confirmed 2026-09-26. Do not fold it into `data/campaigns/quiet-seals.campaign.json` or the recipe night list. Reuses the shared level-4 pregens.
 - Whispers of the Oakhaven Hollow — Oakhaven Module 02, Level 2, Old Man Kaelen's quest, 3–6 players (tuned for 4), about 3–4 hours. Review/free-preview, $0.99 target, no checkout.
 - Beneath the Eastern Watchtower — Oakhaven Module 03, Level 3, Captain Edda Marr's quest, 3–6 players (tuned for 4), about 3–4 hours. Review/free-preview, $0.99 target, no checkout.
@@ -79,6 +79,8 @@ Consumable potions do not carry onto the next sheet. Series pregens assume the b
 - Write two curated Quiet Seals nights in one day
 
 ## Last session
+2026-11-27 — Wedding QC on c21ca3e7. All twelve guests now have their level-4 ability increase, and the print check fails the build if that increase is missing or a prepared list is over its cap. The raid is on the quay. The chapel arch stays at the court. The spine is 210 minutes, and a Return is a 5-minute montage back to the quay.
+
 2026-11-27 — Wedding cold-start kit. Player and DM maps for the ferry, Veyra, the venue, the quay, Old Bell Shoal, and the bell trench, each with a grid, a scale, and keys. The printable module opens with a one-page DM brief: premise, the 240-minute scene order, the loop, and the skip-if-behind cut. The chapel puzzle, both traps, the distraction DC, and the learned-fright DC print with the module. Six guests still cover a table of 3, 4, 5, or 6 in both editions.
 
 2026-11-27 — Wedding sheet and appendix pass on the rebased one-shot. Bram's longbow includes Archery (+8 in 2014, +9 in 2024). Soren's 2024 trident uses Defense, so it is +7 to hit and 1d8 + 4. The printable module appendix now prints both Malachar forms, the Salt Raider, the Drowned Deckhand, and the Bell Avatar, each under a 2014 heading and a 2024 heading.

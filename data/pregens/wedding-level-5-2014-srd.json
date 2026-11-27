@@ -3,7 +3,7 @@
   "ruleset": "5e-2014-srd",
   "level": 5,
   "series": "The Wedding That Never Ends",
-  "note": "Six level-5 guests for The Wedding That Never Ends. SRD 5.1 only. D&D Beyond cannot import this file. Print sheets.html?pack=wedding. Hand out any subset. Three players: Soren, Maren, and Quill. Four: add Lark. Five: add Bram. Six: add Cade.",
+  "note": "Six level-5 guests for The Wedding That Never Ends. SRD 5.1 only. This file is for the print sheets. A character builder cannot import it. Print sheets.html?pack=wedding. Hand out any subset. Three players: Soren, Maren, and Quill. Four: add Lark. Five: add Bram. Six: add Cade.",
   "recommendedParty": [
     "pregen-soren",
     "pregen-maren",
@@ -25,7 +25,7 @@
       "portrait": "assets/pregens/wedding/soren.svg",
       "alignment": "Lawful Neutral",
       "scores": {
-        "STR": 16,
+        "STR": 18,
         "DEX": 14,
         "CON": 15,
         "INT": 9,
@@ -34,7 +34,7 @@
       },
       "saveMap": {
         "STR": {
-          "bonus": 6,
+          "bonus": 7,
           "proficient": true
         },
         "DEX": {
@@ -79,7 +79,7 @@
         },
         "athletics": {
           "ability": "STR",
-          "bonus": 6,
+          "bonus": 7,
           "proficient": true,
           "expertise": false
         },
@@ -168,7 +168,7 @@
           "expertise": false
         }
       },
-      "skills": "Athletics +6, Intimidation +3, Perception +4, Survival +4",
+      "skills": "Athletics +7, Intimidation +3, Perception +4, Survival +4",
       "ac": 19,
       "acNotes": "chain mail 16 + shield 2 + Defense 1",
       "initiative": 2,
@@ -196,15 +196,15 @@
       "attackList": [
         {
           "name": "Trident +1",
-          "bonus": 7,
-          "damage": "1d6+4",
+          "bonus": 8,
+          "damage": "1d6+5",
           "type": "piercing",
-          "notes": "2014 trident: versatile 1d8+4; thrown 20/60; Extra Attack, two attacks"
+          "notes": "2014 trident: versatile 1d8+5; thrown 20/60; Extra Attack, two attacks"
         },
         {
           "name": "Javelin",
-          "bonus": 6,
-          "damage": "1d6+3",
+          "bonus": 7,
+          "damage": "1d6+4",
           "type": "piercing",
           "notes": "thrown 30/120; 3 carried; no magic bonus"
         }
@@ -243,8 +243,8 @@
         },
         {
           "name": "Ability Score Improvement",
-          "source": "Fighter 4",
-          "text": "Already applied. No feat was taken."
+          "source": "Level 4",
+          "text": "+2 Strength, from 16 to 18. No feat was taken."
         },
         {
           "name": "Harbor Watch",
@@ -290,11 +290,11 @@
       "xp": 6500,
       "proficiency": 3,
       "class": "Fighter (Champion)",
-      "saves": "Str +6, Con +5",
+      "saves": "Str +7, Con +5",
       "speed": "30 ft.",
       "attacks": [
-        "Trident +1. +7 to hit; 1d6+4 piercing; versatile 1d8+4; thrown 20/60. Extra Attack: two attacks when you take the Attack action.",
-        "Javelin. +6 to hit; 1d6+3 piercing; thrown 30/120; 3 carried."
+        "Trident +1. +8 to hit; 1d6+5 piercing; versatile 1d8+5; thrown 20/60. Extra Attack: two attacks when you take the Attack action.",
+        "Javelin. +7 to hit; 1d6+4 piercing; thrown 30/120; 3 carried."
       ],
       "features": [
         "Fighting Style: Defense: While wearing armor, +1 AC (already in 19).",
@@ -302,7 +302,7 @@
         "Action Surge: On your turn, take one additional action. 1/short or long rest.",
         "Improved Critical: Weapon attack rolls crit on a 19 or 20.",
         "Extra Attack: Attack twice, instead of once, when you take the Attack action on your turn.",
-        "Ability Score Improvement: Already applied. No feat was taken.",
+        "Ability Score Improvement: +2 Strength, from 16 to 18. No feat was taken.",
         "Harbor Watch: Dock crews and ferry hands recognize the watch token. One will share a dry berth, a meal, or a rumor.",
         "Human: Scores already include +1 to every ability."
       ],
@@ -324,7 +324,7 @@
         "DEX": 10,
         "CON": 15,
         "INT": 8,
-        "WIS": 16,
+        "WIS": 18,
         "CHA": 12
       },
       "saveMap": {
@@ -345,7 +345,7 @@
           "proficient": false
         },
         "WIS": {
-          "bonus": 6,
+          "bonus": 7,
           "proficient": true
         },
         "CHA": {
@@ -362,7 +362,7 @@
         },
         "animal handling": {
           "ability": "WIS",
-          "bonus": 3,
+          "bonus": 4,
           "proficient": false,
           "expertise": false
         },
@@ -392,7 +392,7 @@
         },
         "insight": {
           "ability": "WIS",
-          "bonus": 6,
+          "bonus": 7,
           "proficient": true,
           "expertise": false
         },
@@ -410,7 +410,7 @@
         },
         "medicine": {
           "ability": "WIS",
-          "bonus": 6,
+          "bonus": 7,
           "proficient": true,
           "expertise": false
         },
@@ -422,7 +422,7 @@
         },
         "perception": {
           "ability": "WIS",
-          "bonus": 3,
+          "bonus": 4,
           "proficient": false,
           "expertise": false
         },
@@ -458,12 +458,12 @@
         },
         "survival": {
           "ability": "WIS",
-          "bonus": 3,
+          "bonus": 4,
           "proficient": false,
           "expertise": false
         }
       },
-      "skills": "Insight +6, Medicine +6, Religion +2",
+      "skills": "Insight +7, Medicine +7, Religion +2",
       "ac": 18,
       "acNotes": "chain mail 16 + shield 2",
       "initiative": 0,
@@ -502,7 +502,7 @@
           "bonus": 0,
           "damage": "2d8",
           "type": "radiant",
-          "notes": "Dex save DC 14; no attack roll; ignores cover; 2d8 at level 5"
+          "notes": "Dex save DC 15; no attack roll; ignores cover; 2d8 at level 5"
         }
       ],
       "bonusActions": [
@@ -513,7 +513,7 @@
         {
           "name": "Spellcasting",
           "source": "Cleric 1",
-          "text": "Wisdom. Save DC 14. Spell attack +6. Slots 4/3/2. Prepared = Wisdom modifier + cleric level = 8, plus the Life domain spells, which do not count against that number."
+          "text": "Wisdom. Save DC 15. Spell attack +7. Slots 4/3/2. Prepared = Wisdom modifier + cleric level = 9, plus the Life domain spells, which do not count against that number."
         },
         {
           "name": "Disciple of Life",
@@ -523,7 +523,7 @@
         {
           "name": "Channel Divinity",
           "source": "Cleric 2",
-          "text": "1 use, regained on a short or long rest. Turn Undead (Wisdom save DC 14; turned 1 minute; CR 1/2 or lower is destroyed) or Preserve Life (restore 25 HP, split among creatures you can see within 30 feet that have half HP or fewer, and not above half their maximum).",
+          "text": "1 use, regained on a short or long rest. Turn Undead (Wisdom save DC 15; turned 1 minute; CR 1/2 or lower is destroyed) or Preserve Life (restore 25 HP, split among creatures you can see within 30 feet that have half HP or fewer, and not above half their maximum).",
           "uses": "1/rest"
         },
         {
@@ -545,6 +545,11 @@
           "name": "Shelter of the Faithful",
           "source": "Acolyte",
           "text": "You and your companions can receive healing and care at a temple, and you can ask the local priests for support."
+        },
+        {
+          "name": "Ability Score Improvement",
+          "source": "Level 4",
+          "text": "+2 Wisdom, from 16 to 18. No feat was taken."
         }
       ],
       "equipment": [
@@ -575,40 +580,41 @@
         "flaw": "Will walk into the surf if she thinks someone is still breathing."
       },
       "appearance": "Hill dwarf with brine-grey braids, a chipped holy symbol, and salt whitening the hem of her robe.",
-      "passivePerception": 13,
-      "passiveInsight": 16,
+      "passivePerception": 14,
+      "passiveInsight": 17,
       "level": 5,
       "rules": "5E 2014 SRD",
       "xp": 6500,
       "proficiency": 3,
       "class": "Cleric (Life Domain)",
-      "saves": "Wis +6, Cha +4",
+      "saves": "Wis +7, Cha +4",
       "speed": "25 ft.",
       "attacks": [
         "Warhammer +1. +6 to hit; 1d8+3 bludgeoning; versatile 1d10+3.",
-        "Sacred Flame. Dexterity save DC 14; 2d8 radiant on a failure; no damage on a success. The target gains no benefit from cover."
+        "Sacred Flame. Dexterity save DC 15; 2d8 radiant on a failure; no damage on a success. The target gains no benefit from cover."
       ],
       "features": [
-        "Spellcasting: Wisdom. Save DC 14. Spell attack +6. Slots 4/3/2. Prepared = Wisdom modifier + cleric level = 8, plus the Life domain spells, which do not count against that number.",
+        "Spellcasting: Wisdom. Save DC 15. Spell attack +7. Slots 4/3/2. Prepared = Wisdom modifier + cleric level = 9, plus the Life domain spells, which do not count against that number.",
         "Disciple of Life: When a spell of 1st level or higher restores hit points, the target regains extra HP equal to 2 + the spell's level.",
-        "Channel Divinity: 1 use, regained on a short or long rest. Turn Undead (Wisdom save DC 14; turned 1 minute; CR 1/2 or lower is destroyed) or Preserve Life (restore 25 HP, split among creatures you can see within 30 feet that have half HP or fewer, and not above half their maximum).",
+        "Channel Divinity: 1 use, regained on a short or long rest. Turn Undead (Wisdom save DC 15; turned 1 minute; CR 1/2 or lower is destroyed) or Preserve Life (restore 25 HP, split among creatures you can see within 30 feet that have half HP or fewer, and not above half their maximum).",
         "Destroy Undead: Turn Undead destroys undead of CR 1/2 or lower. This is the 2014 rule. Do not use it in a 2024 game.",
         "Dwarven Resilience: Advantage on saves against poison. Resistance to poison damage.",
         "Dwarven Toughness: +1 HP per level. Already included in 43 HP.",
-        "Shelter of the Faithful: You and your companions can receive healing and care at a temple, and you can ask the local priests for support."
+        "Shelter of the Faithful: You and your companions can receive healing and care at a temple, and you can ask the local priests for support.",
+        "Ability Score Improvement: +2 Wisdom, from 16 to 18. No feat was taken."
       ],
       "gear": "Chain mail, shield, warhammer +1 (SRD Weapon +1), holy symbol, Pearl of Power (SRD, attuned: Magic action in 2024 / action in 2014, regain one expended slot of 3rd level or lower, once until the next dawn), healer's kit, 15 gp. Diamonds for Revivify are not in the pack.",
       "spellcasting": {
         "ability": "Wisdom",
-        "saveDC": 14,
-        "attack": 6,
+        "saveDC": 15,
+        "attack": 7,
         "slots": {
           "1": 4,
           "2": 3,
           "3": 2
         },
         "focus": "holy symbol",
-        "prepareCount": "8 prepared (Wis 3 + level 5), plus domain spells.",
+        "prepareCount": "8 prepared of 9 allowed (Wisdom +4 + cleric level 5). Life domain spells are always prepared and do not count.",
         "cantrips": [
           "Sacred Flame",
           "Guidance",
@@ -630,6 +636,14 @@
           "Beacon of Hope",
           "Dispel Magic",
           "Mass Healing Word"
+        ],
+        "freePrepared": [
+          "Bless",
+          "Cure Wounds",
+          "Lesser Restoration",
+          "Spiritual Weapon",
+          "Beacon of Hope",
+          "Revivify"
         ]
       },
       "spellList": [
@@ -638,7 +652,7 @@
           "name": "Sacred Flame",
           "time": "action",
           "range": "60 ft.",
-          "effect": "Dex save DC 14. 2d8 radiant, or no damage on a success. Cover does not help the save."
+          "effect": "Dex save DC 15. 2d8 radiant, or no damage on a success. Cover does not help the save."
         },
         {
           "level": 0,
@@ -673,7 +687,7 @@
           "name": "Cure Wounds",
           "time": "action",
           "range": "touch",
-          "effect": "1d8+3 HP. Disciple of Life adds 3. Upcast +1d8 per slot above 1st, and the extra Life healing uses the new slot level. Domain spell."
+          "effect": "1d8+4 HP. Disciple of Life adds 3. Upcast +1d8 per slot above 1st, and the extra Life healing uses the new slot level. Domain spell."
         },
         {
           "level": 1,
@@ -694,7 +708,7 @@
           "name": "Guiding Bolt",
           "time": "action",
           "range": "120 ft.",
-          "effect": "Ranged spell +6. 4d6 radiant, and the next attack against the target before the end of your next turn has advantage."
+          "effect": "Ranged spell +7. 4d6 radiant, and the next attack against the target before the end of your next turn has advantage."
         },
         {
           "level": 2,
@@ -708,7 +722,7 @@
           "name": "Spiritual Weapon",
           "time": "bonus",
           "range": "60 ft.",
-          "effect": "Domain spell. A floating weapon. You make a melee spell attack +6, 1d8+3 force, and can move it and strike again as a bonus action. No concentration. Lasts 1 minute."
+          "effect": "Domain spell. A floating weapon. You make a melee spell attack +7, 1d8+4 force, and can move it and strike again as a bonus action. No concentration. Lasts 1 minute."
         },
         {
           "level": 2,
@@ -722,7 +736,7 @@
           "name": "Hold Person",
           "time": "action",
           "range": "60 ft.",
-          "effect": "Concentration, 1 minute. Wisdom save DC 14 or paralyzed. Repeat at end of each turn."
+          "effect": "Concentration, 1 minute. Wisdom save DC 15 or paralyzed. Repeat at end of each turn."
         },
         {
           "level": 3,
@@ -767,7 +781,7 @@
       "alignment": "Chaotic Neutral",
       "scores": {
         "STR": 8,
-        "DEX": 17,
+        "DEX": 19,
         "CON": 14,
         "INT": 12,
         "WIS": 13,
@@ -779,7 +793,7 @@
           "proficient": false
         },
         "DEX": {
-          "bonus": 6,
+          "bonus": 7,
           "proficient": true
         },
         "CON": {
@@ -802,7 +816,7 @@
       "skillsMap": {
         "acrobatics": {
           "ability": "DEX",
-          "bonus": 6,
+          "bonus": 7,
           "proficient": true,
           "expertise": false
         },
@@ -892,13 +906,13 @@
         },
         "sleight of hand": {
           "ability": "DEX",
-          "bonus": 9,
+          "bonus": 10,
           "proficient": true,
           "expertise": true
         },
         "stealth": {
           "ability": "DEX",
-          "bonus": 9,
+          "bonus": 10,
           "proficient": true,
           "expertise": true
         },
@@ -909,10 +923,10 @@
           "expertise": false
         }
       },
-      "skills": "Acrobatics +6, Deception +3, Investigation +4, Perception +4, Sleight Of Hand +9, Stealth +9",
-      "ac": 15,
-      "acNotes": "studded leather 12 + Dexterity 3",
-      "initiative": 3,
+      "skills": "Acrobatics +7, Deception +3, Investigation +4, Perception +4, Sleight Of Hand +10, Stealth +10",
+      "ac": 16,
+      "acNotes": "studded leather 12 + Dexterity 4",
+      "initiative": 4,
       "speedFt": 25,
       "hp": 38,
       "hitDice": "5d8",
@@ -940,15 +954,15 @@
       "attackList": [
         {
           "name": "Rapier +1",
-          "bonus": 7,
-          "damage": "1d8+4",
+          "bonus": 8,
+          "damage": "1d8+5",
           "type": "piercing",
           "notes": "finesse; one attack; Sneak Attack +3d6 when you qualify"
         },
         {
           "name": "Shortbow",
-          "bonus": 6,
-          "damage": "1d6+3",
+          "bonus": 7,
+          "damage": "1d6+4",
           "type": "piercing",
           "notes": "80/320; Sneak Attack applies; 2014 underwater: this shot has disadvantage inside normal range"
         }
@@ -1015,6 +1029,11 @@
           "name": "Salt Market",
           "source": "Criminal background (original feature)",
           "text": "In a port, you know a fence or a ferry hand who will hide you for a night or move one small item."
+        },
+        {
+          "name": "Ability Score Improvement",
+          "source": "Level 4",
+          "text": "+2 Dexterity, from 17 to 19. No feat was taken."
         }
       ],
       "equipment": [
@@ -1053,11 +1072,11 @@
       "xp": 6500,
       "proficiency": 3,
       "class": "Rogue (Thief)",
-      "saves": "Dex +6, Int +4",
+      "saves": "Dex +7, Int +4",
       "speed": "25 ft.",
       "attacks": [
-        "Rapier +1. +7 to hit; 1d8+4 piercing. Sneak Attack +3d6 once per turn when you have advantage, or when an enemy of the target is within 5 feet of it and you do not have disadvantage.",
-        "Shortbow. +6 to hit; 1d6+3 piercing; range 80/320. Sneak Attack can apply."
+        "Rapier +1. +8 to hit; 1d8+5 piercing. Sneak Attack +3d6 once per turn when you have advantage, or when an enemy of the target is within 5 feet of it and you do not have disadvantage.",
+        "Shortbow. +7 to hit; 1d6+4 piercing; range 80/320. Sneak Attack can apply."
       ],
       "features": [
         "Sneak Attack: Once per turn, +3d6 when you hit with a finesse or ranged weapon and you qualify.",
@@ -1070,7 +1089,8 @@
         "Brave: Advantage on saves against being frightened.",
         "Halfling Nimbleness: Move through the space of a creature one size larger.",
         "Naturally Stealthy: You can hide behind a creature at least one size larger.",
-        "Salt Market: In a port, you know a fence or a ferry hand who will hide you for a night or move one small item."
+        "Salt Market: In a port, you know a fence or a ferry hand who will hide you for a night or move one small item.",
+        "Ability Score Improvement: +2 Dexterity, from 17 to 19. No feat was taken."
       ],
       "gear": "Studded leather, rapier +1 (SRD Weapon +1), shortbow, 20 arrows, thieves' tools, crowbar, 16 gp"
     },
@@ -1089,7 +1109,7 @@
         "STR": 8,
         "DEX": 15,
         "CON": 14,
-        "INT": 16,
+        "INT": 18,
         "WIS": 12,
         "CHA": 10
       },
@@ -1107,7 +1127,7 @@
           "proficient": false
         },
         "INT": {
-          "bonus": 6,
+          "bonus": 7,
           "proficient": true
         },
         "WIS": {
@@ -1134,7 +1154,7 @@
         },
         "arcana": {
           "ability": "INT",
-          "bonus": 6,
+          "bonus": 7,
           "proficient": true,
           "expertise": false
         },
@@ -1152,7 +1172,7 @@
         },
         "history": {
           "ability": "INT",
-          "bonus": 6,
+          "bonus": 7,
           "proficient": true,
           "expertise": false
         },
@@ -1170,7 +1190,7 @@
         },
         "investigation": {
           "ability": "INT",
-          "bonus": 6,
+          "bonus": 7,
           "proficient": true,
           "expertise": false
         },
@@ -1182,7 +1202,7 @@
         },
         "nature": {
           "ability": "INT",
-          "bonus": 3,
+          "bonus": 4,
           "proficient": false,
           "expertise": false
         },
@@ -1206,7 +1226,7 @@
         },
         "religion": {
           "ability": "INT",
-          "bonus": 3,
+          "bonus": 4,
           "proficient": false,
           "expertise": false
         },
@@ -1229,7 +1249,7 @@
           "expertise": false
         }
       },
-      "skills": "Arcana +6, History +6, Investigation +6, Perception +4",
+      "skills": "Arcana +7, History +7, Investigation +7, Perception +4",
       "ac": 15,
       "acNotes": "Mage Armor 13 + Dexterity 2. Unarmored 12.",
       "initiative": 2,
@@ -1285,7 +1305,7 @@
         {
           "name": "Spellcasting",
           "source": "Wizard 1",
-          "text": "Intelligence. Save DC 14. Spell attack +6, or +7 with the wand. Slots 4/3/2. Prepare Intelligence modifier + wizard level = 8. The spellbook holds the rest."
+          "text": "Intelligence. Save DC 15. Spell attack +7, or +8 with the wand. Slots 4/3/2. Prepare Intelligence modifier + wizard level = 9. The spellbook holds the rest."
         },
         {
           "name": "Arcane Recovery",
@@ -1321,6 +1341,11 @@
           "name": "Chapel Archive",
           "source": "Sage background (original feature)",
           "text": "Given an hour in a chapel, ship's log, or archive, you locate a written reference a stranger would miss."
+        },
+        {
+          "name": "Ability Score Improvement",
+          "source": "Level 4",
+          "text": "+2 Intelligence, from 16 to 18. No feat was taken."
         }
       ],
       "equipment": [
@@ -1352,53 +1377,52 @@
       "xp": 6500,
       "proficiency": 3,
       "class": "Wizard (Evocation)",
-      "saves": "Int +6, Wis +4",
+      "saves": "Int +7, Wis +4",
       "speed": "30 ft.",
       "attacks": [
-        "Fire Bolt. Ranged spell attack +7 (includes Wand of the War Mage +1); 2d10 fire; range 120 ft. Level 5 cantrip.",
+        "Fire Bolt. Ranged spell attack +8 (includes Wand of the War Mage +1); 2d10 fire; range 120 ft. Level 5 cantrip.",
         "Dagger. +5 to hit; 1d4+2 piercing; finesse; thrown 20/60."
       ],
       "features": [
-        "Spellcasting: Intelligence. Save DC 14. Spell attack +6, or +7 with the wand. Slots 4/3/2. Prepare Intelligence modifier + wizard level = 8. The spellbook holds the rest.",
+        "Spellcasting: Intelligence. Save DC 15. Spell attack +7, or +8 with the wand. Slots 4/3/2. Prepare Intelligence modifier + wizard level = 9. The spellbook holds the rest.",
         "Arcane Recovery: Once per day, at the end of a short rest, recover spell slots totaling 3 levels. None can be 6th level or higher.",
         "Sculpt Spells: When you cast an evocation that affects other creatures you can see, choose 1 + the spell's level of them. They automatically succeed and take no damage if they would take half.",
         "Ritual Casting: You can cast a ritual in your spellbook as a ritual even if you did not prepare it. Add 10 minutes. Water Breathing is a ritual.",
         "Fey Ancestry: Advantage on saves against being charmed. Magic cannot put you to sleep.",
         "Trance: 4 hours of trance counts as a long rest's sleep. You remain conscious.",
         "Cantrip: One wizard cantrip: Minor Illusion. Intelligence.",
-        "Chapel Archive: Given an hour in a chapel, ship's log, or archive, you locate a written reference a stranger would miss."
+        "Chapel Archive: Given an hour in a chapel, ship's log, or archive, you locate a written reference a stranger would miss.",
+        "Ability Score Improvement: +2 Intelligence, from 16 to 18. No feat was taken."
       ],
       "gear": "Spellbook, dagger, Wand of the War Mage +1 (SRD, attuned: +1 spell attack, ignore half cover on spell attacks; does not raise save DC), scholar's pack, 8 gp",
       "spellcasting": {
         "ability": "Intelligence",
-        "saveDC": 14,
-        "attack": 7,
+        "saveDC": 15,
+        "attack": 8,
         "slots": {
           "1": 4,
           "2": 3,
           "3": 2
         },
         "focus": "arcane focus or Wand of the War Mage +1",
-        "prepareCount": "8 prepared (Int 3 + wizard 5). Spellbook also holds the unprepared list below.",
+        "prepareCount": "8 prepared of 9 allowed (Intelligence +4 + wizard level 5). Detect Magic and Water Breathing stay in the spellbook as rituals and are not prepared.",
         "cantrips": [
           "Fire Bolt",
           "Ray of Frost",
           "Mage Hand",
-          "Prestidigitation",
           "Minor Illusion"
         ],
         "prepared": [
           "Mage Armor",
           "Magic Missile",
           "Shield",
-          "Detect Magic",
           "Misty Step",
           "Shatter",
           "Scorching Ray",
           "Fireball",
-          "Lightning Bolt",
-          "Water Breathing"
-        ]
+          "Lightning Bolt"
+        ],
+        "freePrepared": []
       },
       "spellList": [
         {
@@ -1421,13 +1445,6 @@
           "time": "action",
           "range": "30 ft.",
           "effect": "Spectral hand, 1 minute, 10 pounds, no attacks."
-        },
-        {
-          "level": 0,
-          "name": "Prestidigitation",
-          "time": "action",
-          "range": "10 ft.",
-          "effect": "A minor sensory trick."
         },
         {
           "level": 0,
@@ -1462,7 +1479,7 @@
           "name": "Detect Magic",
           "time": "action or ritual",
           "range": "self",
-          "effect": "Concentration, 10 minutes. You sense magic within 30 feet and can use an action to see auras."
+          "effect": "Ritual only. Not prepared. From the spellbook, 10 extra minutes. Sense magic within 30 feet."
         },
         {
           "level": 2,
@@ -1476,7 +1493,7 @@
           "name": "Shatter",
           "time": "action",
           "range": "60 ft.",
-          "effect": "10-foot radius. Constitution save DC 14. 3d8 thunder, half on success. Sculpt Spells can spare allies."
+          "effect": "10-foot radius. Constitution save DC 15. 3d8 thunder, half on success. Sculpt Spells can spare allies."
         },
         {
           "level": 2,
@@ -1490,21 +1507,21 @@
           "name": "Fireball",
           "time": "action",
           "range": "150 ft.",
-          "effect": "20-foot radius. Dexterity save DC 14. 8d6 fire, half on success. Sculpt Spells can spare allies."
+          "effect": "20-foot radius. Dexterity save DC 15. 8d6 fire, half on success. Sculpt Spells can spare allies."
         },
         {
           "level": 3,
           "name": "Lightning Bolt",
           "time": "action",
           "range": "self",
-          "effect": "100-foot line, 5 feet wide. Dexterity save DC 14. 8d6 lightning, half on success. Sculpt Spells can spare allies."
+          "effect": "100-foot line, 5 feet wide. Dexterity save DC 15. 8d6 lightning, half on success. Sculpt Spells can spare allies."
         },
         {
           "level": 3,
           "name": "Water Breathing",
           "time": "action or ritual",
           "range": "30 ft.",
-          "effect": "24 hours. Up to ten willing creatures can breathe underwater and keep their normal breathing. Ritual from the spellbook: 10 extra minutes, no slot."
+          "effect": "Ritual only. Not prepared. From the spellbook, 10 extra minutes. Up to ten creatures breathe water for 1 hour. This is the 2014 duration."
         }
       ]
     },
@@ -1521,7 +1538,7 @@
       "alignment": "Neutral Good",
       "scores": {
         "STR": 13,
-        "DEX": 15,
+        "DEX": 17,
         "CON": 14,
         "INT": 11,
         "WIS": 16,
@@ -1533,7 +1550,7 @@
           "proficient": true
         },
         "DEX": {
-          "bonus": 5,
+          "bonus": 6,
           "proficient": true
         },
         "CON": {
@@ -1556,7 +1573,7 @@
       "skillsMap": {
         "acrobatics": {
           "ability": "DEX",
-          "bonus": 2,
+          "bonus": 3,
           "proficient": false,
           "expertise": false
         },
@@ -1646,13 +1663,13 @@
         },
         "sleight of hand": {
           "ability": "DEX",
-          "bonus": 2,
+          "bonus": 3,
           "proficient": false,
           "expertise": false
         },
         "stealth": {
           "ability": "DEX",
-          "bonus": 5,
+          "bonus": 6,
           "proficient": true,
           "expertise": false
         },
@@ -1663,10 +1680,10 @@
           "expertise": false
         }
       },
-      "skills": "Animal Handling +6, Nature +3, Perception +6, Stealth +5, Survival +6",
+      "skills": "Animal Handling +6, Nature +3, Perception +6, Stealth +6, Survival +6",
       "ac": 16,
-      "acNotes": "scale mail 14 + Dexterity 2 (medium armor caps Dexterity at +2)",
-      "initiative": 2,
+      "acNotes": "scale mail 14 + Dexterity 2 (Dexterity is +3; medium armor caps it at +2)",
+      "initiative": 3,
       "speedFt": 30,
       "hp": 44,
       "hitDice": "5d10",
@@ -1690,21 +1707,21 @@
       "attackList": [
         {
           "name": "Longbow +1",
-          "bonus": 8,
-          "damage": "1d8+3",
+          "bonus": 9,
+          "damage": "1d8+4",
           "type": "piercing",
           "notes": "150/600; Extra Attack, two attacks; Colossus Slayer +1d8 once per turn if the target is already hurt"
         },
         {
           "name": "Shortsword",
-          "bonus": 5,
-          "damage": "1d6+2",
+          "bonus": 6,
+          "damage": "1d6+3",
           "type": "piercing",
           "notes": "finesse; one of the Extra Attacks can be this"
         }
       ],
       "bonusActions": [
-        "Hunter's Mark (1st-level slot, concentration): +1d6 weapon damage once per turn against the marked creature."
+        "Hunter's Mark (1st-level slot, concentration): +1d6 weapon damage on every hit against the marked creature, not once per turn."
       ],
       "reactions": [],
       "featureList": [
@@ -1721,7 +1738,7 @@
         {
           "name": "Fighting Style: Archery",
           "source": "Ranger 2",
-          "text": "+2 to ranged weapon attack rolls. Already in the longbow +8."
+          "text": "+2 to ranged weapon attack rolls. Already in the longbow +9."
         },
         {
           "name": "Spellcasting",
@@ -1747,6 +1764,11 @@
           "name": "Tide Reader",
           "source": "Outrider background (original feature)",
           "text": "Fishers and ferry crews treat you as one of their own for a meal, a heading, or a warning about a reef."
+        },
+        {
+          "name": "Ability Score Improvement",
+          "source": "Level 4",
+          "text": "+2 Dexterity, from 15 to 17. No feat was taken."
         }
       ],
       "equipment": [
@@ -1782,21 +1804,22 @@
       "xp": 6500,
       "proficiency": 3,
       "class": "Ranger (Hunter)",
-      "saves": "Str +4, Dex +5",
+      "saves": "Str +4, Dex +6",
       "speed": "30 ft.",
       "attacks": [
-        "Longbow +1. +8 to hit; 1d8+3 piercing; range 150/600. Extra Attack: two attacks. Colossus Slayer: +1d8 once on your turn if the target is missing any hit points.",
-        "Shortsword. +5 to hit; 1d6+2 piercing; finesse."
+        "Longbow +1. +9 to hit; 1d8+4 piercing; range 150/600. Extra Attack: two attacks. Colossus Slayer: +1d8 once on your turn if the target is missing any hit points.",
+        "Shortsword. +6 to hit; 1d6+3 piercing; finesse."
       ],
       "features": [
         "Favored Enemy: Beasts. You have advantage on Survival checks to track them and on Intelligence checks to recall information about them. You learn one of their languages if they have one.",
         "Natural Explorer: Coast. Difficult terrain in coastal country does not slow your group. Your group cannot become lost here except by magic. You remain alert while doing another task.",
-        "Fighting Style: Archery: +2 to ranged weapon attack rolls. Already in the longbow +8.",
+        "Fighting Style: Archery: +2 to ranged weapon attack rolls. Already in the longbow +9.",
         "Spellcasting: Wisdom. Save DC 14. Spell attack +6. Slots 4/2. Spells known: 4. You do not prepare; you know these four.",
         "Colossus Slayer: Once per turn, a weapon hit deals an extra 1d8 if the target is missing any hit points.",
         "Primeval Awareness: Spend a spell slot as an action. For 1 minute per slot level, you sense whether aberrations, celestials, dragons, elementals, fey, fiends, or undead are within 1 mile (6 miles in your favored terrain). You do not learn location or number.",
         "Extra Attack: Attack twice when you take the Attack action on your turn.",
-        "Tide Reader: Fishers and ferry crews treat you as one of their own for a meal, a heading, or a warning about a reef."
+        "Tide Reader: Fishers and ferry crews treat you as one of their own for a meal, a heading, or a warning about a reef.",
+        "Ability Score Improvement: +2 Dexterity, from 15 to 17. No feat was taken."
       ],
       "gear": "Scale mail, longbow +1 (SRD Weapon +1), 20 arrows, shortsword, explorer's pack, 11 gp. Water Breathing is not on this 2014 known-spell list; Pip or a pearl covers the dive.",
       "spellcasting": {
@@ -1830,7 +1853,7 @@
           "name": "Hunter's Mark",
           "time": "bonus",
           "range": "90 ft.",
-          "effect": "Concentration, 1 hour. The next time you hit the marked creature with a weapon this turn and later, +1d6 damage once per turn. Advantage on Perception and Survival to find it."
+          "effect": "Concentration, up to 1 hour. Every weapon hit against the marked creature deals an extra 1d6 damage, not once per turn. Advantage on Wisdom (Perception) and Wisdom (Survival) checks to find it."
         },
         {
           "level": 1,
@@ -1860,7 +1883,7 @@
       "portrait": "assets/pregens/wedding/cade.svg",
       "alignment": "Lawful Good",
       "scores": {
-        "STR": 16,
+        "STR": 18,
         "DEX": 11,
         "CON": 14,
         "INT": 9,
@@ -1869,7 +1892,7 @@
       },
       "saveMap": {
         "STR": {
-          "bonus": 3,
+          "bonus": 4,
           "proficient": false
         },
         "DEX": {
@@ -1914,8 +1937,8 @@
         },
         "athletics": {
           "ability": "STR",
-          "bonus": 3,
-          "proficient": false,
+          "bonus": 7,
+          "proficient": true,
           "expertise": false
         },
         "deception": {
@@ -2003,7 +2026,7 @@
           "expertise": false
         }
       },
-      "skills": "Insight +4, Persuasion +5, Religion +2",
+      "skills": "Insight +4, Persuasion +5, Religion +2, Athletics +7",
       "ac": 19,
       "acNotes": "chain mail 16 + shield 2 + Defense 1",
       "initiative": 0,
@@ -2023,21 +2046,22 @@
         "tools": [],
         "languages": [
           "Common",
-          "Dwarvish"
+          "Dwarvish",
+          "Elvish"
         ]
       },
       "attackList": [
         {
           "name": "Spear +1",
-          "bonus": 7,
-          "damage": "1d6+4",
+          "bonus": 8,
+          "damage": "1d6+5",
           "type": "piercing",
-          "notes": "versatile 1d8+4; thrown 20/60; Extra Attack, two attacks. 2014 Divine Smite is not a spell: when you hit, spend a slot for +2d8 radiant, +1d8 per slot level above 1st, +1d8 more if the target is an undead or a fiend."
+          "notes": "versatile 1d8+5; thrown 20/60; Extra Attack, two attacks. 2014 Divine Smite is not a spell: when you hit, spend a slot for +2d8 radiant, +1d8 per slot level above 1st, +1d8 more if the target is an undead or a fiend."
         },
         {
           "name": "Javelin",
-          "bonus": 6,
-          "damage": "1d6+3",
+          "bonus": 7,
+          "damage": "1d6+4",
           "type": "piercing",
           "notes": "thrown 30/120"
         }
@@ -2095,6 +2119,11 @@
           "name": "Shelter of the Faithful",
           "source": "Acolyte",
           "text": "Temples will shelter your group and the priests will support you as their order allows."
+        },
+        {
+          "name": "Ability Score Improvement",
+          "source": "Level 4",
+          "text": "+2 Strength, from 16 to 18. No feat was taken."
         }
       ],
       "equipment": [
@@ -2133,8 +2162,8 @@
       "saves": "Wis +4, Cha +5",
       "speed": "30 ft.",
       "attacks": [
-        "Spear +1. +7 to hit; 1d6+4 piercing; versatile 1d8+4; thrown 20/60. Extra Attack: two attacks. Divine Smite (2014): on a melee hit, expend a spell slot. +2d8 radiant, plus 1d8 for each slot level above 1st, plus 1d8 if the target is undead or a fiend. No bonus action. You can smite more than once on a turn if you have the slots.",
-        "Javelin. +6 to hit; 1d6+3 piercing; thrown 30/120."
+        "Spear +1. +8 to hit; 1d6+5 piercing; versatile 1d8+5; thrown 20/60. Extra Attack: two attacks. Divine Smite (2014): on a melee hit, expend a spell slot. +2d8 radiant, plus 1d8 for each slot level above 1st, plus 1d8 if the target is undead or a fiend. No bonus action. You can smite more than once on a turn if you have the slots.",
+        "Javelin. +7 to hit; 1d6+4 piercing; thrown 30/120."
       ],
       "features": [
         "Divine Sense: Action. Until the end of your next turn, you know the location of celestials, fiends, and undead within 60 feet that are not behind total cover, and you sense consecrated or desecrated places. Uses: 1 + Charisma modifier = 3 per long rest.",
@@ -2145,7 +2174,8 @@
         "Channel Divinity: 1 use, regained on a short or long rest. Sacred Weapon (action; 1 minute; add Charisma modifier, minimum +1, to attack rolls with one weapon you are holding; it sheds bright light 20 feet) or Turn the Unholy (action; each fiend or undead within 30 feet that can see or hear you makes a Wisdom save DC 13 or is turned for 1 minute).",
         "Extra Attack: Attack twice when you take the Attack action.",
         "Aura of Protection: Level 6. Not on this sheet.",
-        "Shelter of the Faithful: Temples will shelter your group and the priests will support you as their order allows."
+        "Shelter of the Faithful: Temples will shelter your group and the priests will support you as their order allows.",
+        "Ability Score Improvement: +2 Strength, from 16 to 18. No feat was taken."
       ],
       "gear": "Chain mail, shield, spear +1 (SRD Weapon +1), 3 javelins, holy symbol, priest's pack, 14 gp",
       "spellcasting": {
@@ -2157,19 +2187,23 @@
           "2": 2
         },
         "focus": "holy symbol on the shield",
-        "prepareCount": "4 prepared (Cha 2 + half of 5). Oath spells are always prepared and do not count: Protection from Evil and Good, Sanctuary, Lesser Restoration, Zone of Truth.",
+        "prepareCount": "4 prepared (Charisma +2 + half of paladin level 5). Oath spells are always prepared and do not count: Protection from Evil and Good, Sanctuary, Lesser Restoration, Zone of Truth.",
         "cantrips": [],
         "prepared": [
           "Bless",
           "Cure Wounds",
           "Divine Favor",
-          "Shield of Faith",
+          "Find Steed",
           "Protection from Evil and Good",
           "Sanctuary",
           "Lesser Restoration",
-          "Zone of Truth",
-          "Find Steed",
-          "Aid"
+          "Zone of Truth"
+        ],
+        "freePrepared": [
+          "Protection from Evil and Good",
+          "Sanctuary",
+          "Lesser Restoration",
+          "Zone of Truth"
         ]
       },
       "spellList": [
@@ -2193,13 +2227,6 @@
           "time": "bonus",
           "range": "self",
           "effect": "Concentration, 1 minute. Weapon hits deal an extra 1d4 radiant."
-        },
-        {
-          "level": 1,
-          "name": "Shield of Faith",
-          "time": "bonus",
-          "range": "60 ft.",
-          "effect": "Concentration, 10 minutes. +2 AC."
         },
         {
           "level": 1,
@@ -2235,13 +2262,6 @@
           "time": "10 minutes",
           "range": "30 ft.",
           "effect": "Summon a spirit that takes the form of a warhorse, pony, camel, elk, or mastiff. Use that SRD stat block. Its Intelligence becomes 6, and its type is celestial, fey, or fiend. It understands one language you speak. A warhorse from SRD 5.1 is AC 11, HP 19, speed 60, hooves +6 for 2d6+4 bludgeoning."
-        },
-        {
-          "level": 2,
-          "name": "Aid",
-          "time": "action",
-          "range": "30 ft.",
-          "effect": "8 hours. 3 creatures gain 5 current and maximum HP."
         }
       ]
     }
