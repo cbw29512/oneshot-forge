@@ -39,6 +39,13 @@ p{margin:.45rem 0 .8rem}
 .stat-appendix-grid{grid-template-columns:1fr}
 .edition-heading{font-family:system-ui,sans-serif;font-size:1rem;margin:1rem 0 .25rem;color:var(--accent-dark)}
 .stat-block{white-space:pre-wrap;overflow-wrap:anywhere;font-family:ui-sans-serif,system-ui,sans-serif;font-size:.92rem;line-height:1.45;margin:.2rem 0 .8rem;padding:.75rem .9rem;background:#fffaf0;border:1px solid var(--line)}
+.quick-start{padding:1rem 6% 1.15rem;border-bottom:1px solid var(--line);background:#fbf6ec}
+.quick-start h2{font-size:1.45rem;line-height:1.15;margin:0 0 .35rem;color:var(--accent-dark)}
+.quick-start p{margin:.15rem 0 .32rem;font-size:.92rem;line-height:1.32}
+.quick-start table{width:100%;border-collapse:collapse;font-family:system-ui,sans-serif;font-size:.78rem;line-height:1.25;margin:.35rem 0 .45rem}
+.quick-start th,.quick-start td{border-bottom:1px solid var(--line);text-align:left;padding:.1rem .28rem;vertical-align:top}
+.quick-start th{font-size:.68rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.quick-start td:first-child,.quick-start td:nth-child(3){white-space:nowrap}
 .npc-card,.ending-card,.recovery-card,.clue-card,.encounter-block{border:1px solid var(--line);background:var(--box);padding:1rem;border-radius:.35rem;break-inside:avoid}
 .npc-card h3,.ending-card h3,.recovery-card h3,.clue-card h3{margin-top:0}
 .label{font-family:system-ui,sans-serif;font-weight:800;color:var(--accent-dark)}
@@ -69,6 +76,7 @@ ul{margin-top:.35rem}
   .module-toolbar{display:none}
   .module-shell{width:100%;margin:0;box-shadow:none}
   .cover-page{min-height:92vh;page-break-after:always}
+  .quick-start{page-break-after:always;break-after:page}
   .scene-chapter{page-break-before:always}
   .module-section{break-inside:auto}
 }

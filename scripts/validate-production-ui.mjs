@@ -94,7 +94,7 @@ for (const required of [
 for (const required of [
   'id="module-run-link"',
   'id="module-printouts-link"',
-  "module.css?v=20261127a"
+  "module.css?v=20261127b"
 ]) {
   if (!moduleHtml.includes(required)) errors.push("module production surface missing: " + required);
 }

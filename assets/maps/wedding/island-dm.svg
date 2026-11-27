@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520" role="img">
+<title>Veyra</title>
+<rect width="100%" height="100%" fill="#f6efe2"/>
+<text x="28" y="32" font-family="Georgia, serif" font-size="20" font-weight="700" text-anchor="start" fill="#2c241c">Veyra</text>
+<text x="28" y="50" font-family="Georgia, serif" font-size="12" font-weight="400" text-anchor="start" fill="#5c5146">Walking map. 1 square = 200 feet. Not a combat grid.</text>
+<rect x="982" y="16" width="98" height="22" rx="3" fill="#6b2d2d" stroke="none" stroke-width="0"/>
+<text x="1031" y="32" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#fffaf2">DM ONLY</text>
+<rect x="36" y="78" width="432" height="288" rx="0" fill="#d7e3e6" stroke="none" stroke-width="0"/>
+<polygon points="108 265.20000000000005 144 193.2 198.0 157.2 306.0 150 374.40000000000003 189.60000000000002 367.2 258 288 297.6 180 301.20000000000005" fill="#ead9b8" stroke="#2c241c" stroke-width="2"/>
+<line x1="36" y1="78" x2="36" y2="366" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="72" y1="78" x2="72" y2="366" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="108" y1="78" x2="108" y2="366" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="144" y1="78" x2="144" y2="366" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="180" y1="78" x2="180" y2="366" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="216" y1="78" x2="216" y2="366" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="252" y1="78" x2="252" y2="366" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="288" y1="78" x2="288" y2="366" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="324" y1="78" x2="324" y2="366" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="360" y1="78" x2="360" y2="366" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="396" y1="78" x2="396" y2="366" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="432" y1="78" x2="432" y2="366" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="468" y1="78" x2="468" y2="366" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="78" x2="468" y2="78" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="114" x2="468" y2="114" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="150" x2="468" y2="150" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="186" x2="468" y2="186" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="222" x2="468" y2="222" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="258" x2="468" y2="258" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="294" x2="468" y2="294" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="330" x2="468" y2="330" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="366" x2="468" y2="366" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<text x="36" y="68" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="start" fill="#2c241c">N</text>
+<line x1="44" y1="56" x2="44" y2="70" stroke="#2c241c" stroke-width="1.5" stroke-linecap="square"/>
+<polygon points="44,50 40,58 48,58" fill="#2c241c"/>
+<circle cx="151.2" cy="272.4" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="151.2" y="276.4" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">1</text>
+<circle cx="201.6" cy="229.20000000000002" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="201.6" y="233.20000000000002" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">2</text>
+<circle cx="255.6" cy="193.2" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="255.6" y="197.2" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">3</text>
+<circle cx="309.59999999999997" cy="196.8" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="309.59999999999997" y="200.8" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">4</text>
+<circle cx="223.20000000000002" cy="171.60000000000002" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="223.20000000000002" y="175.60000000000002" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">5</text>
+<circle cx="154.8" cy="229.20000000000002" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="154.8" y="233.20000000000002" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">6</text>
+<circle cx="410.40000000000003" cy="279.6" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="410.40000000000003" y="283.6" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">7</text>
+<circle cx="115.2" cy="279.6" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="115.2" y="283.6" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">8</text>
+<rect x="36" y="384" width="36" height="8" rx="0" fill="#2c241c" stroke="none" stroke-width="0"/>
+<text x="80" y="392" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">200 feet</text>
+<text x="500" y="86" font-family="Georgia, serif" font-size="16" font-weight="700" text-anchor="start" fill="#2c241c">Key</text>
+<text x="500" y="108" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">1  Harbor quay.</text>
+<text x="500" y="125" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">2  Ribbon lane.</text>
+<text x="500" y="142" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">3  Wedding court.</text>
+<text x="500" y="159" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">4  Chapel.</text>
+<text x="500" y="176" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">5  Palace gallery, off the court.</text>
+<text x="500" y="193" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">6  Beach and shale.</text>
+<text x="500" y="210" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">7  Old Bell Shoal, offshore.</text>
+<text x="500" y="227" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">8  Where the ferry lands.</text>
+<text x="500" y="244" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c"></text>
+<text x="500" y="261" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">1  Damar's cane. Bite marks.</text>
+<text x="500" y="278" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">2  Shell cairn: Jun's black-oak shard.</text>
+<text x="500" y="295" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">    The red lantern is a wrecker mark</text>
+<text x="500" y="312" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">    and Jun's warning.</text>
+<text x="500" y="329" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">3  Wedding cushion. Not the shoal ring.</text>
+<text x="500" y="346" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">4  Strips, plaque DC 15, chest.</text>
+<text x="500" y="363" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">5  Portrait, journal, first-keel splinter.</text>
+<text x="500" y="380" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">7  Shoal tactics are on the DM shoal map.</text>
+<text x="500" y="397" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">    Do not hand that map out early.</text>
+</svg>

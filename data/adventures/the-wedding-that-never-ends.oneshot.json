@@ -260,7 +260,7 @@
       "knows": [
         "The strips name a first keel and a god",
         "Six Tide Pearls are in the chest",
-        "A bottled draught beside them lets one person breathe water for a day"
+        "A bottled draught beside the pearls is the SRD Potion of Water Breathing. 2014: 1 hour. 2024: 24 hours"
       ],
       "believes": [
         "Believes the bell is only a sunken ship's bell and the strips are a decorator's mistake."
@@ -652,19 +652,22 @@
       "id": "puzzle-keel",
       "prompt": "Three chapel strips are set in the wrong order. They read: the god is not the lock / As the tide returns / the first keel tears the theft.",
       "solution": "Put them in this order: As the tide returns / the first keel tears the theft / the god is not the lock. The practical answer is the same sentence: first-keel wood ends the theft, and Serevath's body is not the lock to break.",
-      "failForward": "A plaque under the strips repeats the sentence in smaller letters. DC 15 Investigation finds it. If the roll fails, Oren reads the plaque aloud, because he has read it every morning. The chest key is under the nearby floorboard either way."
+      "failForward": "A plaque under the strips repeats the sentence in smaller letters. DC 15 Investigation finds it. If the roll fails, Oren reads the plaque aloud, because he has read it every morning. The chest key is under the nearby floorboard either way.",
+      "locationId": "loc-chapel"
     }
   ],
   "traps": [
     {
       "id": "trap-arch",
       "trigger": "When the echo ship fires a warning gun, or when someone climbs the court wall, the chapel arch drops masonry.",
-      "effect": "Each creature under the arch makes a DC 15 Dexterity saving throw. Failure is 7 (2d6) bludgeoning damage and the prone condition. Success is half damage and the creature is not prone. The way through stays open."
+      "effect": "Each creature under the arch makes a DC 15 Dexterity saving throw. Failure is 7 (2d6) bludgeoning damage and the prone condition. Success is half damage and the creature is not prone. The way through stays open.",
+      "name": "Chapel arch"
     },
     {
       "id": "trap-ring",
       "trigger": "A creature crosses the silver oath-ring with a weapon drawn before anyone speaks to the avatar.",
-      "effect": "A tentacle slaps the water. DC 15 Dexterity saving throw or 7 (2d6) bludgeoning damage and prone at the edge. The avatar then speaks the warning. This slap is not the wipe. The wipe begins only if they attack after the warning."
+      "effect": "A tentacle slaps the water. DC 15 Dexterity saving throw or 7 (2d6) bludgeoning damage and prone at the edge. The avatar then speaks the warning. This slap is not the wipe. The wipe begins only if they attack after the warning.",
+      "name": "Oath-ring slap"
     }
   ],
   "encounters": [
@@ -1289,10 +1292,59 @@
   ],
   "maps": [
     {
+      "id": "map-ferry-player",
+      "title": "Little Promise, player map",
+      "asset": "assets/maps/wedding/ferry-player.svg",
+      "description": "Player map of the ferry. No doubled date.",
+      "kind": "player",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Deck 40 by 15 feet.",
+        "Show this on the ferry."
+      ],
+      "regions": [
+        {
+          "id": "reg-ferry-deck",
+          "name": "Open deck",
+          "sceneId": "scene-ferry"
+        },
+        {
+          "id": "reg-ferry-cabin",
+          "name": "Cabin",
+          "sceneId": "scene-ferry"
+        }
+      ]
+    },
+    {
+      "id": "map-ferry-dm",
+      "title": "Little Promise, DM map",
+      "asset": "assets/maps/wedding/ferry-dm.svg",
+      "description": "DM map. The log's doubled date is marked.",
+      "kind": "DM",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Deck 40 by 15 feet.",
+        "DC 10 Investigation on the log."
+      ],
+      "regions": [
+        {
+          "id": "reg-ferry-dm-log",
+          "name": "Log chest",
+          "sceneId": "scene-ferry"
+        }
+      ]
+    },
+    {
       "id": "map-island",
       "title": "Veyra, player map",
       "asset": "assets/maps/wedding/island.svg",
-      "description": "Player-safe island. No tactics for the avatar.",
+      "description": "Player walking map. Places only.",
+      "kind": "player",
+      "scale": "1 square = 200 feet",
+      "notes": [
+        "Walking map, not a combat grid.",
+        "No hidden stores."
+      ],
       "regions": [
         {
           "id": "reg-harbor",
@@ -1322,10 +1374,153 @@
       ]
     },
     {
+      "id": "map-island-dm",
+      "title": "Veyra, DM map",
+      "asset": "assets/maps/wedding/island-dm.svg",
+      "description": "DM walking map. Wood stores and the wrecker lantern are marked.",
+      "kind": "DM",
+      "scale": "1 square = 200 feet",
+      "notes": [
+        "Do not hand out the shoal tactics map early."
+      ],
+      "regions": [
+        {
+          "id": "reg-island-dm-cairn",
+          "name": "Shell cairn",
+          "sceneId": "scene-lane"
+        },
+        {
+          "id": "reg-island-dm-palace",
+          "name": "Palace gallery",
+          "sceneId": "scene-palace"
+        }
+      ]
+    },
+    {
+      "id": "map-venue-player",
+      "title": "Wedding venue, player map",
+      "asset": "assets/maps/wedding/venue-player.svg",
+      "description": "Player floor plan of the court, chapel, and gallery.",
+      "kind": "player",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Rooms and furniture.",
+        "No trap numbers."
+      ],
+      "regions": [
+        {
+          "id": "reg-venue-court",
+          "name": "Court",
+          "sceneId": "scene-court"
+        },
+        {
+          "id": "reg-venue-chapel",
+          "name": "Chapel",
+          "sceneId": "scene-chapel"
+        },
+        {
+          "id": "reg-venue-palace",
+          "name": "Palace gallery",
+          "sceneId": "scene-palace"
+        }
+      ]
+    },
+    {
+      "id": "map-venue-dm",
+      "title": "Wedding venue, DM map",
+      "asset": "assets/maps/wedding/venue-dm.svg",
+      "description": "DM floor plan. Arch trap and first-keel wood are marked.",
+      "kind": "DM",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Arch trap DC 15 Dexterity, 7 (2d6).",
+        "Trophy splinter is first-keel wood."
+      ],
+      "regions": [
+        {
+          "id": "reg-venue-dm-arch",
+          "name": "Chapel arch",
+          "sceneId": "scene-raid"
+        },
+        {
+          "id": "reg-venue-dm-chest",
+          "name": "Chapel chest",
+          "sceneId": "scene-chapel"
+        }
+      ]
+    },
+    {
+      "id": "map-quay-player",
+      "title": "Quay, player map",
+      "asset": "assets/maps/wedding/quay-player.svg",
+      "description": "Player combat map of the quay and the echo ship.",
+      "kind": "player",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Quay 40 by 80 feet.",
+        "No trap numbers."
+      ],
+      "regions": [
+        {
+          "id": "reg-quay-deck",
+          "name": "Quay",
+          "sceneId": "scene-raid"
+        },
+        {
+          "id": "reg-quay-ship",
+          "name": "Echo ship",
+          "sceneId": "scene-raid"
+        }
+      ]
+    },
+    {
+      "id": "map-quay-dm",
+      "title": "Quay, DM map",
+      "asset": "assets/maps/wedding/quay-dm.svg",
+      "description": "DM combat map. Arch trap and where Malachar starts.",
+      "kind": "DM",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Quay 40 by 80 feet.",
+        "Arch trap matches the venue map."
+      ],
+      "regions": [
+        {
+          "id": "reg-quay-dm-arch",
+          "name": "Chapel arch",
+          "sceneId": "scene-raid"
+        }
+      ]
+    },
+    {
+      "id": "map-shoal-player",
+      "title": "Old Bell Shoal, player map",
+      "asset": "assets/maps/wedding/shoal-player.svg",
+      "description": "Player map of the wreck as a place. No ring tactics.",
+      "kind": "player",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Ribs, bell, rocks, open water."
+      ],
+      "regions": [
+        {
+          "id": "reg-shoal-ribs",
+          "name": "Ribs",
+          "sceneId": "scene-wreck"
+        }
+      ]
+    },
+    {
       "id": "map-wreck",
-      "title": "GM wreck map",
+      "title": "Old Bell Shoal, DM map",
       "asset": "assets/maps/wedding/wreck.svg",
-      "description": "GM map. The ring, the lower crack, and the trench. Do not show it before the dive.",
+      "description": "DM map. The 90-foot ring, the reach, the lower crack, and the trench.",
+      "kind": "DM",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Do not show this before the dive.",
+        "Ring 90 feet. Reach 30 feet past it."
+      ],
       "regions": [
         {
           "id": "reg-ring",
@@ -1340,6 +1535,42 @@
         {
           "id": "reg-trench",
           "name": "Keel trench",
+          "sceneId": "scene-bell"
+        }
+      ]
+    },
+    {
+      "id": "map-trench-player",
+      "title": "Bell trench, player map",
+      "asset": "assets/maps/wedding/trench-player.svg",
+      "description": "Player map of the hold. No second-touch answer.",
+      "kind": "player",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Trench 20 by 50 feet."
+      ],
+      "regions": [
+        {
+          "id": "reg-trench-hold",
+          "name": "Hold",
+          "sceneId": "scene-bell"
+        }
+      ]
+    },
+    {
+      "id": "map-trench-dm",
+      "title": "Bell trench, DM map",
+      "asset": "assets/maps/wedding/trench-dm.svg",
+      "description": "DM map. Keel timber and the true form.",
+      "kind": "DM",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "The avatar does not enter this trench."
+      ],
+      "regions": [
+        {
+          "id": "reg-trench-dm-keel",
+          "name": "Keel timber",
           "sceneId": "scene-bell"
         }
       ]
@@ -1425,10 +1656,59 @@
   ],
   "playMaps": [
     {
+      "id": "map-ferry-player",
+      "title": "Little Promise, player map",
+      "asset": "assets/maps/wedding/ferry-player.svg",
+      "description": "Player map of the ferry. No doubled date.",
+      "kind": "player",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Deck 40 by 15 feet.",
+        "Show this on the ferry."
+      ],
+      "regions": [
+        {
+          "id": "reg-ferry-deck",
+          "name": "Open deck",
+          "sceneId": "scene-ferry"
+        },
+        {
+          "id": "reg-ferry-cabin",
+          "name": "Cabin",
+          "sceneId": "scene-ferry"
+        }
+      ]
+    },
+    {
+      "id": "map-ferry-dm",
+      "title": "Little Promise, DM map",
+      "asset": "assets/maps/wedding/ferry-dm.svg",
+      "description": "DM map. The log's doubled date is marked.",
+      "kind": "DM",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Deck 40 by 15 feet.",
+        "DC 10 Investigation on the log."
+      ],
+      "regions": [
+        {
+          "id": "reg-ferry-dm-log",
+          "name": "Log chest",
+          "sceneId": "scene-ferry"
+        }
+      ]
+    },
+    {
       "id": "map-island",
       "title": "Veyra, player map",
       "asset": "assets/maps/wedding/island.svg",
-      "description": "Player-safe island. No tactics for the avatar.",
+      "description": "Player walking map. Places only.",
+      "kind": "player",
+      "scale": "1 square = 200 feet",
+      "notes": [
+        "Walking map, not a combat grid.",
+        "No hidden stores."
+      ],
       "regions": [
         {
           "id": "reg-harbor",
@@ -1458,10 +1738,153 @@
       ]
     },
     {
+      "id": "map-island-dm",
+      "title": "Veyra, DM map",
+      "asset": "assets/maps/wedding/island-dm.svg",
+      "description": "DM walking map. Wood stores and the wrecker lantern are marked.",
+      "kind": "DM",
+      "scale": "1 square = 200 feet",
+      "notes": [
+        "Do not hand out the shoal tactics map early."
+      ],
+      "regions": [
+        {
+          "id": "reg-island-dm-cairn",
+          "name": "Shell cairn",
+          "sceneId": "scene-lane"
+        },
+        {
+          "id": "reg-island-dm-palace",
+          "name": "Palace gallery",
+          "sceneId": "scene-palace"
+        }
+      ]
+    },
+    {
+      "id": "map-venue-player",
+      "title": "Wedding venue, player map",
+      "asset": "assets/maps/wedding/venue-player.svg",
+      "description": "Player floor plan of the court, chapel, and gallery.",
+      "kind": "player",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Rooms and furniture.",
+        "No trap numbers."
+      ],
+      "regions": [
+        {
+          "id": "reg-venue-court",
+          "name": "Court",
+          "sceneId": "scene-court"
+        },
+        {
+          "id": "reg-venue-chapel",
+          "name": "Chapel",
+          "sceneId": "scene-chapel"
+        },
+        {
+          "id": "reg-venue-palace",
+          "name": "Palace gallery",
+          "sceneId": "scene-palace"
+        }
+      ]
+    },
+    {
+      "id": "map-venue-dm",
+      "title": "Wedding venue, DM map",
+      "asset": "assets/maps/wedding/venue-dm.svg",
+      "description": "DM floor plan. Arch trap and first-keel wood are marked.",
+      "kind": "DM",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Arch trap DC 15 Dexterity, 7 (2d6).",
+        "Trophy splinter is first-keel wood."
+      ],
+      "regions": [
+        {
+          "id": "reg-venue-dm-arch",
+          "name": "Chapel arch",
+          "sceneId": "scene-raid"
+        },
+        {
+          "id": "reg-venue-dm-chest",
+          "name": "Chapel chest",
+          "sceneId": "scene-chapel"
+        }
+      ]
+    },
+    {
+      "id": "map-quay-player",
+      "title": "Quay, player map",
+      "asset": "assets/maps/wedding/quay-player.svg",
+      "description": "Player combat map of the quay and the echo ship.",
+      "kind": "player",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Quay 40 by 80 feet.",
+        "No trap numbers."
+      ],
+      "regions": [
+        {
+          "id": "reg-quay-deck",
+          "name": "Quay",
+          "sceneId": "scene-raid"
+        },
+        {
+          "id": "reg-quay-ship",
+          "name": "Echo ship",
+          "sceneId": "scene-raid"
+        }
+      ]
+    },
+    {
+      "id": "map-quay-dm",
+      "title": "Quay, DM map",
+      "asset": "assets/maps/wedding/quay-dm.svg",
+      "description": "DM combat map. Arch trap and where Malachar starts.",
+      "kind": "DM",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Quay 40 by 80 feet.",
+        "Arch trap matches the venue map."
+      ],
+      "regions": [
+        {
+          "id": "reg-quay-dm-arch",
+          "name": "Chapel arch",
+          "sceneId": "scene-raid"
+        }
+      ]
+    },
+    {
+      "id": "map-shoal-player",
+      "title": "Old Bell Shoal, player map",
+      "asset": "assets/maps/wedding/shoal-player.svg",
+      "description": "Player map of the wreck as a place. No ring tactics.",
+      "kind": "player",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Ribs, bell, rocks, open water."
+      ],
+      "regions": [
+        {
+          "id": "reg-shoal-ribs",
+          "name": "Ribs",
+          "sceneId": "scene-wreck"
+        }
+      ]
+    },
+    {
       "id": "map-wreck",
-      "title": "GM wreck map",
+      "title": "Old Bell Shoal, DM map",
       "asset": "assets/maps/wedding/wreck.svg",
-      "description": "GM map. The ring, the lower crack, and the trench. Do not show it before the dive.",
+      "description": "DM map. The 90-foot ring, the reach, the lower crack, and the trench.",
+      "kind": "DM",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Do not show this before the dive.",
+        "Ring 90 feet. Reach 30 feet past it."
+      ],
       "regions": [
         {
           "id": "reg-ring",
@@ -1476,6 +1899,42 @@
         {
           "id": "reg-trench",
           "name": "Keel trench",
+          "sceneId": "scene-bell"
+        }
+      ]
+    },
+    {
+      "id": "map-trench-player",
+      "title": "Bell trench, player map",
+      "asset": "assets/maps/wedding/trench-player.svg",
+      "description": "Player map of the hold. No second-touch answer.",
+      "kind": "player",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "Trench 20 by 50 feet."
+      ],
+      "regions": [
+        {
+          "id": "reg-trench-hold",
+          "name": "Hold",
+          "sceneId": "scene-bell"
+        }
+      ]
+    },
+    {
+      "id": "map-trench-dm",
+      "title": "Bell trench, DM map",
+      "asset": "assets/maps/wedding/trench-dm.svg",
+      "description": "DM map. Keel timber and the true form.",
+      "kind": "DM",
+      "scale": "1 square = 5 feet",
+      "notes": [
+        "The avatar does not enter this trench."
+      ],
+      "regions": [
+        {
+          "id": "reg-trench-dm-keel",
+          "name": "Keel timber",
           "sceneId": "scene-bell"
         }
       ]
@@ -1749,6 +2208,24 @@
         "dc": 15,
         "success": "They keep their feet. The avatar speaks.",
         "failure": "7 bludgeoning and prone at the edge. Then it speaks. This is not the wipe."
+      },
+      {
+        "id": "check-distract",
+        "sceneId": "scene-wreck",
+        "label": "Distract the avatar",
+        "ability": "group ability check",
+        "dc": 15,
+        "success": "It investigates the feast silver, the ink, or the ferry bell for 10 minutes.",
+        "failure": "It stays in the ring. The crack, a promise, proof, or leaving still work."
+      },
+      {
+        "id": "check-fright",
+        "sceneId": "scene-raid",
+        "label": "Learned fright, only after one failed return",
+        "ability": "Wisdom saving throw",
+        "dc": 15,
+        "success": "The creature is not frightened.",
+        "failure": "Frightened until the end of its next turn. Malachar uses this once on his turn."
       }
     ],
     "hazards": [
@@ -1864,6 +2341,39 @@
     ],
     "mapNotes": [
       {
+        "sceneId": "scene-ferry",
+        "dimensions": "Little Promise, 40 by 15 feet. 1 square = 5 feet.",
+        "features": [
+          "Helm",
+          "Open deck",
+          "Hatch",
+          "Cabin bedrolls",
+          "Log chest, DC 10, date written twice"
+        ]
+      },
+      {
+        "sceneId": "scene-harbor",
+        "dimensions": "Veyra walking map. 1 square = 200 feet. Not a combat grid.",
+        "features": [
+          "Harbor",
+          "Ribbon lane and the shell cairn",
+          "Court, chapel, palace",
+          "Beach",
+          "Old Bell Shoal offshore"
+        ]
+      },
+      {
+        "sceneId": "scene-court",
+        "dimensions": "Venue. Gallery 20 by 30, court 40 by 35, chapel 20 by 20. 1 square = 5 feet.",
+        "features": [
+          "Altar cushion",
+          "Benches",
+          "Chapel arch",
+          "Three strips and the chest",
+          "Covered portrait"
+        ]
+      },
+      {
         "sceneId": "scene-raid",
         "dimensions": "Quay 40 by 80 feet, ship alongside the long edge, chapel arch at the inland end.",
         "features": [
@@ -1875,7 +2385,7 @@
       },
       {
         "sceneId": "scene-wreck",
-        "dimensions": "Ribs in 30 feet of water. Silver ring 90 feet across. Tentacle reach 30 feet past the ring. Lower crack outside it.",
+        "dimensions": "Ribs in the water. Silver ring 90 feet across. Tentacle reach 30 feet past the ring. Lower crack outside it.",
         "features": [
           "Oath ring",
           "Lower crack",

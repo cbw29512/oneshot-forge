@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 560" width="1040" height="560" role="img">
+<title>Wedding venue</title>
+<rect width="100%" height="100%" fill="#f6efe2"/>
+<text x="28" y="32" font-family="Georgia, serif" font-size="20" font-weight="700" text-anchor="start" fill="#2c241c">Wedding venue</text>
+<text x="28" y="50" font-family="Georgia, serif" font-size="12" font-weight="400" text-anchor="start" fill="#5c5146">Court, chapel, and palace. 1 square = 5 feet.</text>
+<rect x="922" y="16" width="98" height="22" rx="3" fill="#2f4a3a" stroke="none" stroke-width="0"/>
+<text x="971" y="32" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#fffaf2">PLAYER</text>
+<rect x="36" y="78" width="336" height="308" rx="0" fill="#efe4d0" stroke="none" stroke-width="0"/>
+<rect x="36" y="190" width="112" height="168" rx="0" fill="#f3eadb" stroke="#2c241c" stroke-width="3"/>
+<rect x="148" y="190" width="224" height="196" rx="0" fill="#e4d0aa" stroke="#2c241c" stroke-width="3"/>
+<rect x="260" y="78" width="112" height="112" rx="0" fill="#f3eadb" stroke="#2c241c" stroke-width="3"/>
+<line x1="36" y1="78" x2="36" y2="386" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="64" y1="78" x2="64" y2="386" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="92" y1="78" x2="92" y2="386" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="120" y1="78" x2="120" y2="386" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="148" y1="78" x2="148" y2="386" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="176" y1="78" x2="176" y2="386" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="204" y1="78" x2="204" y2="386" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="232" y1="78" x2="232" y2="386" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="260" y1="78" x2="260" y2="386" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="288" y1="78" x2="288" y2="386" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="316" y1="78" x2="316" y2="386" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="344" y1="78" x2="344" y2="386" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="372" y1="78" x2="372" y2="386" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="78" x2="372" y2="78" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="106" x2="372" y2="106" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="134" x2="372" y2="134" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="162" x2="372" y2="162" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="190" x2="372" y2="190" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="218" x2="372" y2="218" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="246" x2="372" y2="246" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="274" x2="372" y2="274" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="302" x2="372" y2="302" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="330" x2="372" y2="330" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="358" x2="372" y2="358" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="36" y1="386" x2="372" y2="386" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<text x="36" y="68" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="start" fill="#2c241c">N</text>
+<line x1="44" y1="56" x2="44" y2="70" stroke="#2c241c" stroke-width="1.5" stroke-linecap="square"/>
+<polygon points="44,50 40,58 48,58" fill="#2c241c"/>
+<line x1="288" y1="190" x2="344" y2="190" stroke="#f6efe2" stroke-width="6" stroke-linecap="square"/>
+<line x1="148" y1="246" x2="148" y2="302" stroke="#f6efe2" stroke-width="6" stroke-linecap="square"/>
+<rect x="204" y="195.60000000000002" width="56" height="28" rx="0" fill="#f7f1e4" stroke="#2c241c" stroke-width="1.4"/>
+<rect x="176" y="274" width="168" height="44.800000000000004" rx="0" fill="#efe0c4" stroke="#2c241c" stroke-width="1"/>
+<circle cx="237.6" cy="251.6" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="237.6" y="255.6" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">1</text>
+<circle cx="232" cy="209.6" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="232" y="213.6" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">2</text>
+<circle cx="232" cy="302" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="232" y="306" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">3</text>
+<circle cx="316" cy="181.60000000000002" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="316" y="185.60000000000002" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">4</text>
+<circle cx="288" cy="134" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="288" y="138" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">5</text>
+<circle cx="279.59999999999997" cy="111.6" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="279.59999999999997" y="115.6" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">6</text>
+<circle cx="349.59999999999997" cy="145.2" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="349.59999999999997" y="149.2" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">7</text>
+<circle cx="92" cy="274" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="92" y="278" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">8</text>
+<circle cx="78.0" cy="223.6" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="78.0" y="227.6" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">9</text>
+<rect x="36" y="402" width="28" height="8" rx="0" fill="#2c241c" stroke="none" stroke-width="0"/>
+<text x="72" y="410" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">5 feet</text>
+<text x="420" y="86" font-family="Georgia, serif" font-size="16" font-weight="700" text-anchor="start" fill="#2c241c">Key</text>
+<text x="420" y="108" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">1  Court.</text>
+<text x="420" y="125" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">2  Altar and cushion.</text>
+<text x="420" y="142" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">3  Guest benches.</text>
+<text x="420" y="159" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">4  Chapel arch.</text>
+<text x="420" y="176" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">5  Chapel.</text>
+<text x="420" y="193" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">6  Three carved strips.</text>
+<text x="420" y="210" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">7  Chest.</text>
+<text x="420" y="227" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">8  Palace gallery.</text>
+<text x="420" y="244" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">9  Covered portrait.</text>
+<text x="420" y="261" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">Gallery is 20 by 30 feet.</text>
+<text x="420" y="278" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">Court is 40 by 35 feet.</text>
+<text x="420" y="295" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">Chapel is 20 by 20 feet.</text>
+<text x="420" y="312" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">Furniture and rooms. No answers on this sheet.</text>
+</svg>

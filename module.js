@@ -279,13 +279,69 @@ function waitImagesThenPrint(root) {
   setTimeout(go, 3000);
 }
 
+function renderQuickStart(adventure) {
+  const host = el("dm-quick-start");
+  if (!host) return;
+  if (adventure?.metadata?.id !== "the-wedding-that-never-ends") {
+    host.remove();
+    return;
+  }
+  const scenes = adventure.scenes || [];
+  const total = scenes.reduce((sum, scene) => sum + (Number(scene.estimatedMinutes) || 0), 0);
+  const optional = new Set((adventure.pacing && adventure.pacing.optionalOrder) || []);
+  const rows = scenes.map((scene, index) => {
+    const location = (adventure.locations || []).find(item => item.id === scene.locationId);
+    const cut = optional.has(scene.id) ? "Skip if behind" : "";
+    return "<tr><td>" + (index + 1) + "</td><td>" + esc(scene.title) + "</td><td>" +
+      esc(scene.estimatedMinutes) + " min</td><td>" + esc(location ? location.name : "") +
+      "</td><td>" + esc(cut) + "</td></tr>";
+  }).join("");
+  const cuts = ((adventure.pacing && adventure.pacing.cutOrder) || []).map(line => esc(line)).join(" ");
+  host.innerHTML =
+    '<p class="brand">ONE-SHOT FORGE · ONE PAGE</p>' +
+    "<h2>DM quick start</h2>" +
+    "<p><b>Premise.</b> " + esc(adventure.setup && adventure.setup.pitch) + "</p>" +
+    "<p><b>What ends it.</b> " + esc(adventure.quest && adventure.quest.objective) + " " +
+      esc(adventure.quest && adventure.quest.stakes) + "</p>" +
+    "<p><b>Sheets.</b> Six level-5 guests, in a 2014 packet and a 2024 packet. Three players: Soren, Maren, and Quill. Four: add Lark. Five: add Bram. Six: add Cade. Print the packet that matches the table.</p>" +
+    '<table><thead><tr><th></th><th>Scene</th><th>Time</th><th>Where</th><th>4-hour spine</th></tr></thead><tbody>' +
+      rows + "</tbody></table>" +
+    "<p><b>Timing.</b> The table is the 4-hour spine, " + total + " minutes. " + cuts + "</p>" +
+    "<p><b>The loop.</b> Midnight, or a wipe dealt by the Bell Avatar, returns everyone to the Little Promise at 3 in the afternoon. Read Pip's line, Veyra in sight, and raise the failed-return count by 1. They keep memories, clues, plans, narrative scars, and that count. The morning body is restored. That is not a long rest. The same lie fails the next time, with no roll. A failed Stealth check is not a wipe. The wipe starts only when they deal damage to the avatar, cast at it, or declare the fight. It does not chase past 30 feet beyond the 90-foot oath ring. Use the 2014 block or the 2024 block to match the table. Do not run the avatar as a fight to win.</p>" +
+    "<p><b>On the table.</b> Read the boxed text in every scene. The checks, the eight clues, and both traps are printed after the scenes. Handouts: the binding, the Widow's Grin manifest, Damar's cane note, the bell inscription, the clock card, and the shoal warning.</p>";
+}
+
+function renderTraps(adventure) {
+  const traps = adventure.traps || [];
+  let host = document.getElementById("trap-list");
+  if (!traps.length) {
+    if (host) host.remove();
+    return;
+  }
+  if (!host) {
+    host = document.createElement("section");
+    host.id = "trap-list";
+    host.className = "module-section";
+    const quick = document.getElementById("quickrun-reference");
+    if (quick && quick.parentNode) quick.parentNode.insertBefore(host, quick);
+    else document.querySelector("main").appendChild(host);
+  }
+  host.innerHTML = "<h2>Traps</h2>" + traps.map(trap =>
+    '<div class="gm-box"><p><b>' + esc(trap.name || trap.id) + "</b></p>" +
+    '<p><span class="label">Trigger.</span> ' + esc(trap.trigger) + "</p>" +
+    '<p><span class="label">Effect.</span> ' + esc(trap.effect) + "</p></div>"
+  ).join("");
+}
+
 async function render() {
   const adventure = await loadAdventure();
   renderMeta(adventure);
+  renderQuickStart(adventure);
   renderNpcs(adventure);
   renderStatAppendix(adventure);
   renderFlow(adventure);
   renderScenes(adventure);
+  renderTraps(adventure);
   renderClues(adventure);
   renderEndings(adventure);
   renderRecovery(adventure);
