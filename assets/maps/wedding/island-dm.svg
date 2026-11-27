@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520" role="img">
 <title>Veyra</title>
 <rect width="100%" height="100%" fill="#f6efe2"/>
-<text x="28" y="32" font-family="Georgia, serif" font-size="20" font-weight="700" text-anchor="start" fill="#2c241c">Veyra</text>
+<text x="28" y="32" font-family="Georgia, serif" font-size="20" font-weight="700" text-anchor="start" fill="#2c241c">Island of Veyra</text>
 <text x="28" y="50" font-family="Georgia, serif" font-size="12" font-weight="400" text-anchor="start" fill="#5c5146">Walking map. 1 square = 200 feet. Not a combat grid.</text>
 <rect x="982" y="16" width="98" height="22" rx="3" fill="#6b2d2d" stroke="none" stroke-width="0"/>
 <text x="1031" y="32" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#fffaf2">DM ONLY</text>
@@ -68,6 +68,7 @@
 <text x="500" y="329" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">3  Vow-ring cushion: binding fragment. DC 13.</text>
 <text x="500" y="346" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">4  Floorboard: manifest, DC 12. Strips, plaque DC 15, chest.</text>
 <text x="500" y="363" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">5  Portrait, journal, first-keel splinter.</text>
-<text x="500" y="380" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">7  Shoal tactics are on the DM shoal map.</text>
-<text x="500" y="397" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">    Do not hand that map out early.</text>
+<text x="500" y="380" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">6  Beach, optional. Shard is also key 2.</text>
+<text x="500" y="397" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">7  Shoal tactics are on the DM shoal map.</text>
+<text x="500" y="414" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">    Do not hand that map out early.</text>
 </svg>

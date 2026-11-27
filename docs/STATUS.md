@@ -79,6 +79,8 @@ Consumable potions do not carry onto the next sheet. Series pregens assume the b
 - Write two curated Quiet Seals nights in one day
 
 ## Last session
+2026-11-27 — Wedding playtest pass. The quay raid now opens at 65 feet with a soak before the wood can end Malachar's coat, and the wreck has a reef shark pack before the avatar. Damar answers one question. The scene minutes total 210.
+
 2026-11-27 — Wedding QC re-check of 321fb6c. Lucky is off the 2024 sheets (Skilled instead). Cade's steed slam is an Action with Life Bond and Healing Touch. Quill's wand attacks are +8, the 2014 Water Breathing spell is 24 hours, and Maren's Healing Word is 1d4+4. Five- and six-player raids sit on the 2024 Low budget. A Return starts at the quay.
 
 2026-11-27 — Wedding QC on c21ca3e7. All twelve guests now have their level-4 ability increase, and the print check fails the build if that increase is missing or a prepared list is over its cap. The raid is on the quay. The chapel arch stays at the court. The spine is 210 minutes, and a Return is a 5-minute montage back to the quay.

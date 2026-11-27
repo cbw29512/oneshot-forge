@@ -214,7 +214,7 @@ function renderScenes(adventure) {
 
     return '<article class="scene-chapter">' +
       '<div class="scene-headline"><div>' +
-        '<div class="scene-number">Scene ' + (index+1) + '</div>' +
+        '<div class="scene-number">Scene ' + (index+1) + (new Set((adventure.pacing && adventure.pacing.optionalOrder) || []).has(scene.id) ? " (optional)" : "") + '</div>' +
         '<h2>' + esc(scene.title) + '</h2>' +
       '</div><div class="scene-meta">' + esc(scene.estimatedMinutes || "?") + ' min • ' + esc(scene.pacingClass || "core") + '</div></div>' +
       '<div class="scene-objective"><span class="label">Objective.</span> ' + esc(scene.purpose || "") + '</div>' +
@@ -291,8 +291,8 @@ function renderQuickStart(adventure) {
   const optional = new Set((adventure.pacing && adventure.pacing.optionalOrder) || []);
   const rows = scenes.map((scene, index) => {
     const location = (adventure.locations || []).find(item => item.id === scene.locationId);
-    const cut = optional.has(scene.id) ? "Skip if behind" : "";
-    return "<tr><td>" + (index + 1) + "</td><td>" + esc(scene.title) + "</td><td>" +
+    const cut = optional.has(scene.id) ? "Optional. Skip if behind" : "";
+    return "<tr><td>" + (index + 1) + (optional.has(scene.id) ? " optional" : "") + "</td><td>" + esc(scene.title) + "</td><td>" +
       esc(scene.estimatedMinutes) + " min</td><td>" + esc(location ? location.name : "") +
       "</td><td>" + esc(cut) + "</td></tr>";
   }).join("");
