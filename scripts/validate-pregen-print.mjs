@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Node 22 or newer. This script uses the built-in fetch/WebSocket client that ships with Node 22.
 import { spawn, execFileSync } from "node:child_process";
 import fs from "node:fs";
 import http from "node:http";
@@ -35,8 +36,8 @@ for (const required of [
   "Print this character",
   "Print all",
   "Saving Throws — All Six",
-  "Current HP",
-  "Temp HP",
+  "Current Hit Points",
+  "Temporary Hit Points",
   "Death Saves",
   "Resources & Defenses",
   "Passive Perception",
@@ -193,9 +194,304 @@ for (const packPath of [
   }
 }
 
+const WEDDING_ASI = /\+2 (Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma), from (\d+) to (\d+)/;
+const ASI_ABILITY = { Strength: "STR", Dexterity: "DEX", Constitution: "CON", Intelligence: "INT", Wisdom: "WIS", Charisma: "CHA" };
+const WEDDING_FREE = {
+  "2014": {
+    "Maren Coil": ["Bless", "Cure Wounds", "Lesser Restoration", "Spiritual Weapon", "Beacon of Hope", "Revivify"],
+    "Cade Brine": ["Protection from Evil and Good", "Sanctuary", "Lesser Restoration", "Zone of Truth"]
+  },
+  "2024": {
+    "Maren Coil": ["Bless", "Cure Wounds", "Aid", "Lesser Restoration", "Mass Healing Word", "Revivify"],
+    "Quill Ashen": ["Detect Magic", "Misty Step", "Shield"],
+    "Bram Tide": ["Hunter's Mark"],
+    "Cade Brine": ["Divine Smite", "Find Steed", "Protection from Evil and Good", "Shield of Faith", "Aid", "Zone of Truth", "Bless"]
+  }
+};
+
+function abilityMod(score) {
+  return Math.floor((Number(score) - 10) / 2);
+}
+
+const ABILITY_KEY = {
+  STR: "STR", DEX: "DEX", CON: "CON", INT: "INT", WIS: "WIS", CHA: "CHA",
+  Strength: "STR", Dexterity: "DEX", Constitution: "CON", Intelligence: "INT", Wisdom: "WIS", Charisma: "CHA"
+};
+const ATTACK_EXTRAS = new Set(["Archery", "Weapon +1", "Wand of the War Mage"]);
+const MASTERY_CLASS = /fighter|barbarian|paladin|ranger|rogue/i;
+const CANTRIP_DICE = {
+  "Fire Bolt": { 1: "1d10", 5: "2d10", 11: "3d10", 17: "4d10" },
+  "Ray of Frost": { 1: "1d8", 5: "2d8", 11: "3d8", 17: "4d8" },
+  "Sacred Flame": { 1: "1d8", 5: "2d8", 11: "3d8", 17: "4d8" },
+  "Shocking Grasp": { 1: "1d8", 5: "2d8", 11: "3d8", 17: "4d8" }
+};
+// SRD 5.2.1 feat names confirmed in the feat chapter. Lucky is absent on purpose.
+const SRD_2024_FEATS = new Set([
+  "Alert", "Magic Initiate", "Savage Attacker", "Skilled",
+  "Ability Score Improvement", "Grappler",
+  "Archery", "Defense", "Great Weapon Fighting", "Two-Weapon Fighting",
+  "Boon of Combat Prowess", "Boon of Dimensional Travel", "Boon of Fate",
+  "Boon of Irresistible Offense", "Boon of Spell Recall", "Boon of the Night Spirit", "Boon of Truesight"
+]);
+const REPEATABLE_FEATS = new Set(["Skilled", "Ability Score Improvement"]);
+const PREPARED_2024 = {
+  cleric: { 5: 9 },
+  wizard: { 5: 9 },
+  paladin: { 5: 6 },
+  ranger: { 5: 6 }
+};
+
+function scoreKey(ability) {
+  return ABILITY_KEY[ability] || ability;
+}
+
+function weddingPreparedCap(rules, pc) {
+  const className = String(pc.className || pc.class || "");
+  const level = Number(pc.level) || 5;
+  if (rules === "2024") {
+    if (/cleric/i.test(className)) return PREPARED_2024.cleric[level] ?? null;
+    if (/wizard/i.test(className)) return PREPARED_2024.wizard[level] ?? null;
+    if (/paladin/i.test(className)) return PREPARED_2024.paladin[level] ?? null;
+    if (/ranger/i.test(className)) return PREPARED_2024.ranger[level] ?? null;
+    return null;
+  }
+  if (/cleric/i.test(className)) return abilityMod(pc.scores.WIS) + level;
+  if (/wizard/i.test(className)) return abilityMod(pc.scores.INT) + level;
+  if (/paladin/i.test(className)) return abilityMod(pc.scores.CHA) + Math.floor(level / 2);
+  if (/ranger/i.test(className)) return 4;
+  return null;
+}
+
+function cantripDice(name, level) {
+  const row = CANTRIP_DICE[name];
+  if (!row) return null;
+  if (level >= 17) return row[17];
+  if (level >= 11) return row[11];
+  if (level >= 5) return row[5];
+  return row[1];
+}
+
+function featRecord(feature) {
+  const name = String(feature.name || "");
+  const source = String(feature.source || "");
+  const base = name.replace(/^Fighting Style:\s*/i, "").replace(/\s*\([^)]*\)\s*$/, "").trim();
+  const listed = /\bfeat\b/i.test(source) || /^Fighting Style:/i.test(name) || SRD_2024_FEATS.has(base) || base === "Lucky";
+  if (!listed) return null;
+  return { base, key: name.replace(/^Fighting Style:\s*/i, "").trim() };
+}
+
+// SRD 5.1 page 75 prints Grappler and no other feat.
+const SRD_2014_FEATS = new Set(["Grappler"]);
+const WEDDING_SKILL_COUNTS = {
+  "2014": { "Soren Hale": 4, "Maren Coil": 4, "Lark Vesper": 6, "Quill Ashen": 5, "Bram Tide": 5, "Cade Brine": 4 },
+  "2024": { "Soren Hale": 8, "Maren Coil": 4, "Lark Vesper": 6, "Quill Ashen": 5, "Bram Tide": 9, "Cade Brine": 8 }
+};
+const WEDDING_LANGUAGE_COUNTS = {
+  "2014": { "Soren Hale": 2, "Maren Coil": 4, "Lark Vesper": 3, "Quill Ashen": 5, "Bram Tide": 2, "Cade Brine": 4 },
+  "2024": { "Soren Hale": 3, "Maren Coil": 3, "Lark Vesper": 5, "Quill Ashen": 3, "Bram Tide": 5, "Cade Brine": 3 }
+};
+const STEALTH_ARMOR = /chain mail|scale mail|half plate|ring mail|splint armor|plate armor/i;
+
+function checkWeddingSheetRules(pc, rules) {
+  const proficient = Object.values(pc.skillsMap || {}).filter(skill => skill && skill.proficient).length;
+  const expectedSkills = WEDDING_SKILL_COUNTS[rules] && WEDDING_SKILL_COUNTS[rules][pc.name];
+  if (expectedSkills != null && proficient !== expectedSkills) {
+    errors.push(pc.name + " (" + rules + ") has " + proficient + " skill proficiencies and the count is " + expectedSkills);
+  }
+  const languages = (pc.proficiencies && pc.proficiencies.languages) || [];
+  const expectedLanguages = WEDDING_LANGUAGE_COUNTS[rules] && WEDDING_LANGUAGE_COUNTS[rules][pc.name];
+  if (expectedLanguages != null && languages.length !== expectedLanguages) {
+    errors.push(pc.name + " (" + rules + ") has " + languages.length + " languages and the count is " + expectedLanguages);
+  }
+  for (const field of Object.keys(pc)) {
+    if (!/^passive[A-Z]/.test(field) || typeof pc[field] !== "number") continue;
+    const skill = field.slice("passive".length);
+    const skillName = skill.charAt(0).toLowerCase() + skill.slice(1);
+    const bonus = pc.skillsMap && pc.skillsMap[skillName] && pc.skillsMap[skillName].bonus;
+    if (typeof bonus !== "number") {
+      errors.push(pc.name + " (" + rules + ") " + field + " has no " + skillName + " bonus to check");
+      continue;
+    }
+    const expected = 10 + bonus;
+    if (pc[field] !== expected) {
+      errors.push(pc.name + " (" + rules + ") " + field + " is " + pc[field] + " and 10 + " + skillName + " is " + expected);
+    }
+  }
+  const gearText = [
+    pc.gear || "",
+    pc.acNotes || "",
+    pc.skills || "",
+    ...((pc.equipment || []).map(item => typeof item === "string" ? item : (item.name || "")))
+  ].join("\n");
+  if (STEALTH_ARMOR.test(gearText) && !(/stealth/i.test(gearText) && /disadvantage/i.test(gearText))) {
+    errors.push(pc.name + " (" + rules + ") wears armor with Stealth disadvantage and the sheet does not say so");
+  }
+  const spells = [
+    ...((pc.spellcasting && pc.spellcasting.prepared) || []),
+    ...((pc.spellList || []).map(spell => spell.name || ""))
+  ];
+  if (spells.some(name => /^revivify$/i.test(name)) && !(/diamond/i.test(gearText) && /300/.test(gearText))) {
+    errors.push(pc.name + " (" + rules + ") prepares Revivify without a diamond worth 300 gp");
+  }
+  const featLines = [
+    ...(pc.features || []),
+    ...((pc.featureList || []).map(feature => (feature.name || "") + " " + (feature.source || "")))
+  ];
+  if (rules === "2014") {
+    for (const line of featLines) {
+      const named = String(line).match(/^Feat:\s*(.+)$/i);
+      if (!named) continue;
+      const base = named[1].replace(/\s*\([^)]*\)\s*$/, "").trim();
+      if (!SRD_2014_FEATS.has(base)) errors.push(pc.name + " (2014) lists " + base + ", which is not an SRD 5.1 feat");
+    }
+  }
+  if (/warhammer/i.test((pc.attacks || []).join(" ") + " " + (pc.attackList || []).map(attack => attack.name).join(" "))) {
+    const notes = (pc.attacks || []).join(" ") + " " + (pc.attackList || []).map(attack => attack.notes || "").join(" ") + " " + featLines.join(" ");
+    if (rules === "2014" && /dwarf/i.test(pc.race || "") && /cleric/i.test(pc.className || "") && !/Dwarven Combat Training/i.test(notes)) {
+      errors.push(pc.name + " (2014) uses a warhammer without Dwarven Combat Training");
+    }
+    if (rules === "2024" && /cleric/i.test(pc.className || "") && !/Divine Order/i.test(notes)) {
+      errors.push(pc.name + " (2024) uses a warhammer without Divine Order");
+    }
+  }
+}
+
+function checkWeddingPregens(packPath, pack) {
+  const rules = packPath.includes("2024") ? "2024" : "2014";
+  for (const pc of pack.characters || []) {
+    checkWeddingSheetRules(pc, rules);
+    const printed = [
+      ...(pc.features || []),
+      ...(pc.attacks || []),
+      ...((pc.featureList || []).map(feature => (feature.name || "") + ": " + (feature.text || "")))
+    ].join("\n");
+    const match = printed.match(WEDDING_ASI);
+    if (!match) {
+      errors.push(pc.name + " (" + rules + ") is missing the level-4 ability score increase");
+    } else {
+      const ability = ASI_ABILITY[match[1]];
+      const fromScore = Number(match[2]);
+      const toScore = Number(match[3]);
+      if (toScore !== fromScore + 2) errors.push(pc.name + " (" + rules + ") ability score increase does not add 2");
+      if (pc.scores?.[ability] !== toScore) errors.push(pc.name + " (" + rules + ") " + ability + " is " + pc.scores?.[ability] + " but the increase says " + toScore);
+    }
+    const className = String(pc.className || pc.class || "");
+    const level = Number(pc.level) || 5;
+    const masteryText = [
+      printed,
+      ...((pc.attackList || []).map(attack => (attack.name || "") + " " + (attack.notes || "")))
+    ].join("\n");
+    if (/\bmastery\b/i.test(masteryText) && !MASTERY_CLASS.test(className)) {
+      errors.push(pc.name + " (" + rules + ") lists weapon mastery and " + className + " does not grant it");
+    }
+    for (const attack of pc.attackList || []) {
+      if (attack.attackRoll === false) continue;
+      const key = scoreKey(attack.ability);
+      if (!key || pc.scores?.[key] == null) {
+        errors.push(pc.name + " (" + rules + ") attack " + attack.name + " has no ability for the to-hit check");
+        continue;
+      }
+      let extra = 0;
+      for (const item of attack.extras || []) {
+        if (!ATTACK_EXTRAS.has(item.name)) errors.push(pc.name + " (" + rules + ") attack " + attack.name + " lists an unknown bonus: " + item.name);
+        extra += Number(item.bonus) || 0;
+      }
+      const expected = abilityMod(pc.scores[key]) + (attack.proficient === false ? 0 : Number(pc.proficiency) || 0) + extra;
+      if (Number(attack.bonus) !== expected) {
+        errors.push(pc.name + " (" + rules + ") " + attack.name + " to-hit is +" + attack.bonus + " and the listed parts add to +" + expected);
+      }
+      const dice = cantripDice(attack.name, level);
+      if (dice) {
+        const shown = (attack.damage || "") + " " + (attack.notes || "");
+        if (!shown.includes(dice)) errors.push(pc.name + " (" + rules + ") " + attack.name + " should show " + dice + " at level " + level);
+      }
+    }
+    for (const spell of pc.spellList || []) {
+      if (Number(spell.level) !== 0) continue;
+      const dice = cantripDice(spell.name, level);
+      if (!dice) continue;
+      if (!String(spell.effect || "").includes(dice)) {
+        errors.push(pc.name + " (" + rules + ") cantrip " + spell.name + " should show " + dice + " at level " + level);
+      }
+    }
+    const casting = pc.spellcasting;
+    if (casting && casting.ability) {
+      const key = scoreKey(casting.ability);
+      const spellMod = abilityMod(pc.scores[key]);
+      const proficiency = Number(pc.proficiency) || 0;
+      let spellExtra = 0;
+      for (const item of casting.attackExtras || []) {
+        if (!ATTACK_EXTRAS.has(item.name)) errors.push(pc.name + " (" + rules + ") spell attack lists an unknown bonus: " + item.name);
+        spellExtra += Number(item.bonus) || 0;
+      }
+      const expectedAttack = spellMod + proficiency + spellExtra;
+      const expectedDC = 8 + spellMod + proficiency;
+      if (Number(casting.attack) !== expectedAttack) {
+        errors.push(pc.name + " (" + rules + ") spell attack is +" + casting.attack + " and ability + proficiency + listed bonuses are +" + expectedAttack);
+      }
+      if (Number(casting.saveDC) !== expectedDC) {
+        errors.push(pc.name + " (" + rules + ") spell save DC is " + casting.saveDC + " and 8 + modifier + proficiency is " + expectedDC);
+      }
+      const spellLines = (pc.spellList || []).map(spell => spell.effect || "").join("\n") + "\n" + printed;
+      for (const hit of spellLines.matchAll(/(?:spell attack|ranged spell|melee spell attack) \+(\d+)/gi)) {
+        if (Number(hit[1]) !== expectedAttack) {
+          errors.push(pc.name + " (" + rules + ") prints spell attack +" + hit[1] + " and the sheet's attack bonus is +" + expectedAttack);
+        }
+      }
+      for (const spell of pc.spellList || []) {
+        if (!/cure wounds|healing word|prayer of healing|mass cure wounds|^heal$/i.test(spell.name || "")) continue;
+        const effect = String(spell.effect || "");
+        const printedMods = [];
+        const diceMod = effect.match(/(\d+d\d+)\s*\+\s*(\d+)/);
+        if (diceMod) printedMods.push(Number(diceMod[2]));
+        const namedMod = effect.match(/modifier \((\d+)\)/i);
+        if (namedMod) printedMods.push(Number(namedMod[1]));
+        for (const printedMod of printedMods) {
+          if (printedMod !== spellMod) {
+            errors.push(pc.name + " (" + rules + ") " + spell.name + " adds +" + printedMod + " and the spellcasting modifier is +" + spellMod);
+          }
+        }
+      }
+    }
+    if (rules === "2024") {
+      const seen = new Map();
+      for (const feature of pc.featureList || []) {
+        const feat = featRecord(feature);
+        if (!feat) continue;
+        if (!SRD_2024_FEATS.has(feat.base)) {
+          errors.push(pc.name + " (2024) lists " + feature.name + ", which is not an SRD 5.2.1 feat");
+        }
+        seen.set(feat.key, (seen.get(feat.key) || 0) + 1);
+      }
+      for (const [key, count] of seen) {
+        const base = key.replace(/\s*\([^)]*\)\s*$/, "");
+        if (count > 1 && !REPEATABLE_FEATS.has(base)) {
+          errors.push(pc.name + " (2024) lists " + key + " more than once");
+        }
+      }
+    }
+    if (!casting || !Array.isArray(casting.prepared)) continue;
+    const cap = weddingPreparedCap(rules, pc);
+    if (cap == null) continue;
+    const allowed = new Set((WEDDING_FREE[rules] && WEDDING_FREE[rules][pc.name]) || []);
+    for (const name of casting.freePrepared || []) {
+      if (!allowed.has(name)) errors.push(pc.name + " (" + rules + ") marks " + name + " free, and that spell is not always prepared");
+    }
+    const free = new Set(casting.freePrepared || []);
+    const counted = casting.prepared.filter(name => !free.has(name));
+    if (rules === "2024") {
+      if (counted.length !== cap) errors.push(pc.name + " (2024) prepares " + counted.length + " spells and the level-" + (Number(pc.level) || 5) + " class table says " + cap);
+    } else if (counted.length > cap) {
+      errors.push(pc.name + " (2014) prepares " + counted.length + " spells and the cap is " + cap);
+    }
+  }
+}
+
 for (const packPath of [
   "data/pregens/quiet-seals-level-4-2014-srd.json",
-  "data/pregens/quiet-seals-level-4-2024-srd.json"
+  "data/pregens/quiet-seals-level-4-2024-srd.json",
+  "data/pregens/wedding-level-5-2014-srd.json",
+  "data/pregens/wedding-level-5-2024-srd.json"
 ]) {
   const raw = read(packPath);
   if (!raw) continue;
@@ -227,6 +523,7 @@ for (const packPath of [
       if (!pc.spellcasting?.slots) errors.push(pc.name + " missing spell slots");
     }
   }
+  if (packPath.includes("wedding-level-5")) checkWeddingPregens(packPath, pack);
 }
 
 function chromePath() {
@@ -389,6 +686,8 @@ const printRoutes = [
   "sheets.html?rules=2014",
   "sheets.html?rules=2024",
   "sheets.html?pack=owlbear-arms",
+  "sheets.html?pack=wedding&rules=2014",
+  "sheets.html?pack=wedding&rules=2024",
   ...[2, 3, 4, 5, 6].flatMap(level => [
     "sheets.html?pack=oakhaven-" + level + "&rules=2014",
     "sheets.html?pack=oakhaven-" + level + "&rules=2024"

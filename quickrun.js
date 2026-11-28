@@ -16,7 +16,7 @@ function renderCreature(creature) {
     .filter(Boolean);
   return `<div class="encounter-block"><h4>${qrEsc(creature.count)}× ${qrEsc(creature.name)}</h4>
     <div class="statline"><div><span>AC</span><b>${qrEsc(creature.ac)}</b></div><div><span>HP</span><b>${qrEsc(creature.hp)}</b></div><div><span>Speed</span><b>${qrEsc(creature.speed)}</b></div>${creature.cr !== undefined ? `<div><span>CR</span><b>${qrEsc(creature.cr)}</b></div>` : ""}</div>
-    ${creature.statBlock ? `<p><span class="label">Stat block.</span> ${qrEsc(creature.statBlock)}${creature.xp ? ` (${qrEsc(creature.xp)} XP)` : ""}</p>` : ""}
+    ${creature.statBlock ? `<pre class="stat-block">${qrEsc(creature.statBlock)}</pre>${creature.xp ? `<p><span class="label">XP.</span> ${qrEsc(creature.xp)}</p>` : ""}` : ""}
     ${creature.saves ? `<p><span class="label">Saves.</span> ${qrEsc(creature.saves)}</p>` : ""}
     ${creature.resistances ? `<p><span class="label">Resistances.</span> ${qrEsc(creature.resistances)}</p>` : ""}
     ${creature.immunities ? `<p><span class="label">Immunities.</span> ${qrEsc(creature.immunities)}</p>` : ""}

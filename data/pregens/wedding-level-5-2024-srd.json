@@ -1,0 +1,2645 @@
+{
+  "schema": "oneshot-forge-character-pack/0.2",
+  "ruleset": "5e-2024-srd-5.2.1",
+  "level": 5,
+  "series": "The Wedding That Never Ends",
+  "note": "The same six guests rebuilt on SRD 5.2.1. Do not mix these features with the 2014 pack. Print sheets.html?pack=wedding and toggle the ruleset. Hand out any subset. Three players: Soren, Maren, and Quill. Four: add Lark. Five: add Bram. Six: add Cade.",
+  "recommendedParty": [
+    "pregen-soren",
+    "pregen-maren",
+    "pregen-lark",
+    "pregen-quill",
+    "pregen-bram",
+    "pregen-cade"
+  ],
+  "characters": [
+    {
+      "id": "pregen-soren",
+      "name": "Soren Hale",
+      "className": "Fighter",
+      "subclass": "Champion",
+      "race": "Human",
+      "background": "Soldier",
+      "role": "Front line",
+      "recommended": true,
+      "portrait": "assets/pregens/wedding/soren.svg",
+      "alignment": "Lawful Neutral",
+      "scores": {
+        "STR": 19,
+        "DEX": 13,
+        "CON": 15,
+        "INT": 10,
+        "WIS": 12,
+        "CHA": 8
+      },
+      "saveMap": {
+        "STR": {
+          "bonus": 7,
+          "proficient": true
+        },
+        "DEX": {
+          "bonus": 1,
+          "proficient": false
+        },
+        "CON": {
+          "bonus": 5,
+          "proficient": true
+        },
+        "INT": {
+          "bonus": 0,
+          "proficient": false
+        },
+        "WIS": {
+          "bonus": 1,
+          "proficient": false
+        },
+        "CHA": {
+          "bonus": -1,
+          "proficient": false
+        }
+      },
+      "skillsMap": {
+        "acrobatics": {
+          "ability": "DEX",
+          "bonus": 1,
+          "proficient": false,
+          "expertise": false
+        },
+        "animal handling": {
+          "ability": "WIS",
+          "bonus": 4,
+          "proficient": true,
+          "expertise": false
+        },
+        "arcana": {
+          "ability": "INT",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "athletics": {
+          "ability": "STR",
+          "bonus": 7,
+          "proficient": true,
+          "expertise": false
+        },
+        "deception": {
+          "ability": "CHA",
+          "bonus": -1,
+          "proficient": false,
+          "expertise": false
+        },
+        "history": {
+          "ability": "INT",
+          "bonus": 3,
+          "proficient": true,
+          "expertise": false
+        },
+        "insight": {
+          "ability": "WIS",
+          "bonus": 4,
+          "proficient": true,
+          "expertise": false
+        },
+        "intimidation": {
+          "ability": "CHA",
+          "bonus": 2,
+          "proficient": true,
+          "expertise": false
+        },
+        "investigation": {
+          "ability": "INT",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "medicine": {
+          "ability": "WIS",
+          "bonus": 4,
+          "proficient": true,
+          "expertise": false
+        },
+        "nature": {
+          "ability": "INT",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "perception": {
+          "ability": "WIS",
+          "bonus": 4,
+          "proficient": true,
+          "expertise": false
+        },
+        "performance": {
+          "ability": "CHA",
+          "bonus": -1,
+          "proficient": false,
+          "expertise": false
+        },
+        "persuasion": {
+          "ability": "CHA",
+          "bonus": -1,
+          "proficient": false,
+          "expertise": false
+        },
+        "religion": {
+          "ability": "INT",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "sleight of hand": {
+          "ability": "DEX",
+          "bonus": 1,
+          "proficient": false,
+          "expertise": false
+        },
+        "stealth": {
+          "ability": "DEX",
+          "bonus": 1,
+          "proficient": false,
+          "expertise": false
+        },
+        "survival": {
+          "ability": "WIS",
+          "bonus": 4,
+          "proficient": true,
+          "expertise": false
+        }
+      },
+      "skills": "Athletics +7, Insight +4, Intimidation +2, Medicine +4, Perception +4, Survival +4, Animal Handling +4, History +3. Stealth: Disadvantage (chain mail)",
+      "ac": 19,
+      "acNotes": "chain mail 16 + shield 2 + Defense 1. Chain mail: Disadvantage on Dexterity (Stealth).",
+      "initiative": 1,
+      "speedFt": 30,
+      "hp": 44,
+      "hitDice": "5d10",
+      "darkvision": 0,
+      "proficiencies": {
+        "armor": [
+          "light armor",
+          "medium armor",
+          "heavy armor",
+          "shields"
+        ],
+        "weapons": [
+          "simple weapons",
+          "martial weapons"
+        ],
+        "tools": [
+          "dice set"
+        ],
+        "languages": [
+          "Common",
+          "Dwarvish",
+          "Elvish"
+        ]
+      },
+      "attackList": [
+        {
+          "name": "Trident +1",
+          "bonus": 8,
+          "damage": "1d8+5",
+          "type": "piercing",
+          "notes": "2024 trident: 1d8 piercing, versatile 1d10, thrown 20/60, mastery Topple. Extra Attack: two attacks. Topple save DC 15 (8 + Strength 4 + proficiency 3). The weapon's +1 is already in the attack bonus and damage; it is not added to the save DC.",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "STR",
+          "extras": [
+            {
+              "name": "Weapon +1",
+              "bonus": 1
+            }
+          ]
+        },
+        {
+          "name": "Javelin",
+          "bonus": 7,
+          "damage": "1d6+4",
+          "type": "piercing",
+          "notes": "thrown 30/120; mastery Slow",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "STR",
+          "extras": []
+        }
+      ],
+      "bonusActions": [
+        "Second Wind (3 uses): regain 1d10+5 HP. Regain 1 use on a Short Rest, all on a Long Rest.",
+        "Tactical Shift: when you use Second Wind, you may also move up to half your Speed without provoking Opportunity Attacks."
+      ],
+      "reactions": [],
+      "featureList": [
+        {
+          "name": "Weapon Mastery",
+          "source": "Fighter 1",
+          "text": "Four weapons at level 5: Trident (Topple), Javelin (Slow), Spear (Sap), Longsword (Sap). You can replace one kind after a Long Rest."
+        },
+        {
+          "name": "Fighting Style: Defense",
+          "source": "Fighter 1",
+          "text": "+1 AC while wearing armor. Already in 19."
+        },
+        {
+          "name": "Second Wind",
+          "source": "Fighter 1",
+          "text": "Bonus Action. Regain 1d10 + fighter level (5) HP. 3 uses. Regain one on a Short Rest and all on a Long Rest.",
+          "uses": "3"
+        },
+        {
+          "name": "Tactical Mind",
+          "source": "Fighter 2",
+          "text": "When you fail an ability check, you can expend one Second Wind use without regaining HP to add 1d10 to the check. If you still fail, you do not expend the use."
+        },
+        {
+          "name": "Action Surge",
+          "source": "Fighter 2",
+          "text": "Once per Short Rest, take one extra action on your turn. It cannot be the Magic action.",
+          "uses": "1/short rest"
+        },
+        {
+          "name": "Improved Critical",
+          "source": "Champion 3",
+          "text": "Weapon and Unarmed Strike attack rolls score a Critical Hit on a 19 or 20."
+        },
+        {
+          "name": "Remarkable Athlete",
+          "source": "Champion 3",
+          "text": "Advantage on Initiative rolls and on Strength (Athletics) checks. When you score a Critical Hit, you can move up to half your Speed without provoking Opportunity Attacks."
+        },
+        {
+          "name": "Extra Attack",
+          "source": "Fighter 5",
+          "text": "Attack twice when you take the Attack action."
+        },
+        {
+          "name": "Tactical Shift",
+          "source": "Fighter 5",
+          "text": "When you use Second Wind, you can also move up to half your Speed without provoking Opportunity Attacks."
+        },
+        {
+          "name": "Savage Attacker",
+          "source": "Soldier origin feat",
+          "text": "Once per turn when you hit with a weapon, roll the weapon's damage dice twice and use either roll."
+        },
+        {
+          "name": "Skilled",
+          "source": "Human Versatile",
+          "text": "Proficiency in Insight, Medicine, and Animal Handling. Already on the sheet."
+        },
+        {
+          "name": "Resourceful",
+          "source": "Human",
+          "text": "You gain Heroic Inspiration whenever you finish a Long Rest."
+        },
+        {
+          "name": "Skillful",
+          "source": "Human",
+          "text": "One extra skill: History. Already included."
+        },
+        {
+          "name": "Ability Score Improvement",
+          "source": "Level 4",
+          "text": "+2 Strength, from 17 to 19. No feat was taken."
+        }
+      ],
+      "equipment": [
+        {
+          "name": "Chain mail (Stealth disadvantage)"
+        },
+        {
+          "name": "Shield"
+        },
+        {
+          "name": "Trident +1"
+        },
+        {
+          "name": "Javelin",
+          "qty": 3
+        },
+        {
+          "name": "Healer's kit"
+        },
+        {
+          "name": "Traveler's clothes"
+        }
+      ],
+      "gp": 14,
+      "personality": {
+        "trait": "Counts doors, then counts them again.",
+        "ideal": "Hold the stair so someone else gets off the boat.",
+        "bond": "A watch token from a harbor company that no longer exists.",
+        "flaw": "Would rather take the hit than admit the plan was his."
+      },
+      "appearance": "Broad human in salt-stained mail, grey at the temples, a pale rope scar under one ear.",
+      "passivePerception": 14,
+      "passiveInsight": 14,
+      "level": 5,
+      "rules": "5E 2024 SRD 5.2.1",
+      "xp": 6500,
+      "proficiency": 3,
+      "class": "Fighter (Champion)",
+      "saves": "Str +7, Con +5",
+      "speed": "30 ft.",
+      "attacks": [
+        "Trident +1. +8 to hit; 1d8+5 piercing; versatile 1d10+5; thrown 20/60. Extra Attack: two attacks. Topple: on a hit, a creature makes a Constitution saving throw DC 15 or has the Prone condition.",
+        "Javelin. +7 to hit; 1d6+4 piercing; thrown 30/120. Slow: on a hit, reduce the target's Speed by 10 feet until the start of your next turn."
+      ],
+      "features": [
+        "Weapon Mastery: Four weapons at level 5: Trident (Topple), Javelin (Slow), Spear (Sap), Longsword (Sap). You can replace one kind after a Long Rest.",
+        "Fighting Style: Defense: +1 AC while wearing armor. Already in 19.",
+        "Second Wind: Bonus Action. Regain 1d10 + fighter level (5) HP. 3 uses. Regain one on a Short Rest and all on a Long Rest.",
+        "Tactical Mind: When you fail an ability check, you can expend one Second Wind use without regaining HP to add 1d10 to the check. If you still fail, you do not expend the use.",
+        "Action Surge: Once per Short Rest, take one extra action on your turn. It cannot be the Magic action.",
+        "Improved Critical: Weapon and Unarmed Strike attack rolls score a Critical Hit on a 19 or 20.",
+        "Remarkable Athlete: Advantage on Initiative rolls and on Strength (Athletics) checks. When you score a Critical Hit, you can move up to half your Speed without provoking Opportunity Attacks.",
+        "Extra Attack: Attack twice when you take the Attack action.",
+        "Tactical Shift: When you use Second Wind, you can also move up to half your Speed without provoking Opportunity Attacks.",
+        "Savage Attacker: Once per turn when you hit with a weapon, roll the weapon's damage dice twice and use either roll.",
+        "Skilled: Proficiency in Insight, Medicine, and Animal Handling. Already on the sheet.",
+        "Resourceful: You gain Heroic Inspiration whenever you finish a Long Rest.",
+        "Skillful: One extra skill: History. Already included.",
+        "Ability Score Improvement: +2 Strength, from 17 to 19. No feat was taken."
+      ],
+      "gear": "Chain mail, shield, trident +1 (SRD Weapon +1), 3 javelins, healer's kit, dice set, traveler's clothes, 14 gp. Remarkable Athlete gives Advantage on Initiative; the printed initiative +1 is Dexterity only. Roll with Advantage and do not also add a flat bonus from that feature. Chain mail: Disadvantage on Dexterity (Stealth) checks.",
+      "conversionNote": "Built on 2024 Fighter 5 / Champion / Human / Soldier. Extra Attack and Tactical Shift are on this sheet. Aura and Indomitable are not."
+    },
+    {
+      "id": "pregen-maren",
+      "name": "Maren Coil",
+      "className": "Cleric",
+      "subclass": "Life Domain",
+      "race": "Dwarf",
+      "background": "Acolyte",
+      "role": "Healer",
+      "recommended": true,
+      "portrait": "assets/pregens/wedding/maren.svg",
+      "alignment": "Neutral Good",
+      "scores": {
+        "STR": 13,
+        "DEX": 10,
+        "CON": 14,
+        "INT": 13,
+        "WIS": 19,
+        "CHA": 8
+      },
+      "saveMap": {
+        "STR": {
+          "bonus": 1,
+          "proficient": false
+        },
+        "DEX": {
+          "bonus": 0,
+          "proficient": false
+        },
+        "CON": {
+          "bonus": 2,
+          "proficient": false
+        },
+        "INT": {
+          "bonus": 1,
+          "proficient": false
+        },
+        "WIS": {
+          "bonus": 7,
+          "proficient": true
+        },
+        "CHA": {
+          "bonus": 2,
+          "proficient": true
+        }
+      },
+      "skillsMap": {
+        "acrobatics": {
+          "ability": "DEX",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "animal handling": {
+          "ability": "WIS",
+          "bonus": 4,
+          "proficient": false,
+          "expertise": false
+        },
+        "arcana": {
+          "ability": "INT",
+          "bonus": 1,
+          "proficient": false,
+          "expertise": false
+        },
+        "athletics": {
+          "ability": "STR",
+          "bonus": 1,
+          "proficient": false,
+          "expertise": false
+        },
+        "deception": {
+          "ability": "CHA",
+          "bonus": -1,
+          "proficient": false,
+          "expertise": false
+        },
+        "history": {
+          "ability": "INT",
+          "bonus": 1,
+          "proficient": false,
+          "expertise": false
+        },
+        "insight": {
+          "ability": "WIS",
+          "bonus": 7,
+          "proficient": true,
+          "expertise": false
+        },
+        "intimidation": {
+          "ability": "CHA",
+          "bonus": -1,
+          "proficient": false,
+          "expertise": false
+        },
+        "investigation": {
+          "ability": "INT",
+          "bonus": 1,
+          "proficient": false,
+          "expertise": false
+        },
+        "medicine": {
+          "ability": "WIS",
+          "bonus": 7,
+          "proficient": true,
+          "expertise": false
+        },
+        "nature": {
+          "ability": "INT",
+          "bonus": 1,
+          "proficient": false,
+          "expertise": false
+        },
+        "perception": {
+          "ability": "WIS",
+          "bonus": 4,
+          "proficient": false,
+          "expertise": false
+        },
+        "performance": {
+          "ability": "CHA",
+          "bonus": -1,
+          "proficient": false,
+          "expertise": false
+        },
+        "persuasion": {
+          "ability": "CHA",
+          "bonus": 2,
+          "proficient": true,
+          "expertise": false
+        },
+        "religion": {
+          "ability": "INT",
+          "bonus": 4,
+          "proficient": true,
+          "expertise": false
+        },
+        "sleight of hand": {
+          "ability": "DEX",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "stealth": {
+          "ability": "DEX",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "survival": {
+          "ability": "WIS",
+          "bonus": 4,
+          "proficient": false,
+          "expertise": false
+        }
+      },
+      "skills": "Insight +7, Medicine +7, Religion +4, Persuasion +2. Stealth: Disadvantage (chain mail)",
+      "ac": 18,
+      "acNotes": "chain mail 16 + shield 2. Chain mail: Disadvantage on Dexterity (Stealth).",
+      "initiative": 0,
+      "speedFt": 30,
+      "hp": 43,
+      "hitDice": "5d8",
+      "darkvision": 120,
+      "proficiencies": {
+        "armor": [
+          "light armor",
+          "medium armor",
+          "heavy armor",
+          "shields"
+        ],
+        "weapons": [
+          "simple weapons",
+          "martial weapons"
+        ],
+        "tools": [
+          "calligrapher's supplies"
+        ],
+        "languages": [
+          "Common",
+          "Dwarvish",
+          "Elvish"
+        ]
+      },
+      "attackList": [
+        {
+          "name": "Warhammer +1",
+          "bonus": 5,
+          "damage": "1d8+2",
+          "type": "bludgeoning",
+          "notes": "versatile 1d10+2. Proficient by Divine Order: Protector, which grants martial weapons.",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "STR",
+          "extras": [
+            {
+              "name": "Weapon +1",
+              "bonus": 1
+            }
+          ]
+        },
+        {
+          "name": "Sacred Flame",
+          "bonus": 0,
+          "damage": "2d8",
+          "type": "radiant",
+          "notes": "Dexterity save DC 15; 2d8 at level 5; no benefit from Half Cover or Three-Quarters Cover",
+          "attackRoll": false
+        }
+      ],
+      "bonusActions": [
+        "Healing Word if prepared from Magic Initiate or a chosen spell. The prepared list uses the class slots.",
+        "Lesser Restoration is a Bonus Action in 2024."
+      ],
+      "reactions": [],
+      "featureList": [
+        {
+          "name": "Divine Order: Protector",
+          "source": "Cleric 1",
+          "text": "Training with martial weapons and heavy armor. Already in the warhammer and chain mail."
+        },
+        {
+          "name": "Spellcasting",
+          "source": "Cleric 1",
+          "text": "Wisdom. Save DC 15. Spell attack +7. Slots 4/3/2. The Cleric Features table gives 9 prepared spells at level 5. Life domain spells are always prepared and do not count."
+        },
+        {
+          "name": "Disciple of Life",
+          "source": "Life 3",
+          "text": "When a spell you cast with a spell slot restores Hit Points, the creature regains extra HP equal to 2 + the spell slot's level on that turn."
+        },
+        {
+          "name": "Channel Divinity",
+          "source": "Cleric 2",
+          "text": "2 uses. Regain 1 on a Short Rest and all on a Long Rest. Divine Spark: Magic action, one creature you can see within 30 feet. Roll 1d8 + Wisdom modifier (+4). The creature either regains that many Hit Points or takes that much Necrotic or Radiant damage (your choice). A Constitution save halves the damage. Turn Undead: Magic action. Each Undead of your choice within 30 feet makes a Wisdom save or has the Frightened and Incapacitated conditions for 1 minute and must use its turns to move away from you. The effect ends early if the Undead takes any damage, if you have the Incapacitated condition, or if you die. Sear Undead: when you use Turn Undead, roll a number of d8s equal to your Wisdom modifier (4, minimum 1). Each Undead that fails the save takes that much Radiant damage. That damage does not end the Turn Undead effect. Preserve Life: Magic action, restore 25 Hit Points divided among Bloodied creatures within 30 feet, and not above half their Hit Point maximum.",
+          "uses": "2"
+        },
+        {
+          "name": "Dwarven Resilience",
+          "source": "Dwarf",
+          "text": "Resistance to Poison damage. Advantage on saves to avoid or end the Poisoned condition."
+        },
+        {
+          "name": "Dwarven Toughness",
+          "source": "Dwarf",
+          "text": "+1 HP per level. Already in 43 HP."
+        },
+        {
+          "name": "Stonecunning",
+          "source": "Dwarf",
+          "text": "Bonus Action, Proficiency Bonus times per Long Rest (3). Tremorsense 60 feet for 10 minutes while you touch stone.",
+          "uses": "3/long rest"
+        },
+        {
+          "name": "Magic Initiate (Cleric)",
+          "source": "Acolyte",
+          "text": "Two cantrips: Guidance and Spare the Dying, using Wisdom. Level 1 spell always prepared: Healing Word, once without a slot per Long Rest, and you can still spend slots."
+        },
+        {
+          "name": "Darkvision",
+          "source": "Dwarf",
+          "text": "120 feet. This is the 2024 dwarf range, not the 2014 60 feet."
+        },
+        {
+          "name": "Ability Score Improvement",
+          "source": "Level 4",
+          "text": "+2 Wisdom, from 17 to 19. No feat was taken."
+        }
+      ],
+      "equipment": [
+        {
+          "name": "Chain mail (Stealth disadvantage)"
+        },
+        {
+          "name": "Shield"
+        },
+        {
+          "name": "Warhammer +1"
+        },
+        {
+          "name": "Holy symbol"
+        },
+        {
+          "name": "Calligrapher's supplies"
+        },
+        {
+          "name": "Diamond worth 300 gp",
+          "qty": 1,
+          "note": "Revivify material component"
+        }
+      ],
+      "gp": 8,
+      "personality": {
+        "trait": "Speaks softly and stands where the wounded can see her hands.",
+        "ideal": "A prayer that cannot name the hurt is only noise.",
+        "bond": "The chapel on Veyra owes her teacher a book she never returned.",
+        "flaw": "Will walk into the surf if she thinks someone is still breathing."
+      },
+      "appearance": "Hill dwarf with brine-grey braids, a chipped holy symbol, and salt whitening the hem of her robe.",
+      "passivePerception": 14,
+      "passiveInsight": 17,
+      "level": 5,
+      "rules": "5E 2024 SRD 5.2.1",
+      "xp": 6500,
+      "proficiency": 3,
+      "class": "Cleric (Life Domain)",
+      "saves": "Wis +7, Cha +2",
+      "speed": "30 ft.",
+      "attacks": [
+        "Warhammer +1. +5 to hit; 1d8+2 bludgeoning; versatile 1d10+2. Proficient by Divine Order: Protector, which grants martial weapons.",
+        "Sacred Flame. Dexterity save DC 15. 2d8 radiant on a failure. The target gains no benefit from Half Cover or Three-Quarters Cover."
+      ],
+      "features": [
+        "Divine Order: Protector: Training with martial weapons and heavy armor. Already in the warhammer and chain mail.",
+        "Spellcasting: Wisdom. Save DC 15. Spell attack +7. Slots 4/3/2. The Cleric Features table gives 9 prepared spells at level 5. Life domain spells are always prepared and do not count.",
+        "Disciple of Life: When a spell you cast with a spell slot restores Hit Points, the creature regains extra HP equal to 2 + the spell slot's level on that turn.",
+        "Channel Divinity: 2 uses. Regain 1 on a Short Rest and all on a Long Rest. Divine Spark: Magic action, one creature you can see within 30 feet. Roll 1d8 + Wisdom modifier (+4). The creature either regains that many Hit Points or takes that much Necrotic or Radiant damage (your choice). A Constitution save halves the damage. Turn Undead: Magic action. Each Undead of your choice within 30 feet makes a Wisdom save or has the Frightened and Incapacitated conditions for 1 minute and must use its turns to move away from you. The effect ends early if the Undead takes any damage, if you have the Incapacitated condition, or if you die. Sear Undead: when you use Turn Undead, roll a number of d8s equal to your Wisdom modifier (4, minimum 1). Each Undead that fails the save takes that much Radiant damage. That damage does not end the Turn Undead effect. Preserve Life: Magic action, restore 25 Hit Points divided among Bloodied creatures within 30 feet, and not above half their Hit Point maximum.",
+        "Dwarven Resilience: Resistance to Poison damage. Advantage on saves to avoid or end the Poisoned condition.",
+        "Dwarven Toughness: +1 HP per level. Already in 43 HP.",
+        "Stonecunning: Bonus Action, Proficiency Bonus times per Long Rest (3). Tremorsense 60 feet for 10 minutes while you touch stone.",
+        "Magic Initiate (Cleric): Two cantrips: Guidance and Spare the Dying, using Wisdom. Level 1 spell always prepared: Healing Word, once without a slot per Long Rest, and you can still spend slots.",
+        "Darkvision: 120 feet. This is the 2024 dwarf range, not the 2014 60 feet.",
+        "Ability Score Improvement: +2 Wisdom, from 17 to 19. No feat was taken."
+      ],
+      "gear": "Chain mail, shield, warhammer +1, holy symbol, calligrapher's supplies, book of prayers, one diamond worth 300 gp (the Revivify component), 8 gp. Chain mail: Disadvantage on Dexterity (Stealth) checks.",
+      "spellcasting": {
+        "ability": "Wisdom",
+        "saveDC": 15,
+        "attack": 7,
+        "slots": {
+          "1": 4,
+          "2": 3,
+          "3": 2
+        },
+        "focus": "holy symbol",
+        "prepareCount": "9 prepared spells, the level-5 column of the Cleric Features table. Life domain spells are always prepared and do not count: Bless, Cure Wounds, Aid, Lesser Restoration, Mass Healing Word, Revivify.",
+        "cantrips": [
+          "Sacred Flame",
+          "Guidance",
+          "Spare the Dying",
+          "Light",
+          "Thaumaturgy",
+          "Resistance"
+        ],
+        "prepared": [
+          "Bless",
+          "Cure Wounds",
+          "Healing Word",
+          "Shield of Faith",
+          "Guiding Bolt",
+          "Command",
+          "Detect Magic",
+          "Lesser Restoration",
+          "Aid",
+          "Hold Person",
+          "Prayer of Healing",
+          "Revivify",
+          "Mass Healing Word",
+          "Dispel Magic",
+          "Spirit Guardians"
+        ],
+        "freePrepared": [
+          "Bless",
+          "Cure Wounds",
+          "Aid",
+          "Lesser Restoration",
+          "Mass Healing Word",
+          "Revivify"
+        ]
+      },
+      "spellList": [
+        {
+          "level": 0,
+          "name": "Sacred Flame",
+          "time": "action",
+          "range": "60 ft.",
+          "effect": "Dexterity save DC 15. 2d8 radiant at level 5. No benefit from Half Cover or Three-Quarters Cover."
+        },
+        {
+          "level": 0,
+          "name": "Guidance",
+          "time": "action",
+          "range": "touch",
+          "effect": "Concentration, 1 minute. Add 1d4 to one ability check. Magic Initiate cantrip."
+        },
+        {
+          "level": 0,
+          "name": "Spare the Dying",
+          "time": "action",
+          "range": "30 ft.",
+          "effect": "2024: range is 15 feet, and at level 5 the cantrip upgrade doubles it to 30 feet. A creature at 0 HP that is not dead becomes Stable."
+        },
+        {
+          "level": 0,
+          "name": "Light",
+          "time": "action",
+          "range": "touch",
+          "effect": "One object that is not worn or carried sheds light for 1 hour."
+        },
+        {
+          "level": 1,
+          "name": "Bless",
+          "time": "action",
+          "range": "30 ft.",
+          "effect": "Domain. Concentration, 1 minute. Up to three creatures add 1d4 to attack rolls and saving throws."
+        },
+        {
+          "level": 1,
+          "name": "Cure Wounds",
+          "time": "action",
+          "range": "touch",
+          "effect": "Domain. 2024: 2d8 + Wisdom modifier (4) HP. Disciple of Life adds 3. Upcast +2d8 per slot above 1st. This is not the 2014 1d8."
+        },
+        {
+          "level": 1,
+          "name": "Healing Word",
+          "time": "bonus",
+          "range": "60 ft.",
+          "effect": "Magic Initiate spell, always prepared, 1st level for the free casting. One creature you can see within 60 feet regains 2d4 + Wisdom modifier (4) Hit Points. +2d4 per slot above 1st. Disciple of Life adds 3 on a 1st-level slot."
+        },
+        {
+          "level": 1,
+          "name": "Shield of Faith",
+          "time": "bonus",
+          "range": "60 ft.",
+          "effect": "Concentration. +2 AC."
+        },
+        {
+          "level": 1,
+          "name": "Guiding Bolt",
+          "time": "action",
+          "range": "120 ft.",
+          "effect": "Spell attack +7. On a hit, radiant damage and the next attack roll against the target before the end of your next turn has Advantage."
+        },
+        {
+          "level": 1,
+          "name": "Command",
+          "time": "action",
+          "range": "60 ft.",
+          "effect": "One-word command. Wisdom save DC 15 or the target follows it on its next turn."
+        },
+        {
+          "level": 2,
+          "name": "Lesser Restoration",
+          "time": "bonus",
+          "range": "touch",
+          "effect": "Domain. 2024 casting time is a Bonus Action. End Blinded, Deafened, Paralyzed, or Poisoned. It does not say it ends a disease."
+        },
+        {
+          "level": 2,
+          "name": "Aid",
+          "time": "action",
+          "range": "30 ft.",
+          "effect": "Domain. 8 hours. Three creatures gain 5 current and maximum HP at 2nd level."
+        },
+        {
+          "level": 2,
+          "name": "Hold Person",
+          "time": "action",
+          "range": "60 ft.",
+          "effect": "Concentration, 1 minute. Wisdom save DC 15 or the Paralyzed condition. Repeat at the end of each turn."
+        },
+        {
+          "level": 3,
+          "name": "Revivify",
+          "time": "action",
+          "range": "touch",
+          "effect": "Domain. A creature that died within the last minute returns with 1 HP. Consumes a diamond worth 300+ GP. Cannot restore a missing body part or reverse death from old age."
+        },
+        {
+          "level": 3,
+          "name": "Mass Healing Word",
+          "time": "bonus",
+          "range": "60 ft.",
+          "effect": "Domain. Up to six creatures you can see within 60 feet each regain 2d4 + Wisdom modifier (4) Hit Points. +1d4 per slot above 3rd. Disciple of Life adds 5 on the 3rd-level casting."
+        },
+        {
+          "level": 3,
+          "name": "Dispel Magic",
+          "time": "action",
+          "range": "120 ft.",
+          "effect": "End a spell of 3rd level or lower. Higher: ability check DC 10 + the spell's level."
+        },
+        {
+          "level": 3,
+          "name": "Spirit Guardians",
+          "time": "action",
+          "range": "self",
+          "effect": "Concentration, 10 minutes. Damage and speed penalty in the emanation. Wisdom save DC 15."
+        },
+        {
+          "level": 0,
+          "name": "Resistance",
+          "time": "action",
+          "range": "touch",
+          "effect": "Class cantrip. Touch a willing creature and choose a damage type. When it takes that damage before the spell ends, it reduces the damage by 1d4. A creature can benefit only once per turn. Concentration, 1 minute. No level-5 damage upgrade."
+        },
+        {
+          "level": 2,
+          "name": "Prayer of Healing",
+          "time": "10 minutes",
+          "range": "30 ft.",
+          "effect": "Up to five creatures who stay in range for the whole casting gain the benefits of a Short Rest and regain 2d8 Hit Points. The 2024 spell does not add the Wisdom modifier. A creature can't be affected again until it finishes a Long Rest. +1d8 per slot above 2nd. Disciple of Life adds 4."
+        }
+      ],
+      "conversionNote": "2024 Life Domain spells at cleric 5 are Aid, Bless, Cure Wounds, Lesser Restoration, Mass Healing Word, and Revivify. Spiritual Weapon and Beacon of Hope are not on that domain list."
+    },
+    {
+      "id": "pregen-lark",
+      "name": "Lark Vesper",
+      "className": "Rogue",
+      "subclass": "Thief",
+      "race": "Halfling",
+      "background": "Criminal",
+      "role": "Scout and locks",
+      "recommended": true,
+      "portrait": "assets/pregens/wedding/lark.svg",
+      "alignment": "Chaotic Neutral",
+      "scores": {
+        "STR": 8,
+        "DEX": 19,
+        "CON": 14,
+        "INT": 12,
+        "WIS": 14,
+        "CHA": 10
+      },
+      "saveMap": {
+        "STR": {
+          "bonus": -1,
+          "proficient": false
+        },
+        "DEX": {
+          "bonus": 7,
+          "proficient": true
+        },
+        "CON": {
+          "bonus": 2,
+          "proficient": false
+        },
+        "INT": {
+          "bonus": 4,
+          "proficient": true
+        },
+        "WIS": {
+          "bonus": 2,
+          "proficient": false
+        },
+        "CHA": {
+          "bonus": 0,
+          "proficient": false
+        }
+      },
+      "skillsMap": {
+        "acrobatics": {
+          "ability": "DEX",
+          "bonus": 7,
+          "proficient": true,
+          "expertise": false
+        },
+        "animal handling": {
+          "ability": "WIS",
+          "bonus": 2,
+          "proficient": false,
+          "expertise": false
+        },
+        "arcana": {
+          "ability": "INT",
+          "bonus": 1,
+          "proficient": false,
+          "expertise": false
+        },
+        "athletics": {
+          "ability": "STR",
+          "bonus": -1,
+          "proficient": false,
+          "expertise": false
+        },
+        "deception": {
+          "ability": "CHA",
+          "bonus": 3,
+          "proficient": true,
+          "expertise": false
+        },
+        "history": {
+          "ability": "INT",
+          "bonus": 1,
+          "proficient": false,
+          "expertise": false
+        },
+        "insight": {
+          "ability": "WIS",
+          "bonus": 2,
+          "proficient": false,
+          "expertise": false
+        },
+        "intimidation": {
+          "ability": "CHA",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "investigation": {
+          "ability": "INT",
+          "bonus": 4,
+          "proficient": true,
+          "expertise": false
+        },
+        "medicine": {
+          "ability": "WIS",
+          "bonus": 2,
+          "proficient": false,
+          "expertise": false
+        },
+        "nature": {
+          "ability": "INT",
+          "bonus": 1,
+          "proficient": false,
+          "expertise": false
+        },
+        "perception": {
+          "ability": "WIS",
+          "bonus": 5,
+          "proficient": true,
+          "expertise": false
+        },
+        "performance": {
+          "ability": "CHA",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "persuasion": {
+          "ability": "CHA",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "religion": {
+          "ability": "INT",
+          "bonus": 1,
+          "proficient": false,
+          "expertise": false
+        },
+        "sleight of hand": {
+          "ability": "DEX",
+          "bonus": 10,
+          "proficient": true,
+          "expertise": true
+        },
+        "stealth": {
+          "ability": "DEX",
+          "bonus": 10,
+          "proficient": true,
+          "expertise": true
+        },
+        "survival": {
+          "ability": "WIS",
+          "bonus": 2,
+          "proficient": false,
+          "expertise": false
+        }
+      },
+      "skills": "Acrobatics +7, Deception +3, Investigation +4, Perception +5, Sleight Of Hand +10, Stealth +10",
+      "ac": 16,
+      "acNotes": "studded leather 12 + Dexterity 4",
+      "initiative": 7,
+      "speedFt": 30,
+      "hp": 38,
+      "hitDice": "5d8",
+      "darkvision": 0,
+      "proficiencies": {
+        "armor": [
+          "light armor"
+        ],
+        "weapons": [
+          "simple weapons",
+          "martial weapons with the Finesse or Light property"
+        ],
+        "tools": [
+          "thieves' tools"
+        ],
+        "languages": [
+          "Common",
+          "Halfling",
+          "Thieves' cant",
+          "Elvish",
+          "Dwarvish"
+        ]
+      },
+      "attackList": [
+        {
+          "name": "Rapier +1",
+          "bonus": 8,
+          "damage": "1d8+5",
+          "type": "piercing",
+          "notes": "finesse; mastery Vex; Sneak Attack +3d6",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "DEX",
+          "extras": [
+            {
+              "name": "Weapon +1",
+              "bonus": 1
+            }
+          ]
+        },
+        {
+          "name": "Shortbow",
+          "bonus": 7,
+          "damage": "1d6+4",
+          "type": "piercing",
+          "notes": "80/320; mastery Vex; 2024 underwater: disadvantage inside normal range, and an automatic miss beyond it",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "DEX",
+          "extras": []
+        }
+      ],
+      "bonusActions": [
+        "Cunning Action: Dash, Disengage, or Hide.",
+        "Fast Hands: Sleight of Hand with thieves' tools, the Utilize action, or the Magic action to use a magic item."
+      ],
+      "reactions": [
+        "Uncanny Dodge: halve the damage of an attack you can see."
+      ],
+      "featureList": [
+        {
+          "name": "Sneak Attack",
+          "source": "Rogue 1",
+          "text": "+3d6 once on your turn when you hit with a Finesse or ranged weapon and you qualify."
+        },
+        {
+          "name": "Expertise",
+          "source": "Rogue 1",
+          "text": "Sleight of Hand and Stealth. Already doubled."
+        },
+        {
+          "name": "Cunning Action",
+          "source": "Rogue 2",
+          "text": "Bonus Action: Dash, Disengage, or Hide."
+        },
+        {
+          "name": "Steady Aim",
+          "source": "Rogue 3",
+          "text": "Bonus Action, if you have not moved this turn: give yourself Advantage on the next attack roll this turn. Your Speed is 0 until the end of the turn."
+        },
+        {
+          "name": "Fast Hands",
+          "source": "Thief 3",
+          "text": "Bonus Action: a Dexterity (Sleight of Hand) check with thieves' tools to pick a lock, disarm a trap, or pick a pocket; or the Utilize action; or the Magic action to use a magic item that requires it."
+        },
+        {
+          "name": "Second-Story Work",
+          "source": "Thief 3",
+          "text": "Climb Speed equal to your Speed. You can use Dexterity instead of Strength for jump distance."
+        },
+        {
+          "name": "Cunning Strike",
+          "source": "Rogue 5",
+          "text": "When you deal Sneak Attack damage, you may forgo 1d6 of it to Trip: if the target is Large or smaller, it must succeed on a Dexterity saving throw DC 15 (8 + Dexterity +4 + proficiency +3) or have the Prone condition. Poison needs a poisoner's kit, which you do not have."
+        },
+        {
+          "name": "Uncanny Dodge",
+          "source": "Rogue 5",
+          "text": "Reaction: halve the damage from an attack you can see that hits you."
+        },
+        {
+          "name": "Alert",
+          "source": "Criminal origin feat",
+          "text": "Add your Proficiency Bonus (+3) to Initiative. Already in the +7. Immediately after rolling Initiative, you may swap with one willing ally who is not Incapacitated. This is not the 2014 'cannot be surprised' feat."
+        },
+        {
+          "name": "Luck",
+          "source": "Halfling",
+          "text": "When you roll a 1 on the d20 of a D20 Test, reroll it and use the new roll."
+        },
+        {
+          "name": "Brave",
+          "source": "Halfling",
+          "text": "Advantage on saves you make to avoid or end the Frightened condition."
+        },
+        {
+          "name": "Halfling Nimbleness",
+          "source": "Halfling",
+          "text": "You can move through the space of a larger creature, but you cannot stop there."
+        },
+        {
+          "name": "Naturally Stealthy",
+          "source": "Halfling",
+          "text": "You can take the Hide action even when you are obscured only by a creature at least one size larger than you."
+        },
+        {
+          "name": "Ability Score Improvement",
+          "source": "Level 4",
+          "text": "+2 Dexterity, from 17 to 19. No feat was taken."
+        }
+      ],
+      "equipment": [
+        {
+          "name": "Studded leather"
+        },
+        {
+          "name": "Rapier +1"
+        },
+        {
+          "name": "Shortbow"
+        },
+        {
+          "name": "Arrows",
+          "qty": 20
+        },
+        {
+          "name": "Thieves' tools"
+        },
+        {
+          "name": "Dagger",
+          "qty": 2
+        },
+        {
+          "name": "Crowbar"
+        }
+      ],
+      "gp": 16,
+      "personality": {
+        "trait": "Smiles with the mouth only. The eyes are already on the exit.",
+        "ideal": "A locked door is a question, not a wall.",
+        "bond": "A sister who sailed with the Widow's Grin and did not come home.",
+        "flaw": "Pockets a clue before showing it to the group."
+      },
+      "appearance": "Small halfling in dark studded leather, inked tide-lines on the wrists, boots too quiet for a wedding.",
+      "passivePerception": 15,
+      "passiveInsight": 12,
+      "level": 5,
+      "rules": "5E 2024 SRD 5.2.1",
+      "xp": 6500,
+      "proficiency": 3,
+      "class": "Rogue (Thief)",
+      "saves": "Dex +7, Int +4",
+      "speed": "30 ft.",
+      "attacks": [
+        "Rapier +1. +8 to hit; 1d8+5 piercing. Vex: if you hit and deal damage, you have Advantage on the next attack roll against that creature before the end of your next turn. Sneak Attack +3d6 once per turn when you qualify.",
+        "Shortbow. +7 to hit; 1d6+4 piercing; range 80/320."
+      ],
+      "features": [
+        "Sneak Attack: +3d6 once on your turn when you hit with a Finesse or ranged weapon and you qualify.",
+        "Expertise: Sleight of Hand and Stealth. Already doubled.",
+        "Cunning Action: Bonus Action: Dash, Disengage, or Hide.",
+        "Steady Aim: Bonus Action, if you have not moved this turn: give yourself Advantage on the next attack roll this turn. Your Speed is 0 until the end of the turn.",
+        "Fast Hands: Bonus Action: a Dexterity (Sleight of Hand) check with thieves' tools to pick a lock, disarm a trap, or pick a pocket; or the Utilize action; or the Magic action to use a magic item that requires it.",
+        "Second-Story Work: Climb Speed equal to your Speed. You can use Dexterity instead of Strength for jump distance.",
+        "Cunning Strike: When you deal Sneak Attack damage, you may forgo 1d6 of it to Trip: if the target is Large or smaller, it must succeed on a Dexterity saving throw DC 15 (8 + Dexterity +4 + proficiency +3) or have the Prone condition. Poison needs a poisoner's kit, which you do not have.",
+        "Uncanny Dodge: Reaction: halve the damage from an attack you can see that hits you.",
+        "Alert: Add your Proficiency Bonus (+3) to Initiative. Already in the +7. Immediately after rolling Initiative, you may swap with one willing ally who is not Incapacitated. This is not the 2014 'cannot be surprised' feat.",
+        "Luck: When you roll a 1 on the d20 of a D20 Test, reroll it and use the new roll.",
+        "Brave: Advantage on saves you make to avoid or end the Frightened condition.",
+        "Halfling Nimbleness: You can move through the space of a larger creature, but you cannot stop there.",
+        "Naturally Stealthy: You can take the Hide action even when you are obscured only by a creature at least one size larger than you.",
+        "Ability Score Improvement: +2 Dexterity, from 17 to 19. No feat was taken."
+      ],
+      "gear": "Studded leather, rapier +1, shortbow, 20 arrows, thieves' tools, 2 daggers, crowbar, traveler's clothes, 16 gp",
+      "conversionNote": "2024 Rogue 5 has Cunning Strike and Uncanny Dodge. Initiative includes Alert (+3 proficiency). Cunning Strike is not on a 2014 sheet."
+    },
+    {
+      "id": "pregen-quill",
+      "name": "Quill Ashen",
+      "className": "Wizard",
+      "subclass": "Evoker",
+      "race": "Elf (High Elf lineage)",
+      "background": "Sage",
+      "role": "Control and fire",
+      "recommended": true,
+      "portrait": "assets/pregens/wedding/quill.svg",
+      "alignment": "Neutral",
+      "scores": {
+        "STR": 8,
+        "DEX": 14,
+        "CON": 14,
+        "INT": 19,
+        "WIS": 12,
+        "CHA": 10
+      },
+      "saveMap": {
+        "STR": {
+          "bonus": -1,
+          "proficient": false
+        },
+        "DEX": {
+          "bonus": 2,
+          "proficient": false
+        },
+        "CON": {
+          "bonus": 2,
+          "proficient": false
+        },
+        "INT": {
+          "bonus": 7,
+          "proficient": true
+        },
+        "WIS": {
+          "bonus": 4,
+          "proficient": true
+        },
+        "CHA": {
+          "bonus": 0,
+          "proficient": false
+        }
+      },
+      "skillsMap": {
+        "acrobatics": {
+          "ability": "DEX",
+          "bonus": 2,
+          "proficient": false,
+          "expertise": false
+        },
+        "animal handling": {
+          "ability": "WIS",
+          "bonus": 1,
+          "proficient": false,
+          "expertise": false
+        },
+        "arcana": {
+          "ability": "INT",
+          "bonus": 10,
+          "proficient": true,
+          "expertise": true
+        },
+        "athletics": {
+          "ability": "STR",
+          "bonus": -1,
+          "proficient": false,
+          "expertise": false
+        },
+        "deception": {
+          "ability": "CHA",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "history": {
+          "ability": "INT",
+          "bonus": 7,
+          "proficient": true,
+          "expertise": false
+        },
+        "insight": {
+          "ability": "WIS",
+          "bonus": 4,
+          "proficient": true,
+          "expertise": false
+        },
+        "intimidation": {
+          "ability": "CHA",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "investigation": {
+          "ability": "INT",
+          "bonus": 7,
+          "proficient": true,
+          "expertise": false
+        },
+        "medicine": {
+          "ability": "WIS",
+          "bonus": 1,
+          "proficient": false,
+          "expertise": false
+        },
+        "nature": {
+          "ability": "INT",
+          "bonus": 4,
+          "proficient": false,
+          "expertise": false
+        },
+        "perception": {
+          "ability": "WIS",
+          "bonus": 4,
+          "proficient": true,
+          "expertise": false
+        },
+        "performance": {
+          "ability": "CHA",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "persuasion": {
+          "ability": "CHA",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "religion": {
+          "ability": "INT",
+          "bonus": 4,
+          "proficient": false,
+          "expertise": false
+        },
+        "sleight of hand": {
+          "ability": "DEX",
+          "bonus": 2,
+          "proficient": false,
+          "expertise": false
+        },
+        "stealth": {
+          "ability": "DEX",
+          "bonus": 2,
+          "proficient": false,
+          "expertise": false
+        },
+        "survival": {
+          "ability": "WIS",
+          "bonus": 1,
+          "proficient": false,
+          "expertise": false
+        }
+      },
+      "skills": "Arcana +10, History +7, Investigation +7, Perception +4, Insight +4",
+      "ac": 15,
+      "acNotes": "Mage Armor 13 + Dexterity 2",
+      "initiative": 2,
+      "speedFt": 30,
+      "hp": 32,
+      "hitDice": "5d6",
+      "darkvision": 60,
+      "proficiencies": {
+        "armor": [
+          "none"
+        ],
+        "weapons": [
+          "simple weapons"
+        ],
+        "tools": [
+          "calligrapher's supplies"
+        ],
+        "languages": [
+          "Common",
+          "Elvish",
+          "Giant"
+        ]
+      },
+      "attackList": [
+        {
+          "name": "Fire Bolt",
+          "bonus": 8,
+          "damage": "2d10",
+          "type": "fire",
+          "notes": "Intelligence +4 + proficiency +3 + Wand of the War Mage +1. 2d10 Fire at level 5.",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "INT",
+          "extras": [
+            {
+              "name": "Wand of the War Mage",
+              "bonus": 1
+            }
+          ]
+        },
+        {
+          "name": "Ray of Frost",
+          "bonus": 8,
+          "damage": "2d8",
+          "type": "cold",
+          "notes": "Intelligence +4 + proficiency +3 + Wand of the War Mage +1. 60 ft. 2d8 Cold at level 5.",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "INT",
+          "extras": [
+            {
+              "name": "Wand of the War Mage",
+              "bonus": 1
+            }
+          ]
+        }
+      ],
+      "bonusActions": [
+        "Misty Step: Bonus Action, 30 feet. The High Elf lineage lets you cast it once per Long Rest without a slot. You can also spend a 2nd-level slot."
+      ],
+      "reactions": [
+        "Shield: +5 AC until the start of your next turn, including against the triggering attack, and Magic Missile does not harm you. Magic Initiate lets you cast it once per Long Rest without a slot."
+      ],
+      "featureList": [
+        {
+          "name": "Spellcasting",
+          "source": "Wizard 1",
+          "text": "Intelligence. Save DC 15. Spell attack +8 (Intelligence +4 + proficiency +3 + Wand of the War Mage +1). Save DC 15. The wand does not raise the save DC. Slots 4/3/2. The Wizard Features table gives 9 prepared spells at level 5. Detect Magic, Misty Step, and Shield are always prepared and do not count. Class cantrips (4, the level-5 column): Fire Bolt, Mage Hand, Minor Illusion, and Shocking Grasp. Lineage cantrip: Ray of Frost. Magic Initiate cantrips: Light and Prestidigitation."
+        },
+        {
+          "name": "Ritual Adept",
+          "source": "Wizard 1",
+          "text": "You can cast a spell with the Ritual tag from your spellbook as a Ritual without preparing it. Water Breathing's casting time is Action or Ritual. A Ritual adds 10 minutes and spends no slot."
+        },
+        {
+          "name": "Arcane Recovery",
+          "source": "Wizard 1",
+          "text": "Once per day when you finish a Short Rest, recover expended slots with a combined level of 3, and none of 6th level or higher."
+        },
+        {
+          "name": "Evocation Savant",
+          "source": "Evoker 3",
+          "text": "Two evocation spells of level 2 or lower were added to the book free: Shatter and Scorching Ray. At level 5, one more evocation was added free: Lightning Bolt."
+        },
+        {
+          "name": "Potent Cantrip",
+          "source": "Evoker 3",
+          "text": "If you miss with a damaging cantrip's attack, or the target succeeds on its save, the target takes half the cantrip's damage and no additional effect. Sculpt Spells is level 6. It is not on this sheet."
+        },
+        {
+          "name": "Memorize Spell",
+          "source": "Wizard 5",
+          "text": "Whenever you finish a Short Rest, you can replace one prepared level 1+ wizard spell with another level 1+ spell from your spellbook."
+        },
+        {
+          "name": "Elven Lineage (High Elf)",
+          "source": "High Elf",
+          "text": "Cantrip: Ray of Frost, using Intelligence. Detect Magic and Misty Step are always prepared. Each can be cast once per Long Rest without a slot."
+        },
+        {
+          "name": "Fey Ancestry",
+          "source": "Elf",
+          "text": "Advantage on saves to avoid or end the Charmed condition."
+        },
+        {
+          "name": "Trance",
+          "source": "Elf",
+          "text": "Magic cannot put you to sleep. A 4-hour trance finishes a Long Rest, and you stay conscious."
+        },
+        {
+          "name": "Keen Senses",
+          "source": "Elf",
+          "text": "Perception proficiency. Already on the sheet."
+        },
+        {
+          "name": "Magic Initiate (Wizard)",
+          "source": "Sage",
+          "text": "Origin feat from the Sage background. Cantrips: Light and Prestidigitation, using Intelligence. Shield is always prepared and can be cast once per Long Rest without a slot."
+        },
+        {
+          "name": "Ability Score Improvement",
+          "source": "Level 4",
+          "text": "+2 Intelligence, from 17 to 19. No feat was taken."
+        },
+        {
+          "name": "Scholar",
+          "source": "Wizard 2",
+          "text": "Wizard level 2. Choose one of Arcana, History, Investigation, Medicine, Nature, or Religion that you already have, and gain Expertise in it. This sheet uses Arcana. Already in the Arcana bonus."
+        }
+      ],
+      "equipment": [
+        {
+          "name": "Spellbook"
+        },
+        {
+          "name": "Dagger"
+        },
+        {
+          "name": "Wand of the War Mage +1"
+        },
+        {
+          "name": "Calligrapher's supplies"
+        },
+        {
+          "name": "Book"
+        }
+      ],
+      "gp": 8,
+      "personality": {
+        "trait": "Reads inscriptions aloud, even when the room would rather he didn't.",
+        "ideal": "A spell you cannot explain is a spell you should not trust.",
+        "bond": "A half-copied tide chart from a teacher who drowned.",
+        "flaw": "Stops in a fight to finish a sentence."
+      },
+      "appearance": "High elf with ink-blackened fingers, a salt-stiff coat, and a crystal focus on a frayed cord.",
+      "passivePerception": 14,
+      "passiveInsight": 14,
+      "level": 5,
+      "rules": "5E 2024 SRD 5.2.1",
+      "xp": 6500,
+      "proficiency": 3,
+      "class": "Wizard (Evoker)",
+      "saves": "Int +7, Wis +4",
+      "speed": "30 ft.",
+      "attacks": [
+        "Fire Bolt. Spell attack +8. 2d10 fire. Range 120 feet. Potent Cantrip: if the attack misses, the target still takes half the damage and no other effect.",
+        "Ray of Frost. Spell attack +8. Cold damage and a speed penalty on a hit. Potent Cantrip applies on a miss."
+      ],
+      "features": [
+        "Spellcasting: Intelligence. Save DC 15. Spell attack +8 (Intelligence +4 + proficiency +3 + Wand of the War Mage +1). Save DC 15. The wand does not raise the save DC. Slots 4/3/2. The Wizard Features table gives 9 prepared spells at level 5. Detect Magic, Misty Step, and Shield are always prepared and do not count. Class cantrips (4, the level-5 column): Fire Bolt, Mage Hand, Minor Illusion, and Shocking Grasp. Lineage cantrip: Ray of Frost. Magic Initiate cantrips: Light and Prestidigitation.",
+        "Ritual Adept: You can cast a spell with the Ritual tag from your spellbook as a Ritual without preparing it. Water Breathing's casting time is Action or Ritual. A Ritual adds 10 minutes and spends no slot.",
+        "Arcane Recovery: Once per day when you finish a Short Rest, recover expended slots with a combined level of 3, and none of 6th level or higher.",
+        "Evocation Savant: Two evocation spells of level 2 or lower were added to the book free: Shatter and Scorching Ray. At level 5, one more evocation was added free: Lightning Bolt.",
+        "Potent Cantrip: If you miss with a damaging cantrip's attack, or the target succeeds on its save, the target takes half the cantrip's damage and no additional effect. Sculpt Spells is level 6. It is not on this sheet.",
+        "Memorize Spell: Whenever you finish a Short Rest, you can replace one prepared level 1+ wizard spell with another level 1+ spell from your spellbook.",
+        "Elven Lineage (High Elf): Cantrip: Ray of Frost, using Intelligence. Detect Magic and Misty Step are always prepared. Each can be cast once per Long Rest without a slot.",
+        "Fey Ancestry: Advantage on saves to avoid or end the Charmed condition.",
+        "Trance: Magic cannot put you to sleep. A 4-hour trance finishes a Long Rest, and you stay conscious.",
+        "Keen Senses: Perception proficiency. Already on the sheet.",
+        "Magic Initiate (Wizard): Origin feat from the Sage background. Cantrips: Light and Prestidigitation, using Intelligence. Shield is always prepared and can be cast once per Long Rest without a slot.",
+        "Ability Score Improvement: +2 Intelligence, from 17 to 19. No feat was taken.",
+        "Scholar: Wizard level 2. Choose one of Arcana, History, Investigation, Medicine, Nature, or Religion that you already have, and gain Expertise in it. This sheet uses Arcana. Already in the Arcana bonus."
+      ],
+      "gear": "Spellbook, dagger, Wand of the War Mage +1 (attuned; +1 to spell attack rolls; ignore Half Cover on those rolls), calligrapher's supplies, book, robe, 8 gp",
+      "spellcasting": {
+        "ability": "Intelligence",
+        "saveDC": 15,
+        "attack": 8,
+        "slots": {
+          "1": 4,
+          "2": 3,
+          "3": 2
+        },
+        "focus": "Wand of the War Mage +1",
+        "prepareCount": "9 prepared spells, the level-5 column of the Wizard Features table. Detect Magic, Misty Step, and Shield are always prepared from lineage and Magic Initiate and do not count.",
+        "cantrips": [
+          "Fire Bolt",
+          "Ray of Frost",
+          "Mage Hand",
+          "Minor Illusion",
+          "Shocking Grasp",
+          "Light",
+          "Prestidigitation"
+        ],
+        "prepared": [
+          "Mage Armor",
+          "Magic Missile",
+          "Shield",
+          "Detect Magic",
+          "Misty Step",
+          "Shatter",
+          "Scorching Ray",
+          "Lightning Bolt",
+          "Fireball",
+          "Water Breathing",
+          "Feather Fall",
+          "Sleep"
+        ],
+        "freePrepared": [
+          "Detect Magic",
+          "Misty Step",
+          "Shield"
+        ],
+        "attackExtras": [
+          {
+            "name": "Wand of the War Mage",
+            "bonus": 1
+          }
+        ]
+      },
+      "spellList": [
+        {
+          "level": 0,
+          "name": "Fire Bolt",
+          "time": "action",
+          "range": "120 ft.",
+          "effect": "Spell attack +8. 2d10 fire at level 5. Potent Cantrip: a miss still deals half damage."
+        },
+        {
+          "level": 0,
+          "name": "Ray of Frost",
+          "time": "action",
+          "range": "60 ft.",
+          "effect": "Spell attack +8. 2d8 Cold damage on a hit, and the target's Speed is reduced by 10 feet until the start of your next turn. Potent Cantrip applies on a miss."
+        },
+        {
+          "level": 0,
+          "name": "Mage Hand",
+          "time": "action",
+          "range": "30 ft.",
+          "effect": "A spectral hand for 1 minute. It cannot attack."
+        },
+        {
+          "level": 0,
+          "name": "Minor Illusion",
+          "time": "action",
+          "range": "30 ft.",
+          "effect": "A sound or an image in a 5-foot cube, 1 minute."
+        },
+        {
+          "level": 1,
+          "name": "Mage Armor",
+          "time": "action",
+          "range": "touch",
+          "effect": "8 hours. AC becomes 13 + Dexterity modifier if the target is not wearing armor. Yours is 15."
+        },
+        {
+          "level": 1,
+          "name": "Magic Missile",
+          "time": "action",
+          "range": "120 ft.",
+          "effect": "Three darts, each 1d4+1 Force, simultaneous, no attack roll. One extra dart per slot level above 1."
+        },
+        {
+          "level": 1,
+          "name": "Shield",
+          "time": "reaction",
+          "range": "self",
+          "effect": "+5 AC until the start of your next turn, including the triggering attack. Magic Missile does not harm you for the duration. Once per Long Rest without a slot."
+        },
+        {
+          "level": 1,
+          "name": "Detect Magic",
+          "time": "action or ritual",
+          "range": "self",
+          "effect": "Lineage spell. Concentration. Sense magic within 30 feet. Once per Long Rest without a slot, or as a Ritual."
+        },
+        {
+          "level": 2,
+          "name": "Misty Step",
+          "time": "bonus",
+          "range": "self",
+          "effect": "Teleport up to 30 feet to an unoccupied space you can see. Lineage: once per Long Rest without a slot."
+        },
+        {
+          "level": 2,
+          "name": "Shatter",
+          "time": "action",
+          "range": "60 ft.",
+          "effect": "10-foot-radius Sphere. Constitution save DC 15. 3d8 Thunder, half on a success. A Construct has Disadvantage."
+        },
+        {
+          "level": 2,
+          "name": "Scorching Ray",
+          "time": "action",
+          "range": "120 ft.",
+          "effect": "Three rays. Spell attack +8. 2d6 Fire each. One extra ray per slot above 2nd."
+        },
+        {
+          "level": 3,
+          "name": "Lightning Bolt",
+          "time": "action",
+          "range": "self",
+          "effect": "100-foot-long, 5-foot-wide Line. Dexterity save DC 15. 8d6 Lightning, half on a success. +1d6 per slot above 3rd."
+        },
+        {
+          "level": 3,
+          "name": "Fireball",
+          "time": "action",
+          "range": "150 ft.",
+          "effect": "20-foot-radius Sphere. Dexterity save DC 15. 8d6 Fire, half on a success. +1d6 per slot above 3rd. There is no Sculpt Spells at this level."
+        },
+        {
+          "level": 3,
+          "name": "Water Breathing",
+          "time": "action or ritual",
+          "range": "30 ft.",
+          "effect": "24 hours. Up to ten willing creatures can breathe underwater and keep their own breathing. Components V, S, M (a short reed). Ritual: +10 minutes, no slot, from the spellbook."
+        },
+        {
+          "level": 0,
+          "name": "Shocking Grasp",
+          "time": "action",
+          "range": "touch",
+          "effect": "Melee spell attack +8. On a hit, the target takes 2d8 Lightning damage, the level-5 cantrip upgrade, and it can't make Opportunity Attacks until the start of its next turn. Potent Cantrip applies on a miss."
+        },
+        {
+          "level": 0,
+          "name": "Light",
+          "time": "action",
+          "range": "touch",
+          "effect": "Magic Initiate cantrip. Touch one Large or smaller object that is not being worn or carried. Bright Light in 20 feet and Dim Light for 20 feet more, for 1 hour. Covering it blocks the light. The spell ends if you cast it again. No damage."
+        },
+        {
+          "level": 0,
+          "name": "Prestidigitation",
+          "time": "action",
+          "range": "10 ft.",
+          "effect": "Magic Initiate cantrip. A harmless sensory effect, or you light or snuff a small flame, or clean or soil up to 1 cubic foot, or chill, warm, or flavor up to 1 cubic foot for 1 hour. Up to three non-instantaneous effects at once. No damage."
+        },
+        {
+          "level": 1,
+          "name": "Feather Fall",
+          "time": "reaction",
+          "range": "60 ft.",
+          "effect": "Reaction when you or a creature you can see within 60 feet falls. Up to five falling creatures descend at 60 feet per round for 1 minute. One that lands takes no falling damage, and the spell ends for that creature."
+        },
+        {
+          "level": 1,
+          "name": "Sleep",
+          "time": "action",
+          "range": "60 ft.",
+          "effect": "Concentration, 1 minute. Each creature of your choice in a 5-foot-radius Sphere must succeed on a Wisdom save (DC 15) or be Incapacitated until the end of its next turn, then repeat the save. A second failure is the Unconscious condition for the duration. Damage, or an action to shake the creature, ends the spell on that target."
+        }
+      ],
+      "conversionNote": "2024 Evoker 3 is Potent Cantrip, not Sculpt Spells. Sculpt Spells is Evoker 6 and is not on this sheet. Memorize Spell is Wizard 5."
+    },
+    {
+      "id": "pregen-bram",
+      "name": "Bram Tide",
+      "className": "Ranger",
+      "subclass": "Hunter",
+      "race": "Human",
+      "background": "Criminal",
+      "role": "Ranged and the dive",
+      "recommended": true,
+      "portrait": "assets/pregens/wedding/bram.svg",
+      "alignment": "Neutral Good",
+      "scores": {
+        "STR": 12,
+        "DEX": 18,
+        "CON": 14,
+        "INT": 10,
+        "WIS": 15,
+        "CHA": 8
+      },
+      "saveMap": {
+        "STR": {
+          "bonus": 4,
+          "proficient": true
+        },
+        "DEX": {
+          "bonus": 7,
+          "proficient": true
+        },
+        "CON": {
+          "bonus": 2,
+          "proficient": false
+        },
+        "INT": {
+          "bonus": 0,
+          "proficient": false
+        },
+        "WIS": {
+          "bonus": 2,
+          "proficient": false
+        },
+        "CHA": {
+          "bonus": -1,
+          "proficient": false
+        }
+      },
+      "skillsMap": {
+        "acrobatics": {
+          "ability": "DEX",
+          "bonus": 4,
+          "proficient": false,
+          "expertise": false
+        },
+        "animal handling": {
+          "ability": "WIS",
+          "bonus": 5,
+          "proficient": true,
+          "expertise": false
+        },
+        "arcana": {
+          "ability": "INT",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "athletics": {
+          "ability": "STR",
+          "bonus": 4,
+          "proficient": true,
+          "expertise": false
+        },
+        "deception": {
+          "ability": "CHA",
+          "bonus": -1,
+          "proficient": false,
+          "expertise": false
+        },
+        "history": {
+          "ability": "INT",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "insight": {
+          "ability": "WIS",
+          "bonus": 5,
+          "proficient": true,
+          "expertise": false
+        },
+        "intimidation": {
+          "ability": "CHA",
+          "bonus": -1,
+          "proficient": false,
+          "expertise": false
+        },
+        "investigation": {
+          "ability": "INT",
+          "bonus": 3,
+          "proficient": true,
+          "expertise": false
+        },
+        "medicine": {
+          "ability": "WIS",
+          "bonus": 2,
+          "proficient": false,
+          "expertise": false
+        },
+        "nature": {
+          "ability": "INT",
+          "bonus": 3,
+          "proficient": true,
+          "expertise": false
+        },
+        "perception": {
+          "ability": "WIS",
+          "bonus": 5,
+          "proficient": true,
+          "expertise": false
+        },
+        "performance": {
+          "ability": "CHA",
+          "bonus": -1,
+          "proficient": false,
+          "expertise": false
+        },
+        "persuasion": {
+          "ability": "CHA",
+          "bonus": -1,
+          "proficient": false,
+          "expertise": false
+        },
+        "religion": {
+          "ability": "INT",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "sleight of hand": {
+          "ability": "DEX",
+          "bonus": 7,
+          "proficient": true,
+          "expertise": false
+        },
+        "stealth": {
+          "ability": "DEX",
+          "bonus": 7,
+          "proficient": true,
+          "expertise": false
+        },
+        "survival": {
+          "ability": "WIS",
+          "bonus": 8,
+          "proficient": true,
+          "expertise": true
+        }
+      },
+      "skills": "Animal Handling +5, Nature +3, Perception +5, Sleight Of Hand +7, Stealth +7, Survival +8, Athletics +4, Insight +5, Investigation +3",
+      "ac": 16,
+      "acNotes": "scale mail 14 + Dexterity 2 (Dexterity is +4; medium armor caps it at +2). Stealth: Disadvantage (scale mail).",
+      "initiative": 7,
+      "speedFt": 30,
+      "hp": 44,
+      "hitDice": "5d10",
+      "darkvision": 0,
+      "proficiencies": {
+        "armor": [
+          "light armor",
+          "medium armor",
+          "shields"
+        ],
+        "weapons": [
+          "simple weapons",
+          "martial weapons"
+        ],
+        "tools": [
+          "thieves' tools"
+        ],
+        "languages": [
+          "Common",
+          "Elvish",
+          "Primordial",
+          "Dwarvish",
+          "Giant"
+        ]
+      },
+      "attackList": [
+        {
+          "name": "Longbow +1",
+          "bonus": 10,
+          "damage": "1d8+5",
+          "type": "piercing",
+          "notes": "150/600; mastery Slow; Archery +2 is included; Extra Attack",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "DEX",
+          "extras": [
+            {
+              "name": "Archery",
+              "bonus": 2
+            },
+            {
+              "name": "Weapon +1",
+              "bonus": 1
+            }
+          ]
+        },
+        {
+          "name": "Shortsword",
+          "bonus": 7,
+          "damage": "1d6+4",
+          "type": "piercing",
+          "notes": "finesse; mastery Vex",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "DEX",
+          "extras": []
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "featureList": [
+        {
+          "name": "Spellcasting",
+          "source": "Ranger 1",
+          "text": "Wisdom. Save DC 13. Spell attack +5. Slots 4/2. Six spells prepared, plus Hunter's Mark, which does not count."
+        },
+        {
+          "name": "Favored Enemy",
+          "source": "Ranger 1",
+          "text": "Hunter's Mark is always prepared and does not count against spells you prepare. You can cast it 3 times per Long Rest without a spell slot, and you can still spend a slot. The extra damage is Force, and it applies on every weapon hit against the marked creature."
+        },
+        {
+          "name": "Weapon Mastery",
+          "source": "Ranger 1",
+          "text": "Two weapons: Longbow (Slow) and Shortsword (Vex)."
+        },
+        {
+          "name": "Deft Explorer",
+          "source": "Ranger 2",
+          "text": "Expertise in Survival. Already in the bonus. Two extra languages: Elvish and Primordial."
+        },
+        {
+          "name": "Fighting Style: Archery",
+          "source": "Ranger 2",
+          "text": "+2 to attack rolls with ranged weapons. Already in the longbow +10."
+        },
+        {
+          "name": "Hunter's Prey: Colossus Slayer",
+          "source": "Hunter 3",
+          "text": "Once per turn, a weapon hit deals an extra 1d8 damage if the target is missing any Hit Points. After a Short or Long Rest you may switch this to Horde Breaker."
+        },
+        {
+          "name": "Extra Attack",
+          "source": "Ranger 5",
+          "text": "Attack twice when you take the Attack action."
+        },
+        {
+          "name": "Alert",
+          "source": "Criminal",
+          "text": "Add proficiency (+3) to Initiative. Already in +7. You may swap Initiative with one willing ally who is not Incapacitated."
+        },
+        {
+          "name": "Ability Score Improvement",
+          "source": "Level 4",
+          "text": "+2 Dexterity, from 16 to 18. No feat was taken."
+        },
+        {
+          "name": "Skilled",
+          "source": "Origin feat",
+          "text": "Human Versatile. The species recommends Skilled, and Alert is already the Criminal background feat, so this feat is Skilled, not a second Alert. Proficiency in Athletics, Insight, and Investigation. Those three were not already on the sheet."
+        },
+        {
+          "name": "Resourceful",
+          "source": "Human",
+          "text": "Heroic Inspiration after a Long Rest."
+        },
+        {
+          "name": "Skillful",
+          "source": "Human",
+          "text": "One extra skill: Perception. Already on the sheet."
+        }
+      ],
+      "equipment": [
+        {
+          "name": "Scale mail"
+        },
+        {
+          "name": "Longbow +1"
+        },
+        {
+          "name": "Arrows",
+          "qty": 20
+        },
+        {
+          "name": "Shortsword"
+        },
+        {
+          "name": "Thieves' tools"
+        },
+        {
+          "name": "Explorer's pack"
+        }
+      ],
+      "gp": 16,
+      "personality": {
+        "trait": "Talks to the water like it might answer.",
+        "ideal": "Bring people back to the boat.",
+        "bond": "A pearl diver who taught him which coves lie.",
+        "flaw": "Trusts a track more than a king."
+      },
+      "appearance": "Weathered human archer, sun-cut cheeks, a longbow wrapped against the spray.",
+      "passivePerception": 15,
+      "passiveInsight": 15,
+      "level": 5,
+      "rules": "5E 2024 SRD 5.2.1",
+      "xp": 6500,
+      "proficiency": 3,
+      "class": "Ranger (Hunter)",
+      "saves": "Str +4, Dex +7",
+      "speed": "30 ft.",
+      "attacks": [
+        "Longbow +1. +10 to hit (Dex 4 + prof 3 + Archery 2 + weapon 1); 1d8+5 piercing; range 150/600. Extra Attack: two attacks. Slow: on a hit, the target's Speed drops by 10 feet until the start of your next turn. Colossus Slayer: +1d8 once per turn if the target is missing any Hit Points.",
+        "Shortsword. +7 to hit; 1d6+4 piercing. Vex: a damaging hit gives Advantage on your next attack against that creature before the end of your next turn."
+      ],
+      "features": [
+        "Spellcasting: Wisdom. Save DC 13. Spell attack +5. Slots 4/2. Six spells prepared, plus Hunter's Mark, which does not count.",
+        "Favored Enemy: Hunter's Mark is always prepared and does not count against spells you prepare. You can cast it 3 times per Long Rest without a spell slot, and you can still spend a slot. The extra damage is Force, and it applies on every weapon hit against the marked creature.",
+        "Weapon Mastery: Two weapons: Longbow (Slow) and Shortsword (Vex).",
+        "Deft Explorer: Expertise in Survival. Already in the bonus. Two extra languages: Elvish and Primordial.",
+        "Fighting Style: Archery: +2 to attack rolls with ranged weapons. Already in the longbow +10.",
+        "Hunter's Prey: Colossus Slayer: Once per turn, a weapon hit deals an extra 1d8 damage if the target is missing any Hit Points. After a Short or Long Rest you may switch this to Horde Breaker.",
+        "Extra Attack: Attack twice when you take the Attack action.",
+        "Alert: Add proficiency (+3) to Initiative. Already in +7. You may swap Initiative with one willing ally who is not Incapacitated.",
+        "Ability Score Improvement: +2 Dexterity, from 16 to 18. No feat was taken.",
+        "Skilled: Human Versatile. The species recommends Skilled, and Alert is already the Criminal background feat, so this feat is Skilled, not a second Alert. Proficiency in Athletics, Insight, and Investigation. Those three were not already on the sheet.",
+        "Resourceful: Heroic Inspiration after a Long Rest.",
+        "Skillful: One extra skill: Perception. Already on the sheet."
+      ],
+      "gear": "Scale mail (Stealth disadvantage), longbow +1, 20 arrows, shortsword, thieves' tools, explorer's pack, 16 gp. Water Breathing is not on this sheet. A level-5 ranger has no 3rd-level slot.",
+      "spellcasting": {
+        "ability": "Wisdom",
+        "saveDC": 13,
+        "attack": 5,
+        "slots": {
+          "1": 4,
+          "2": 2
+        },
+        "focus": "druidic focus",
+        "prepareCount": "6 prepared spells, the level-5 column of the Ranger Features table, plus Hunter's Mark, which is always prepared and does not count. 3 free casts at level 5.",
+        "cantrips": [],
+        "prepared": [
+          "Cure Wounds",
+          "Fog Cloud",
+          "Longstrider",
+          "Goodberry",
+          "Lesser Restoration",
+          "Pass without Trace",
+          "Hunter's Mark"
+        ],
+        "freePrepared": [
+          "Hunter's Mark"
+        ]
+      },
+      "spellList": [
+        {
+          "level": 1,
+          "name": "Cure Wounds",
+          "time": "action",
+          "range": "touch",
+          "effect": "2024: 2d8 + Wisdom modifier (2) HP. +2d8 per slot above 1st."
+        },
+        {
+          "level": 1,
+          "name": "Fog Cloud",
+          "time": "action",
+          "range": "120 ft.",
+          "effect": "Concentration. A sphere of heavy obscurement. 20-foot radius at 1st level."
+        },
+        {
+          "level": 1,
+          "name": "Longstrider",
+          "time": "action",
+          "range": "touch",
+          "effect": "1 hour. The target's Speed increases by 10 feet. Not concentration."
+        },
+        {
+          "level": 1,
+          "name": "Goodberry",
+          "time": "action",
+          "range": "touch",
+          "effect": "Ten berries. A creature can use a Bonus Action to eat one and regain 1 Hit Point. They lose potency after 24 hours."
+        },
+        {
+          "level": 2,
+          "name": "Lesser Restoration",
+          "time": "bonus",
+          "range": "touch",
+          "effect": "2024: Bonus Action. End Blinded, Deafened, Paralyzed, or Poisoned."
+        },
+        {
+          "level": 2,
+          "name": "Pass without Trace",
+          "time": "action",
+          "range": "self",
+          "effect": "Concentration, 1 hour. You and chosen creatures in a 30-foot Emanation have +10 to Dexterity (Stealth) and leave no tracks."
+        },
+        {
+          "level": 1,
+          "name": "Hunter's Mark",
+          "time": "bonus",
+          "range": "90 ft.",
+          "effect": "Always prepared. 3 free casts per Long Rest, or a spell slot. Concentration, up to 1 hour. Every weapon hit against the marked creature deals an extra 1d6 Force damage."
+        }
+      ],
+      "conversionNote": "2024 Ranger 5. Deft Explorer grants Expertise in Survival. Spell save DC is 13 because Wisdom is 15. Pass without Trace is prepared. Water Breathing is a 3rd-level ranger spell and this character has no 3rd-level slot, so it is not prepared."
+    },
+    {
+      "id": "pregen-cade",
+      "name": "Cade Brine",
+      "className": "Paladin",
+      "subclass": "Oath of Devotion",
+      "race": "Human",
+      "background": "Acolyte",
+      "role": "Oath and the front",
+      "recommended": true,
+      "portrait": "assets/pregens/wedding/cade.svg",
+      "alignment": "Lawful Good",
+      "scores": {
+        "STR": 15,
+        "DEX": 10,
+        "CON": 13,
+        "INT": 8,
+        "WIS": 13,
+        "CHA": 18
+      },
+      "saveMap": {
+        "STR": {
+          "bonus": 2,
+          "proficient": false
+        },
+        "DEX": {
+          "bonus": 0,
+          "proficient": false
+        },
+        "CON": {
+          "bonus": 1,
+          "proficient": false
+        },
+        "INT": {
+          "bonus": -1,
+          "proficient": false
+        },
+        "WIS": {
+          "bonus": 4,
+          "proficient": true
+        },
+        "CHA": {
+          "bonus": 7,
+          "proficient": true
+        }
+      },
+      "skillsMap": {
+        "acrobatics": {
+          "ability": "DEX",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "animal handling": {
+          "ability": "WIS",
+          "bonus": 1,
+          "proficient": false,
+          "expertise": false
+        },
+        "arcana": {
+          "ability": "INT",
+          "bonus": -1,
+          "proficient": false,
+          "expertise": false
+        },
+        "athletics": {
+          "ability": "STR",
+          "bonus": 5,
+          "proficient": true,
+          "expertise": false
+        },
+        "deception": {
+          "ability": "CHA",
+          "bonus": 4,
+          "proficient": false,
+          "expertise": false
+        },
+        "history": {
+          "ability": "INT",
+          "bonus": -1,
+          "proficient": false,
+          "expertise": false
+        },
+        "insight": {
+          "ability": "WIS",
+          "bonus": 4,
+          "proficient": true,
+          "expertise": false
+        },
+        "intimidation": {
+          "ability": "CHA",
+          "bonus": 7,
+          "proficient": true,
+          "expertise": false
+        },
+        "investigation": {
+          "ability": "INT",
+          "bonus": -1,
+          "proficient": false,
+          "expertise": false
+        },
+        "medicine": {
+          "ability": "WIS",
+          "bonus": 4,
+          "proficient": true,
+          "expertise": false
+        },
+        "nature": {
+          "ability": "INT",
+          "bonus": -1,
+          "proficient": false,
+          "expertise": false
+        },
+        "perception": {
+          "ability": "WIS",
+          "bonus": 4,
+          "proficient": true,
+          "expertise": false
+        },
+        "performance": {
+          "ability": "CHA",
+          "bonus": 4,
+          "proficient": false,
+          "expertise": false
+        },
+        "persuasion": {
+          "ability": "CHA",
+          "bonus": 7,
+          "proficient": true,
+          "expertise": false
+        },
+        "religion": {
+          "ability": "INT",
+          "bonus": 2,
+          "proficient": true,
+          "expertise": false
+        },
+        "sleight of hand": {
+          "ability": "DEX",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "stealth": {
+          "ability": "DEX",
+          "bonus": 0,
+          "proficient": false,
+          "expertise": false
+        },
+        "survival": {
+          "ability": "WIS",
+          "bonus": 4,
+          "proficient": true,
+          "expertise": false
+        }
+      },
+      "skills": "Insight +4, Persuasion +7, Religion +2, Athletics +5, Medicine +4, Intimidation +7, Perception +4, Survival +4. Stealth: Disadvantage (chain mail)",
+      "ac": 19,
+      "acNotes": "chain mail 16 + shield 2 + Defense 1. Dexterity 10 does not change chain mail. Chain mail: Disadvantage on Dexterity (Stealth).",
+      "initiative": 0,
+      "speedFt": 30,
+      "hp": 39,
+      "hitDice": "5d10",
+      "darkvision": 0,
+      "proficiencies": {
+        "armor": [
+          "light armor",
+          "medium armor",
+          "heavy armor",
+          "shields"
+        ],
+        "weapons": [
+          "simple weapons",
+          "martial weapons"
+        ],
+        "tools": [
+          "calligrapher's supplies"
+        ],
+        "languages": [
+          "Common",
+          "Dwarvish",
+          "Elvish"
+        ]
+      },
+      "attackList": [
+        {
+          "name": "Spear +1",
+          "bonus": 6,
+          "damage": "1d6+3",
+          "type": "piercing",
+          "notes": "versatile 1d8+3; thrown 20/60; mastery Sap; Extra Attack",
+          "attackRoll": true,
+          "proficient": true,
+          "ability": "STR",
+          "extras": [
+            {
+              "name": "Weapon +1",
+              "bonus": 1
+            }
+          ]
+        }
+      ],
+      "bonusActions": [
+        "Divine Smite: Bonus Action after a melee or Unarmed Strike hit. Extra 2d8 Radiant, +1d8 against a Fiend or Undead, +1d8 per slot level above 1st. Once per Long Rest without a slot.",
+        "Lay on Hands: 25 HP pool.",
+        "Divine Favor: Bonus Action, 1 minute, not concentration in the 2024 text. Weapon hits deal +1d4 Radiant."
+      ],
+      "reactions": [],
+      "featureList": [
+        {
+          "name": "Lay on Hands",
+          "source": "Paladin 1",
+          "text": "Pool of 25 HP. Touch to restore Hit Points, or spend 5 to remove the Poisoned condition.",
+          "uses": "25"
+        },
+        {
+          "name": "Spellcasting",
+          "source": "Paladin 1",
+          "text": "Charisma. Save DC 15. Spell attack +7. Slots 4/2. Prepare 6, the level-5 column of the Paladin Features table. Divine Smite, Find Steed, Bless, and the oath spells do not count."
+        },
+        {
+          "name": "Weapon Mastery",
+          "source": "Paladin 1",
+          "text": "Two weapons. This sheet uses Spear (Sap) and Javelin (Slow)."
+        },
+        {
+          "name": "Fighting Style: Defense",
+          "source": "Paladin 2",
+          "text": "+1 AC while wearing armor. Already in 19."
+        },
+        {
+          "name": "Paladin's Smite",
+          "source": "Paladin 2",
+          "text": "Divine Smite is always prepared. Once per Long Rest you can cast it without a spell slot."
+        },
+        {
+          "name": "Channel Divinity",
+          "source": "Paladin 3",
+          "text": "2 uses. Regain 1 on a Short Rest, all on a Long Rest. Divine Sense (Bonus Action, 10 minutes: you know the location of Celestials, Fiends, and Undead within 60 feet, and you detect a consecrated or desecrated place) or Sacred Weapon (when you take the Attack action, expend a use: for 10 minutes, add your Charisma modifier (+4) to attack rolls with one melee weapon you hold, and the damage can be Radiant; the weapon sheds Bright Light 20 feet).",
+          "uses": "2"
+        },
+        {
+          "name": "Extra Attack",
+          "source": "Paladin 5",
+          "text": "Attack twice when you take the Attack action."
+        },
+        {
+          "name": "Faithful Steed",
+          "source": "Paladin 5",
+          "text": "Once per Long Rest without a slot, or with a slot. Celestial. AC 10 + 1 per spell level (12 at 2nd). HP 5 + 10 per spell level (25 at 2nd). Speed 60 ft. Fly only at spell level 4+. STR 18. Life Bond: a level 1+ spell that heals you also heals the steed the same amount if you are within 5 feet. Slam is an Action: spell attack +7, reach 5 ft., 1d8 + the spell's level Radiant. Bonus Action Healing Touch (Celestial, Long Rest): 2d8 + the spell's level, 5 feet."
+        },
+        {
+          "name": "Magic Initiate (Cleric)",
+          "source": "Acolyte",
+          "text": "Cantrips Guidance and Spare the Dying, Charisma for this feat. Bless is always prepared and can be cast once per Long Rest without a slot."
+        },
+        {
+          "name": "Resourceful",
+          "source": "Human",
+          "text": "Heroic Inspiration after a Long Rest."
+        },
+        {
+          "name": "Skillful",
+          "source": "Human",
+          "text": "Persuasion. Already on the sheet."
+        },
+        {
+          "name": "Ability Score Improvement",
+          "source": "Level 4",
+          "text": "+2 Charisma, from 16 to 18. No feat was taken."
+        },
+        {
+          "name": "Skilled",
+          "source": "Origin feat",
+          "text": "Origin feat from Human Versatile. Proficiency in Intimidation, Perception, and Survival. Magic Initiate remains the Acolyte feat."
+        }
+      ],
+      "equipment": [
+        {
+          "name": "Chain mail (Stealth disadvantage)"
+        },
+        {
+          "name": "Shield"
+        },
+        {
+          "name": "Spear +1"
+        },
+        {
+          "name": "Holy symbol"
+        },
+        {
+          "name": "Calligrapher's supplies"
+        }
+      ],
+      "gp": 8,
+      "personality": {
+        "trait": "Asks who is being forced before he asks who is armed.",
+        "ideal": "A vow taken under threat is not a vow.",
+        "bond": "He stood honor guard at a wedding that ended in a knife.",
+        "flaw": "Will put himself between a bride and a blade even when asked not to."
+      },
+      "appearance": "Human in polished mail gone dull with salt, a spear wrapped in white wedding ribbon he has not taken off.",
+      "passivePerception": 14,
+      "passiveInsight": 14,
+      "level": 5,
+      "rules": "5E 2024 SRD 5.2.1",
+      "xp": 6500,
+      "proficiency": 3,
+      "class": "Paladin (Oath of Devotion)",
+      "saves": "Wis +4, Cha +7",
+      "speed": "30 ft.",
+      "attacks": [
+        "Spear +1. +6 to hit; 1d6+3 piercing; versatile 1d8+3; thrown 20/60. Extra Attack: two attacks. Sap: on a hit, the target has Disadvantage on its next attack roll before the start of your next turn."
+      ],
+      "features": [
+        "Lay on Hands: Pool of 25 HP. Touch to restore Hit Points, or spend 5 to remove the Poisoned condition.",
+        "Spellcasting: Charisma. Save DC 15. Spell attack +7. Slots 4/2. Prepare 6, the level-5 column of the Paladin Features table. Divine Smite, Find Steed, Bless, and the oath spells do not count.",
+        "Weapon Mastery: Two weapons. This sheet uses Spear (Sap) and Javelin (Slow).",
+        "Fighting Style: Defense: +1 AC while wearing armor. Already in 19.",
+        "Paladin's Smite: Divine Smite is always prepared. Once per Long Rest you can cast it without a spell slot.",
+        "Channel Divinity: 2 uses. Regain 1 on a Short Rest, all on a Long Rest. Divine Sense (Bonus Action, 10 minutes: you know the location of Celestials, Fiends, and Undead within 60 feet, and you detect a consecrated or desecrated place) or Sacred Weapon (when you take the Attack action, expend a use: for 10 minutes, add your Charisma modifier (+4) to attack rolls with one melee weapon you hold, and the damage can be Radiant; the weapon sheds Bright Light 20 feet).",
+        "Extra Attack: Attack twice when you take the Attack action.",
+        "Faithful Steed: Once per Long Rest without a slot, or with a slot. Celestial. AC 10 + 1 per spell level (12 at 2nd). HP 5 + 10 per spell level (25 at 2nd). Speed 60 ft. Fly only at spell level 4+. STR 18. Life Bond: a level 1+ spell that heals you also heals the steed the same amount if you are within 5 feet. Slam is an Action: spell attack +7, reach 5 ft., 1d8 + the spell's level Radiant. Bonus Action Healing Touch (Celestial, Long Rest): 2d8 + the spell's level, 5 feet.",
+        "Magic Initiate (Cleric): Cantrips Guidance and Spare the Dying, Charisma for this feat. Bless is always prepared and can be cast once per Long Rest without a slot.",
+        "Resourceful: Heroic Inspiration after a Long Rest.",
+        "Skillful: Persuasion. Already on the sheet.",
+        "Ability Score Improvement: +2 Charisma, from 16 to 18. No feat was taken.",
+        "Skilled: Origin feat from Human Versatile. Proficiency in Intimidation, Perception, and Survival. Magic Initiate remains the Acolyte feat."
+      ],
+      "gear": "Chain mail, shield, spear +1, holy symbol, calligrapher's supplies, book of prayers, robe, 8 gp. Hit points are 39 because Constitution is 13. That is the standard-array result after an Acolyte increase to Charisma and Wisdom. Chain mail: Disadvantage on Dexterity (Stealth) checks.",
+      "spellcasting": {
+        "ability": "Charisma",
+        "saveDC": 15,
+        "attack": 7,
+        "slots": {
+          "1": 4,
+          "2": 2
+        },
+        "focus": "holy symbol",
+        "prepareCount": "6 prepared spells, the level-5 column of the Paladin Features table. Divine Smite, Find Steed, Bless, and the oath spells do not count.",
+        "cantrips": [
+          "Guidance",
+          "Spare the Dying"
+        ],
+        "prepared": [
+          "Divine Smite",
+          "Find Steed",
+          "Protection from Evil and Good",
+          "Shield of Faith",
+          "Aid",
+          "Zone of Truth",
+          "Bless",
+          "Divine Favor",
+          "Lesser Restoration",
+          "Cure Wounds",
+          "Searing Smite",
+          "Prayer of Healing",
+          "Protection from Poison"
+        ],
+        "freePrepared": [
+          "Divine Smite",
+          "Find Steed",
+          "Protection from Evil and Good",
+          "Shield of Faith",
+          "Aid",
+          "Zone of Truth",
+          "Bless"
+        ]
+      },
+      "spellList": [
+        {
+          "level": 0,
+          "name": "Guidance",
+          "time": "action",
+          "range": "touch",
+          "effect": "Magic Initiate. Concentration, 1 minute. Add 1d4 to one ability check. Charisma is the ability for this feat."
+        },
+        {
+          "level": 0,
+          "name": "Spare the Dying",
+          "time": "action",
+          "range": "30 ft.",
+          "effect": "At level 5 the 2024 cantrip's range is 30 feet. The creature at 0 HP becomes Stable."
+        },
+        {
+          "level": 1,
+          "name": "Divine Smite",
+          "time": "bonus",
+          "range": "self",
+          "effect": "Immediately after you hit with a melee weapon or Unarmed Strike. Extra 2d8 Radiant. +1d8 if the target is a Fiend or an Undead. +1d8 per slot level above 1. Once per Long Rest without a slot. This is a spell. It is not the 2014 on-hit smite."
+        },
+        {
+          "level": 1,
+          "name": "Bless",
+          "time": "action",
+          "range": "30 ft.",
+          "effect": "Magic Initiate. Concentration, 1 minute. Up to three creatures add 1d4 to attack rolls and saves. Once per Long Rest without a slot."
+        },
+        {
+          "level": 1,
+          "name": "Divine Favor",
+          "time": "bonus",
+          "range": "self",
+          "effect": "1 minute. Not marked concentration on the 2024 spell list. Weapon hits deal an extra 1d4 Radiant."
+        },
+        {
+          "level": 1,
+          "name": "Shield of Faith",
+          "time": "bonus",
+          "range": "60 ft.",
+          "effect": "Concentration. +2 AC."
+        },
+        {
+          "level": 2,
+          "name": "Find Steed",
+          "time": "action",
+          "range": "30 ft.",
+          "effect": "Always prepared. It does not count against prepared spells. Cast once without a spell slot; you regain that use on a Long Rest. You can also spend a slot. Cade chooses Celestial. Large Celestial, Neutral. AC 10 + 1 per spell level. HP 5 + 10 per spell level (Hit Dice are d10s equal to the spell's level). Speed 60 ft., Fly 60 ft. (fly requires a level 4+ spell). STR 18 (+4), DEX 12 (+1), CON 14 (+2), INT 6 (−2), WIS 12 (+1), CHA 8 (−1). Passive Perception 11. Telepathy 1 mile, and it works only with you. CR None (XP 0; its Proficiency Bonus equals yours). Life Bond. When you regain Hit Points from a level 1+ spell, the steed regains the same number of Hit Points if you're within 5 feet of it. Otherworldly Slam is an Action. Melee attack roll: the bonus equals your spell attack modifier (+7), reach 5 ft. Hit: 1d8 plus the spell's level of Radiant damage. Healing Touch (Celestial Only; recharges after a Long Rest) is the Bonus Action. One creature within 5 feet of the steed regains Hit Points equal to 2d8 plus the spell's level. A 2nd-level casting is AC 12, HP 25, Speed 60 ft., and it does not fly."
+        },
+        {
+          "level": 2,
+          "name": "Lesser Restoration",
+          "time": "bonus",
+          "range": "touch",
+          "effect": "2024: Bonus Action. End Blinded, Deafened, Paralyzed, or Poisoned."
+        },
+        {
+          "level": 1,
+          "name": "Protection from Evil and Good",
+          "time": "action",
+          "range": "touch",
+          "effect": "Oath spell, always prepared, does not count. Concentration, up to 10 minutes. One creature is protected from aberrations, celestials, elementals, fey, fiends, and undead."
+        },
+        {
+          "level": 2,
+          "name": "Aid",
+          "time": "action",
+          "range": "30 ft.",
+          "effect": "Oath spell, always prepared, does not count. Up to three creatures gain 5 Hit Points, and their maximum increases by the same amount, for 8 hours."
+        },
+        {
+          "level": 2,
+          "name": "Zone of Truth",
+          "time": "action",
+          "range": "60 ft.",
+          "effect": "Oath spell, always prepared, does not count. Concentration, up to 10 minutes. Creatures in a 15-foot sphere that fail a Charisma save cannot lie."
+        },
+        {
+          "level": 1,
+          "name": "Cure Wounds",
+          "time": "action",
+          "range": "touch",
+          "effect": "2d8 + Charisma modifier (+4) Hit Points. +2d8 per slot level above 1st."
+        },
+        {
+          "level": 1,
+          "name": "Searing Smite",
+          "time": "bonus action",
+          "range": "self",
+          "effect": "Bonus Action immediately after you hit with a melee weapon or an Unarmed Strike. Extra 1d6 Fire damage, then 1d6 Fire at the start of each of the target's turns. A successful Constitution save (DC 15) ends the spell. +1d6 on each of those dice per slot above 1st. Duration 1 minute. The Paladin list does not mark this spell as concentration."
+        },
+        {
+          "level": 2,
+          "name": "Prayer of Healing",
+          "time": "10 minutes",
+          "range": "30 ft.",
+          "effect": "Up to five creatures who stay in range for the whole casting gain the benefits of a Short Rest and regain 2d8 Hit Points. No Charisma modifier is added. A creature can't be affected again until it finishes a Long Rest. +1d8 per slot above 2nd."
+        },
+        {
+          "level": 2,
+          "name": "Protection from Poison",
+          "time": "action",
+          "range": "touch",
+          "effect": "Touch a creature and end the Poisoned condition on it. For 1 hour it has Advantage on saves to avoid or end Poisoned, and Resistance to Poison damage."
+        }
+      ],
+      "conversionNote": "2024 Paladin 5. Divine Smite is a Bonus Action spell. Faithful Steed is on this sheet. Aura of Protection is level 6 and is not."
+    }
+  ]
+}

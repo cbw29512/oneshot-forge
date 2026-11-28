@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 560" width="1040" height="560" role="img">
+<title>Quay fight</title>
+<rect width="100%" height="100%" fill="#f6efe2"/>
+<text x="28" y="32" font-family="Georgia, serif" font-size="20" font-weight="700" text-anchor="start" fill="#2c241c">Quay fight</text>
+<text x="28" y="50" font-family="Georgia, serif" font-size="12" font-weight="400" text-anchor="start" fill="#5c5146">Echo ship alongside the quay. 1 square = 5 feet. Quay 40 by 80 feet.</text>
+<rect x="922" y="16" width="98" height="22" rx="3" fill="#6b2d2d" stroke="none" stroke-width="0"/>
+<text x="971" y="32" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#fffaf2">DM ONLY</text>
+<rect x="36" y="72" width="44" height="352" rx="0" fill="#d7e3e6" stroke="none" stroke-width="0"/>
+<rect x="80" y="116" width="66" height="264" rx="0" fill="#cbb892" stroke="#2c241c" stroke-width="3"/>
+<rect x="146" y="72" width="176" height="352" rx="0" fill="#f3eadb" stroke="#2c241c" stroke-width="3"/>
+<line x1="146" y1="72" x2="146" y2="424" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="168" y1="72" x2="168" y2="424" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="190" y1="72" x2="190" y2="424" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="212" y1="72" x2="212" y2="424" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="234" y1="72" x2="234" y2="424" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="256" y1="72" x2="256" y2="424" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="278" y1="72" x2="278" y2="424" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="300" y1="72" x2="300" y2="424" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="322" y1="72" x2="322" y2="424" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="146" y1="72" x2="322" y2="72" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="146" y1="94" x2="322" y2="94" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="146" y1="116" x2="322" y2="116" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="146" y1="138" x2="322" y2="138" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="146" y1="160" x2="322" y2="160" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="146" y1="182" x2="322" y2="182" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="146" y1="204" x2="322" y2="204" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="146" y1="226" x2="322" y2="226" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="146" y1="248" x2="322" y2="248" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="146" y1="270" x2="322" y2="270" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="146" y1="292" x2="322" y2="292" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="146" y1="314" x2="322" y2="314" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="146" y1="336" x2="322" y2="336" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="146" y1="358" x2="322" y2="358" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="146" y1="380" x2="322" y2="380" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="146" y1="402" x2="322" y2="402" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<line x1="146" y1="424" x2="322" y2="424" stroke="#c9bba4" stroke-width="1" stroke-linecap="square"/>
+<text x="146" y="62" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="start" fill="#2c241c">N</text>
+<line x1="154" y1="50" x2="154" y2="64" stroke="#2c241c" stroke-width="1.5" stroke-linecap="square"/>
+<polygon points="154,44 150,52 158,52" fill="#2c241c"/>
+<line x1="124" y1="248" x2="168" y2="248" stroke="#2c241c" stroke-width="4" stroke-linecap="square"/>
+<circle cx="113.0" cy="226" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="113.0" y="230" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">1</text>
+<circle cx="137.2" cy="248" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="137.2" y="252" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">2</text>
+<circle cx="212" cy="248" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="212" y="252" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">3</text>
+<circle cx="58" cy="248" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="58" y="252" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">4</text>
+<circle cx="234" cy="94" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="234" y="98" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">5</text>
+<circle cx="223" cy="83" r="11" fill="#1f4d3a" stroke="#2c241c" stroke-width="1.6"/>
+<text x="223" y="87" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#fffaf2">P</text>
+<circle cx="91" cy="369" r="11" fill="#6b2d2d" stroke="#2c241c" stroke-width="1.6"/>
+<text x="91" y="373" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#fffaf2">M</text>
+<circle cx="212" cy="131.4" r="11" fill="#fffaf2" stroke="#2c241c" stroke-width="1.6"/>
+<text x="212" y="135.4" font-family="Georgia, serif" font-size="12" font-weight="700" text-anchor="middle" fill="#2c241c">6</text>
+<text x="42" y="90" font-family="Georgia, serif" font-size="11" font-weight="400" text-anchor="start" fill="#3d555c">water</text>
+<rect x="146" y="440" width="22" height="8" rx="0" fill="#2c241c" stroke="none" stroke-width="0"/>
+<text x="176" y="448" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">5 feet. North is inland, toward the court.</text>
+<text x="430" y="80" font-family="Georgia, serif" font-size="16" font-weight="700" text-anchor="start" fill="#2c241c">Key</text>
+<text x="430" y="102" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">1  Echo ship, on the long edge.</text>
+<text x="430" y="119" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">2  Gangplank.</text>
+<text x="430" y="136" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">3  Quay, 40 by 80 feet.</text>
+<text x="430" y="153" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">4  Seaward water.</text>
+<text x="430" y="170" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">5  Inland end. Lane back to the court.</text>
+<text x="430" y="187" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">6  Open quay.</text>
+<text x="430" y="204" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c"></text>
+<text x="430" y="221" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">P  Party square, under key 5.</text>
+<text x="430" y="238" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">M  Stern, water side. 13 squares.</text>
+<text x="430" y="255" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">    65 feet. Diagonals cost 5 feet.</text>
+<text x="430" y="272" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">Water at 4 is not deep enough to hide.</text>
+<text x="430" y="289" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">Chapel arch is venue key 4.</text>
+<text x="430" y="306" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">    It is not on this quay.</text>
+<text x="430" y="323" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">    Gun: anyone under that court arch,</text>
+<text x="430" y="340" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">    DC 15 Dexterity, 7 (2d6), prone.</text>
+<text x="430" y="357" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">Seraphine stands at 6 if she came</text>
+<text x="430" y="374" font-family="Georgia, serif" font-size="13" font-weight="400" text-anchor="start" fill="#2c241c">    from the court.</text>
+</svg>
