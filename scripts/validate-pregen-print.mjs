@@ -280,21 +280,15 @@ function featRecord(feature) {
   return { base, key: name.replace(/^Fighting Style:\s*/i, "").trim() };
 }
 
-const SRD_2014_FEATS = new Set([
-  "Alert", "Athlete", "Actor", "Charger", "Crossbow Expert", "Defensive Duelist", "Dual Wielder",
-  "Dungeon Delver", "Durable", "Elemental Adept", "Grappler", "Great Weapon Master", "Healer",
-  "Heavily Armored", "Heavy Armor Master", "Inspiring Leader", "Keen Mind", "Lightly Armored",
-  "Linguist", "Lucky", "Mage Slayer", "Magic Initiate", "Martial Adept", "Medium Armor Master",
-  "Mobile", "Moderately Armored", "Mounted Combatant", "Observant", "Polearm Master", "Resilient",
-  "Ritual Caster", "Savage Attacker", "Sentinel", "Sharpshooter", "Shield Master", "Skilled",
-  "Skulker", "Spell Sniper", "Tavern Brawler", "Tough", "War Caster", "Weapon Master"
-]);
+// SRD 5.1 page 75 prints Grappler and no other feat.
+const SRD_2014_FEATS = new Set(["Grappler"]);
 const WEDDING_SKILL_COUNTS = {
   "2014": { "Soren Hale": 4, "Maren Coil": 4, "Lark Vesper": 6, "Quill Ashen": 5, "Bram Tide": 5, "Cade Brine": 4 },
   "2024": { "Soren Hale": 8, "Maren Coil": 4, "Lark Vesper": 6, "Quill Ashen": 5, "Bram Tide": 9, "Cade Brine": 8 }
 };
 const WEDDING_LANGUAGE_COUNTS = {
-  "2014": { "Soren Hale": 2, "Maren Coil": 4, "Lark Vesper": 3, "Quill Ashen": 5, "Bram Tide": 2, "Cade Brine": 4 }
+  "2014": { "Soren Hale": 2, "Maren Coil": 4, "Lark Vesper": 3, "Quill Ashen": 5, "Bram Tide": 2, "Cade Brine": 4 },
+  "2024": { "Soren Hale": 3, "Maren Coil": 3, "Lark Vesper": 5, "Quill Ashen": 3, "Bram Tide": 5, "Cade Brine": 3 }
 };
 const STEALTH_ARMOR = /chain mail|scale mail|half plate|ring mail|splint armor|plate armor/i;
 
@@ -305,13 +299,23 @@ function checkWeddingSheetRules(pc, rules) {
     errors.push(pc.name + " (" + rules + ") has " + proficient + " skill proficiencies and the count is " + expectedSkills);
   }
   const languages = (pc.proficiencies && pc.proficiencies.languages) || [];
-  if (rules === "2014") {
-    const expectedLanguages = WEDDING_LANGUAGE_COUNTS["2014"][pc.name];
-    if (expectedLanguages != null && languages.length !== expectedLanguages) {
-      errors.push(pc.name + " (2014) has " + languages.length + " languages and the count is " + expectedLanguages);
+  const expectedLanguages = WEDDING_LANGUAGE_COUNTS[rules] && WEDDING_LANGUAGE_COUNTS[rules][pc.name];
+  if (expectedLanguages != null && languages.length !== expectedLanguages) {
+    errors.push(pc.name + " (" + rules + ") has " + languages.length + " languages and the count is " + expectedLanguages);
+  }
+  for (const field of Object.keys(pc)) {
+    if (!/^passive[A-Z]/.test(field) || typeof pc[field] !== "number") continue;
+    const skill = field.slice("passive".length);
+    const skillName = skill.charAt(0).toLowerCase() + skill.slice(1);
+    const bonus = pc.skillsMap && pc.skillsMap[skillName] && pc.skillsMap[skillName].bonus;
+    if (typeof bonus !== "number") {
+      errors.push(pc.name + " (" + rules + ") " + field + " has no " + skillName + " bonus to check");
+      continue;
     }
-  } else if (languages.length < 3) {
-    errors.push(pc.name + " (2024) has " + languages.length + " languages and the minimum is Common plus two");
+    const expected = 10 + bonus;
+    if (pc[field] !== expected) {
+      errors.push(pc.name + " (" + rules + ") " + field + " is " + pc[field] + " and 10 + " + skillName + " is " + expected);
+    }
   }
   const gearText = [
     pc.gear || "",

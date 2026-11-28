@@ -79,6 +79,8 @@ Consumable potions do not carry onto the next sheet. Series pregens assume the b
 - Write two curated Quiet Seals nights in one day
 
 ## Last session
+2026-11-28 — Wedding QC on 24c16ff. Sixty feet of movement ends next to Malachar, and the coat-ending strike waits until the round after the soak. 2014 Quill's passive Insight is 14. The 2014 feat check allows Grappler only. Not merged.
+
 2026-11-28 — Wedding QC before Chris's review. The 2024 raid and shark bands use the SRD 5.2.1 page 202 XP budget. The quay token M is 65 feet from the party square. Chain mail lists Stealth disadvantage. The spine is 230 minutes, inside 3.5 to 4 hours. Not merged.
 
 2026-11-27 — Wedding playtest pass. The quay raid now opens at 65 feet with a soak before the wood can end Malachar's coat, and the wreck has a reef shark pack before the avatar. Damar answers one question. The scene minutes total 210.
