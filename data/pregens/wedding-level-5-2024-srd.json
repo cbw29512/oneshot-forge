@@ -168,9 +168,9 @@
           "expertise": false
         }
       },
-      "skills": "Athletics +7, Insight +4, Intimidation +2, Medicine +4, Perception +4, Survival +4, Animal Handling +4, History +3",
+      "skills": "Athletics +7, Insight +4, Intimidation +2, Medicine +4, Perception +4, Survival +4, Animal Handling +4, History +3. Stealth: Disadvantage (chain mail)",
       "ac": 19,
-      "acNotes": "chain mail 16 + shield 2 + Defense 1",
+      "acNotes": "chain mail 16 + shield 2 + Defense 1. Chain mail: Disadvantage on Dexterity (Stealth).",
       "initiative": 1,
       "speedFt": 30,
       "hp": 44,
@@ -306,7 +306,7 @@
       ],
       "equipment": [
         {
-          "name": "Chain mail"
+          "name": "Chain mail (Stealth disadvantage)"
         },
         {
           "name": "Shield"
@@ -362,7 +362,7 @@
         "Skillful: One extra skill: History. Already included.",
         "Ability Score Improvement: +2 Strength, from 17 to 19. No feat was taken."
       ],
-      "gear": "Chain mail, shield, trident +1 (SRD Weapon +1), 3 javelins, healer's kit, dice set, traveler's clothes, 14 gp. Remarkable Athlete gives Advantage on Initiative; the printed initiative +1 is Dexterity only. Roll with Advantage and do not also add a flat bonus from that feature.",
+      "gear": "Chain mail, shield, trident +1 (SRD Weapon +1), 3 javelins, healer's kit, dice set, traveler's clothes, 14 gp. Remarkable Athlete gives Advantage on Initiative; the printed initiative +1 is Dexterity only. Roll with Advantage and do not also add a flat bonus from that feature. Chain mail: Disadvantage on Dexterity (Stealth) checks.",
       "conversionNote": "Built on 2024 Fighter 5 / Champion / Human / Soldier. Extra Attack and Tactical Shift are on this sheet. Aura and Indomitable are not."
     },
     {
@@ -520,9 +520,9 @@
           "expertise": false
         }
       },
-      "skills": "Insight +7, Medicine +7, Religion +4, Persuasion +2",
+      "skills": "Insight +7, Medicine +7, Religion +4, Persuasion +2. Stealth: Disadvantage (chain mail)",
       "ac": 18,
-      "acNotes": "chain mail 16 + shield 2",
+      "acNotes": "chain mail 16 + shield 2. Chain mail: Disadvantage on Dexterity (Stealth).",
       "initiative": 0,
       "speedFt": 30,
       "hp": 43,
@@ -554,7 +554,7 @@
           "bonus": 5,
           "damage": "1d8+2",
           "type": "bludgeoning",
-          "notes": "versatile 1d10+2",
+          "notes": "versatile 1d10+2. Proficient by Divine Order: Protector, which grants martial weapons.",
           "attackRoll": true,
           "proficient": true,
           "ability": "STR",
@@ -635,7 +635,7 @@
       ],
       "equipment": [
         {
-          "name": "Chain mail"
+          "name": "Chain mail (Stealth disadvantage)"
         },
         {
           "name": "Shield"
@@ -673,7 +673,7 @@
       "saves": "Wis +7, Cha +2",
       "speed": "30 ft.",
       "attacks": [
-        "Warhammer +1. +5 to hit; 1d8+2 bludgeoning; versatile 1d10+2.",
+        "Warhammer +1. +5 to hit; 1d8+2 bludgeoning; versatile 1d10+2. Proficient by Divine Order: Protector, which grants martial weapons.",
         "Sacred Flame. Dexterity save DC 15. 2d8 radiant on a failure. The target gains no benefit from Half Cover or Three-Quarters Cover."
       ],
       "features": [
@@ -688,7 +688,7 @@
         "Darkvision: 120 feet. This is the 2024 dwarf range, not the 2014 60 feet.",
         "Ability Score Improvement: +2 Wisdom, from 17 to 19. No feat was taken."
       ],
-      "gear": "Chain mail, shield, warhammer +1, holy symbol, calligrapher's supplies, book of prayers, one diamond worth 300 gp (the Revivify component), 8 gp.",
+      "gear": "Chain mail, shield, warhammer +1, holy symbol, calligrapher's supplies, book of prayers, one diamond worth 300 gp (the Revivify component), 8 gp. Chain mail: Disadvantage on Dexterity (Stealth) checks.",
       "spellcasting": {
         "ability": "Wisdom",
         "saveDC": 15,
@@ -2319,9 +2319,9 @@
           "expertise": false
         }
       },
-      "skills": "Insight +4, Persuasion +7, Religion +2, Athletics +5, Medicine +4, Intimidation +7, Perception +4, Survival +4",
+      "skills": "Insight +4, Persuasion +7, Religion +2, Athletics +5, Medicine +4, Intimidation +7, Perception +4, Survival +4. Stealth: Disadvantage (chain mail)",
       "ac": 19,
-      "acNotes": "chain mail 16 + shield 2 + Defense 1. Dexterity 10 does not change chain mail.",
+      "acNotes": "chain mail 16 + shield 2 + Defense 1. Dexterity 10 does not change chain mail. Chain mail: Disadvantage on Dexterity (Stealth).",
       "initiative": 0,
       "speedFt": 30,
       "hp": 39,
@@ -2442,7 +2442,7 @@
       ],
       "equipment": [
         {
-          "name": "Chain mail"
+          "name": "Chain mail (Stealth disadvantage)"
         },
         {
           "name": "Shield"
@@ -2492,7 +2492,7 @@
         "Ability Score Improvement: +2 Charisma, from 16 to 18. No feat was taken.",
         "Skilled: Origin feat from Human Versatile. Proficiency in Intimidation, Perception, and Survival. Magic Initiate remains the Acolyte feat."
       ],
-      "gear": "Chain mail, shield, spear +1, holy symbol, calligrapher's supplies, book of prayers, robe, 8 gp. Hit points are 39 because Constitution is 13. That is the standard-array result after an Acolyte increase to Charisma and Wisdom.",
+      "gear": "Chain mail, shield, spear +1, holy symbol, calligrapher's supplies, book of prayers, robe, 8 gp. Hit points are 39 because Constitution is 13. That is the standard-array result after an Acolyte increase to Charisma and Wisdom. Chain mail: Disadvantage on Dexterity (Stealth) checks.",
       "spellcasting": {
         "ability": "Charisma",
         "saveDC": 15,
@@ -2580,7 +2580,7 @@
           "name": "Find Steed",
           "time": "action",
           "range": "30 ft.",
-          "effect": "Always prepared. It does not count against prepared spells. Cast once without a spell slot; you regain that use on a Long Rest. You can also spend a slot. Cade chooses Celestial. Large Celestial, Neutral. AC 10 + 1 per spell level. HP 5 + 10 per spell level (Hit Dice are d10s equal to the spell's level). Speed 60 ft., Fly 60 ft. (fly requires a level 4+ spell). STR 18 (+4), DEX 12 (+1), CON 14 (+2), INT 6 (\u22122), WIS 12 (+1), CHA 8 (\u22121). Passive Perception 11. Telepathy 1 mile, and it works only with you. CR None (XP 0; its Proficiency Bonus equals yours). Life Bond. When you regain Hit Points from a level 1+ spell, the steed regains the same number of Hit Points if you're within 5 feet of it. Otherworldly Slam is an Action. Melee attack roll: the bonus equals your spell attack modifier (+7), reach 5 ft. Hit: 1d8 plus the spell's level of Radiant damage. Healing Touch (Celestial Only; recharges after a Long Rest) is the Bonus Action. One creature within 5 feet of the steed regains Hit Points equal to 2d8 plus the spell's level. A 2nd-level casting is AC 12, HP 25, Speed 60 ft., and it does not fly."
+          "effect": "Always prepared. It does not count against prepared spells. Cast once without a spell slot; you regain that use on a Long Rest. You can also spend a slot. Cade chooses Celestial. Large Celestial, Neutral. AC 10 + 1 per spell level. HP 5 + 10 per spell level (Hit Dice are d10s equal to the spell's level). Speed 60 ft., Fly 60 ft. (fly requires a level 4+ spell). STR 18 (+4), DEX 12 (+1), CON 14 (+2), INT 6 (−2), WIS 12 (+1), CHA 8 (−1). Passive Perception 11. Telepathy 1 mile, and it works only with you. CR None (XP 0; its Proficiency Bonus equals yours). Life Bond. When you regain Hit Points from a level 1+ spell, the steed regains the same number of Hit Points if you're within 5 feet of it. Otherworldly Slam is an Action. Melee attack roll: the bonus equals your spell attack modifier (+7), reach 5 ft. Hit: 1d8 plus the spell's level of Radiant damage. Healing Touch (Celestial Only; recharges after a Long Rest) is the Bonus Action. One creature within 5 feet of the steed regains Hit Points equal to 2d8 plus the spell's level. A 2nd-level casting is AC 12, HP 25, Speed 60 ft., and it does not fly."
         },
         {
           "level": 2,

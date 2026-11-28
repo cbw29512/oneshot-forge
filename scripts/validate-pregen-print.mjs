@@ -280,9 +280,82 @@ function featRecord(feature) {
   return { base, key: name.replace(/^Fighting Style:\s*/i, "").trim() };
 }
 
+const SRD_2014_FEATS = new Set([
+  "Alert", "Athlete", "Actor", "Charger", "Crossbow Expert", "Defensive Duelist", "Dual Wielder",
+  "Dungeon Delver", "Durable", "Elemental Adept", "Grappler", "Great Weapon Master", "Healer",
+  "Heavily Armored", "Heavy Armor Master", "Inspiring Leader", "Keen Mind", "Lightly Armored",
+  "Linguist", "Lucky", "Mage Slayer", "Magic Initiate", "Martial Adept", "Medium Armor Master",
+  "Mobile", "Moderately Armored", "Mounted Combatant", "Observant", "Polearm Master", "Resilient",
+  "Ritual Caster", "Savage Attacker", "Sentinel", "Sharpshooter", "Shield Master", "Skilled",
+  "Skulker", "Spell Sniper", "Tavern Brawler", "Tough", "War Caster", "Weapon Master"
+]);
+const WEDDING_SKILL_COUNTS = {
+  "2014": { "Soren Hale": 4, "Maren Coil": 4, "Lark Vesper": 6, "Quill Ashen": 5, "Bram Tide": 5, "Cade Brine": 4 },
+  "2024": { "Soren Hale": 8, "Maren Coil": 4, "Lark Vesper": 6, "Quill Ashen": 5, "Bram Tide": 9, "Cade Brine": 8 }
+};
+const WEDDING_LANGUAGE_COUNTS = {
+  "2014": { "Soren Hale": 2, "Maren Coil": 4, "Lark Vesper": 3, "Quill Ashen": 5, "Bram Tide": 2, "Cade Brine": 4 }
+};
+const STEALTH_ARMOR = /chain mail|scale mail|half plate|ring mail|splint armor|plate armor/i;
+
+function checkWeddingSheetRules(pc, rules) {
+  const proficient = Object.values(pc.skillsMap || {}).filter(skill => skill && skill.proficient).length;
+  const expectedSkills = WEDDING_SKILL_COUNTS[rules] && WEDDING_SKILL_COUNTS[rules][pc.name];
+  if (expectedSkills != null && proficient !== expectedSkills) {
+    errors.push(pc.name + " (" + rules + ") has " + proficient + " skill proficiencies and the count is " + expectedSkills);
+  }
+  const languages = (pc.proficiencies && pc.proficiencies.languages) || [];
+  if (rules === "2014") {
+    const expectedLanguages = WEDDING_LANGUAGE_COUNTS["2014"][pc.name];
+    if (expectedLanguages != null && languages.length !== expectedLanguages) {
+      errors.push(pc.name + " (2014) has " + languages.length + " languages and the count is " + expectedLanguages);
+    }
+  } else if (languages.length < 3) {
+    errors.push(pc.name + " (2024) has " + languages.length + " languages and the minimum is Common plus two");
+  }
+  const gearText = [
+    pc.gear || "",
+    pc.acNotes || "",
+    pc.skills || "",
+    ...((pc.equipment || []).map(item => typeof item === "string" ? item : (item.name || "")))
+  ].join("\n");
+  if (STEALTH_ARMOR.test(gearText) && !(/stealth/i.test(gearText) && /disadvantage/i.test(gearText))) {
+    errors.push(pc.name + " (" + rules + ") wears armor with Stealth disadvantage and the sheet does not say so");
+  }
+  const spells = [
+    ...((pc.spellcasting && pc.spellcasting.prepared) || []),
+    ...((pc.spellList || []).map(spell => spell.name || ""))
+  ];
+  if (spells.some(name => /^revivify$/i.test(name)) && !(/diamond/i.test(gearText) && /300/.test(gearText))) {
+    errors.push(pc.name + " (" + rules + ") prepares Revivify without a diamond worth 300 gp");
+  }
+  const featLines = [
+    ...(pc.features || []),
+    ...((pc.featureList || []).map(feature => (feature.name || "") + " " + (feature.source || "")))
+  ];
+  if (rules === "2014") {
+    for (const line of featLines) {
+      const named = String(line).match(/^Feat:\s*(.+)$/i);
+      if (!named) continue;
+      const base = named[1].replace(/\s*\([^)]*\)\s*$/, "").trim();
+      if (!SRD_2014_FEATS.has(base)) errors.push(pc.name + " (2014) lists " + base + ", which is not an SRD 5.1 feat");
+    }
+  }
+  if (/warhammer/i.test((pc.attacks || []).join(" ") + " " + (pc.attackList || []).map(attack => attack.name).join(" "))) {
+    const notes = (pc.attacks || []).join(" ") + " " + (pc.attackList || []).map(attack => attack.notes || "").join(" ") + " " + featLines.join(" ");
+    if (rules === "2014" && /dwarf/i.test(pc.race || "") && /cleric/i.test(pc.className || "") && !/Dwarven Combat Training/i.test(notes)) {
+      errors.push(pc.name + " (2014) uses a warhammer without Dwarven Combat Training");
+    }
+    if (rules === "2024" && /cleric/i.test(pc.className || "") && !/Divine Order/i.test(notes)) {
+      errors.push(pc.name + " (2024) uses a warhammer without Divine Order");
+    }
+  }
+}
+
 function checkWeddingPregens(packPath, pack) {
   const rules = packPath.includes("2024") ? "2024" : "2014";
   for (const pc of pack.characters || []) {
+    checkWeddingSheetRules(pc, rules);
     const printed = [
       ...(pc.features || []),
       ...(pc.attacks || []),

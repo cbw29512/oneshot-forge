@@ -168,9 +168,9 @@
           "expertise": false
         }
       },
-      "skills": "Athletics +7, Intimidation +3, Perception +4, Survival +4",
+      "skills": "Athletics +7, Intimidation +3, Perception +4, Survival +4. Stealth: Disadvantage (chain mail)",
       "ac": 19,
-      "acNotes": "chain mail 16 + shield 2 + Defense 1",
+      "acNotes": "chain mail 16 + shield 2 + Defense 1. Chain mail: Disadvantage on Dexterity (Stealth).",
       "initiative": 2,
       "speedFt": 30,
       "hp": 44,
@@ -272,7 +272,7 @@
       ],
       "equipment": [
         {
-          "name": "Chain mail"
+          "name": "Chain mail (Stealth disadvantage)"
         },
         {
           "name": "Shield"
@@ -319,7 +319,7 @@
         "Harbor Watch: Dock crews and ferry hands recognize the watch token. One will share a dry berth, a meal, or a rumor.",
         "Human: Scores already include +1 to every ability."
       ],
-      "gear": "Chain mail, shield, trident +1 (SRD Weapon +1, no attunement), 3 javelins, explorer's pack, dice set, 14 gp"
+      "gear": "Chain mail, shield, trident +1 (SRD Weapon +1, no attunement), 3 javelins, explorer's pack, dice set, 14 gp. Chain mail: Disadvantage on Dexterity (Stealth) checks."
     },
     {
       "id": "pregen-maren",
@@ -476,9 +476,9 @@
           "expertise": false
         }
       },
-      "skills": "Insight +7, Medicine +7, Religion +2, Persuasion +4",
+      "skills": "Insight +7, Medicine +7, Religion +2, Persuasion +4. Stealth: Disadvantage (chain mail)",
       "ac": 18,
-      "acNotes": "chain mail 16 + shield 2",
+      "acNotes": "chain mail 16 + shield 2. Chain mail: Disadvantage on Dexterity (Stealth).",
       "initiative": 0,
       "speedFt": 25,
       "hp": 43,
@@ -510,7 +510,7 @@
           "bonus": 6,
           "damage": "1d8+3",
           "type": "bludgeoning",
-          "notes": "versatile 1d10+3; one attack",
+          "notes": "versatile 1d10+3; one attack. Proficient by Dwarven Combat Training.",
           "attackRoll": true,
           "proficient": true,
           "ability": "STR",
@@ -575,11 +575,15 @@
           "name": "Ability Score Improvement",
           "source": "Level 4",
           "text": "+2 Wisdom, from 16 to 18. No feat was taken."
+        },
+        {
+          "name": "Dwarven Combat Training",
+          "text": "Proficiency with the battleaxe, handaxe, light hammer, and warhammer. The warhammer attack uses that proficiency."
         }
       ],
       "equipment": [
         {
-          "name": "Chain mail"
+          "name": "Chain mail (Stealth disadvantage)"
         },
         {
           "name": "Shield"
@@ -617,7 +621,7 @@
       "saves": "Wis +7, Cha +4",
       "speed": "25 ft.",
       "attacks": [
-        "Warhammer +1. +6 to hit; 1d8+3 bludgeoning; versatile 1d10+3.",
+        "Warhammer +1. +6 to hit; 1d8+3 bludgeoning; versatile 1d10+3. Proficient by Dwarven Combat Training.",
         "Sacred Flame. Dexterity save DC 15; 2d8 radiant on a failure; no damage on a success. The target gains no benefit from cover."
       ],
       "features": [
@@ -628,9 +632,10 @@
         "Dwarven Resilience: Advantage on saves against poison. Resistance to poison damage.",
         "Dwarven Toughness: +1 HP per level. Already included in 43 HP.",
         "Shelter of the Faithful: You and your companions can receive healing and care at a temple, and you can ask the local priests for support.",
-        "Ability Score Improvement: +2 Wisdom, from 16 to 18. No feat was taken."
+        "Ability Score Improvement: +2 Wisdom, from 16 to 18. No feat was taken.",
+        "Dwarven Combat Training. Proficiency with the battleaxe, handaxe, light hammer, and warhammer. The warhammer uses that proficiency."
       ],
-      "gear": "Chain mail, shield, warhammer +1 (SRD Weapon +1), holy symbol, healer's kit, one diamond worth 300 gp (the Revivify component), 15 gp.",
+      "gear": "Chain mail, shield, warhammer +1 (SRD Weapon +1), holy symbol, healer's kit, one diamond worth 300 gp (the Revivify component), 15 gp. Chain mail: Disadvantage on Dexterity (Stealth) checks.",
       "spellcasting": {
         "ability": "Wisdom",
         "saveDC": 15,
@@ -1218,8 +1223,8 @@
         },
         "insight": {
           "ability": "WIS",
-          "bonus": 1,
-          "proficient": false,
+          "bonus": 4,
+          "proficient": true,
           "expertise": false
         },
         "intimidation": {
@@ -1289,7 +1294,7 @@
           "expertise": false
         }
       },
-      "skills": "Arcana +7, History +7, Investigation +7, Perception +4",
+      "skills": "Arcana +7, History +7, Investigation +7, Perception +4, Insight +4",
       "ac": 15,
       "acNotes": "Mage Armor 13 + Dexterity 2. Unarmored 12.",
       "initiative": 2,
@@ -1316,7 +1321,9 @@
         "languages": [
           "Common",
           "Elvish",
-          "Giant"
+          "Giant",
+          "Gnomish",
+          "Halfling"
         ]
       },
       "attackList": [
@@ -2110,9 +2117,9 @@
           "expertise": false
         }
       },
-      "skills": "Insight +4, Persuasion +5, Religion +2, Athletics +7",
+      "skills": "Insight +4, Persuasion +5, Religion +2, Athletics +7. Stealth: Disadvantage (chain mail)",
       "ac": 19,
-      "acNotes": "chain mail 16 + shield 2 + Defense 1",
+      "acNotes": "chain mail 16 + shield 2 + Defense 1. Chain mail: Disadvantage on Dexterity (Stealth).",
       "initiative": 0,
       "speedFt": 30,
       "hp": 44,
@@ -2131,7 +2138,8 @@
         "languages": [
           "Common",
           "Dwarvish",
-          "Elvish"
+          "Elvish",
+          "Gnomish"
         ]
       },
       "attackList": [
@@ -2225,7 +2233,7 @@
       ],
       "equipment": [
         {
-          "name": "Chain mail"
+          "name": "Chain mail (Stealth disadvantage)"
         },
         {
           "name": "Shield"
@@ -2274,7 +2282,7 @@
         "Shelter of the Faithful: Temples will shelter your group and the priests will support you as their order allows.",
         "Ability Score Improvement: +2 Strength, from 16 to 18. No feat was taken."
       ],
-      "gear": "Chain mail, shield, spear +1 (SRD Weapon +1), 3 javelins, holy symbol, priest's pack, 14 gp",
+      "gear": "Chain mail, shield, spear +1 (SRD Weapon +1), 3 javelins, holy symbol, priest's pack, 14 gp. Chain mail: Disadvantage on Dexterity (Stealth) checks.",
       "spellcasting": {
         "ability": "Charisma",
         "saveDC": 13,

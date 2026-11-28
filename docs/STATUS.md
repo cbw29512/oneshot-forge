@@ -15,7 +15,7 @@ Live: https://cbw29512.github.io/oneshot-forge/
 **Forge Farm lane:** batch generation is allowed. There is no daily quantity target. Candidates may be generated in volume, but only constitution-compliant, audited candidates may become release-ready.
 
 ## Standalone one-shots (outside The Quiet Seals)
-- The Wedding That Never Ends — standalone gothic nautical horror, NOT an Oakhaven module and NOT a Quiet Seals night. Level 5, 3–6 players tuned for 4, 3.5-hour spine (3–4 hours on the card). Veyra is a distant island. Review/free-preview, $0.99 target, checkout closed. The Bell Avatar of Serevath is homebrew CR 20. Do not fold it into `data/campaigns/quiet-seals.campaign.json`.
+- The Wedding That Never Ends — standalone gothic nautical horror, NOT an Oakhaven module and NOT a Quiet Seals night. Level 5, 3–6 players tuned for 4, 230-minute spine, inside 3.5 to 4 hours (3–4 hours on the card). Veyra is a distant island. Review/free-preview, $0.99 target, checkout closed. The Bell Avatar of Serevath is homebrew CR 20. Do not fold it into `data/campaigns/quiet-seals.campaign.json`.
 - The Owlbear Egg — standalone one-shot, NOT a Quiet Seals night. Owner confirmed 2026-09-26. Do not fold it into `data/campaigns/quiet-seals.campaign.json` or the recipe night list. Reuses the shared level-4 pregens.
 - Whispers of the Oakhaven Hollow — Oakhaven Module 02, Level 2, Old Man Kaelen's quest, 3–6 players (tuned for 4), about 3–4 hours. Review/free-preview, $0.99 target, no checkout.
 - Beneath the Eastern Watchtower — Oakhaven Module 03, Level 3, Captain Edda Marr's quest, 3–6 players (tuned for 4), about 3–4 hours. Review/free-preview, $0.99 target, no checkout.
@@ -79,6 +79,8 @@ Consumable potions do not carry onto the next sheet. Series pregens assume the b
 - Write two curated Quiet Seals nights in one day
 
 ## Last session
+2026-11-28 — Wedding QC before Chris's review. The 2024 raid and shark bands use the SRD 5.2.1 page 202 XP budget. The quay token M is 65 feet from the party square. Chain mail lists Stealth disadvantage. The spine is 230 minutes, inside 3.5 to 4 hours. Not merged.
+
 2026-11-27 — Wedding playtest pass. The quay raid now opens at 65 feet with a soak before the wood can end Malachar's coat, and the wreck has a reef shark pack before the avatar. Damar answers one question. The scene minutes total 210.
 
 2026-11-27 — Wedding QC re-check of 321fb6c. Lucky is off the 2024 sheets (Skilled instead). Cade's steed slam is an Action with Life Bond and Healing Touch. Quill's wand attacks are +8, the 2014 Water Breathing spell is 24 hours, and Maren's Healing Word is 1d4+4. Five- and six-player raids sit on the 2024 Low budget. A Return starts at the quay.
